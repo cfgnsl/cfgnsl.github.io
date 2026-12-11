@@ -162,29 +162,29 @@
 
     @media (max-width: 480px) {
       .nav-inner {
-        padding: 10px 12px;
+        padding: 10px 10px;
         gap: 6px;
       }
 
       .brand {
-        font-size: 0.98rem;
+        font-size: clamp(1.06rem, 4.5vw, 1.22rem);
         gap: 5px;
         letter-spacing: 0.03em;
       }
 
       .brand-tag {
-        font-size: 0.64rem;
-        padding: 2px 6px;
+        font-size: 0.62rem;
+        padding: 2px 5px;
       }
 
       .nav-actions {
-        gap: 5px;
+        gap: 4px;
       }
 
       .nav-wod,
       .nav-cta {
-        font-size: 0.72rem;
-        padding: 7px 9px;
+        font-size: 0.68rem;
+        padding: 6px 8px;
       }
     }
 
@@ -1561,6 +1561,7 @@
     <img id="lightbox-img" src="" alt="기록 사진 크게 보기" />
   </div>
 
+  <script src="wods-archive.js"></script>
   <script>
     // 정적 호스팅(GitHub Pages) 배포본: 백엔드(api/...)가 없으므로 업로드 UI와 서버 조회를 끕니다.
     // 와드 51일치 조회·검색과 화이트보드 기록 사진 보기는 그대로 동작합니다.
