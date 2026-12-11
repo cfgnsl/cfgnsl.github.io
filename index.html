@@ -3353,10 +3353,14 @@
   }
 ];
 
+    // 과거 와드(2026-01 ~ 2026-09)는 wods-archive.js에서 불러와 함께 검색·표시합니다.
+    const ARCHIVE_WODS = Array.isArray(window.WOD_ARCHIVE) ? window.WOD_ARCHIVE : [];
+    const ALL_WODS = WODS.concat(ARCHIVE_WODS);
+
     let backendRecords = (window.initialData && Array.isArray(window.initialData.records))
       ? window.initialData.records
       : [];
-    let selectedWodId = WODS[0].id;
+    let selectedWodId = ALL_WODS[0].id;
     let searchQuery = "";
     let pendingImageB64 = "";
 
@@ -3380,7 +3384,7 @@
     function renderStrip() {
       stripEl.innerHTML = "";
       const q = searchQuery.trim().toLowerCase();
-      const filtered = WODS.filter(w => {
+      const filtered = ALL_WODS.filter(w => {
         if (!q) return true;
         const text = [w.id, w.label, w.format, ...w.items.flat()].join(" ").toLowerCase();
         return text.includes(q);
@@ -3412,7 +3416,7 @@
 
     function renderWod() {
       renderStrip();
-      const w = WODS.find(x => x.id === selectedWodId) || WODS[0];
+      const w = ALL_WODS.find(x => x.id === selectedWodId) || ALL_WODS[0];
       dateBadgeEl.textContent = w.label;
       formatEl.textContent = w.format || "";
       formatEl.style.display = w.format ? "" : "none";
