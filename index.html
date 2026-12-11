@@ -1,0 +1,3435 @@
+<!DOCTYPE html>
+<html lang="ko" data-wide>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>CFGN TRAINING 선릉점</title>
+  <style>
+    :root {
+      --bg: #0d0f14;
+      --bg-elevated: #141821;
+      --bg-card: #191e29;
+      --bg-card-hover: #1f2533;
+      --border: rgba(255, 255, 255, 0.08);
+      --border-lime: rgba(202, 255, 45, 0.35);
+      --text: #f8fafc;
+      --text-muted: #94a3b8;
+      --text-dim: #64748b;
+      --lime: #caff2d;
+      --lime-dark: #a3d914;
+      --lime-soft: rgba(202, 255, 45, 0.11);
+      --radius: 16px;
+      --radius-sm: 10px;
+      --max-w: 1040px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      background: var(--bg);
+      color: var(--text);
+      font-family: Pretendard, -apple-system, BlinkMacSystemFont, sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    body {
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      padding-bottom: calc(36px + env(safe-area-inset-bottom));
+      overflow-x: hidden;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    /* Header / Nav */
+    .nav {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: rgba(13, 15, 20, 0.88);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .nav-inner {
+      max-width: var(--max-w);
+      margin: 0 auto;
+      padding: 12px 18px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-family: 'Barlow Condensed', Pretendard, sans-serif;
+      font-weight: 800;
+      font-size: 1.25rem;
+      letter-spacing: 0.06em;
+      color: var(--text);
+      white-space: nowrap;
+    }
+
+    .brand-tag {
+      font-family: Pretendard, sans-serif;
+      font-size: 0.72rem;
+      font-weight: 700;
+      color: #0d0f14;
+      background: var(--lime);
+      padding: 2px 7px;
+      border-radius: 999px;
+      letter-spacing: 0;
+    }
+
+    .nav-links {
+      display: none;
+      gap: 22px;
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: var(--text-muted);
+    }
+
+    .nav-links a:hover {
+      color: var(--lime);
+    }
+
+    .nav-cta {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: var(--lime);
+      color: #0d0f14;
+      font-size: 0.82rem;
+      font-weight: 800;
+      padding: 8px 14px;
+      border-radius: 999px;
+      white-space: nowrap;
+      transition: transform 0.15s ease, background 0.15s ease;
+    }
+
+    .nav-cta:active {
+      transform: scale(0.97);
+    }
+
+    @media (min-width: 760px) {
+      .nav-links {
+        display: flex;
+      }
+      .nav-inner {
+        padding: 14px 24px;
+      }
+    }
+
+    /* Hero */
+    .hero {
+      position: relative;
+      min-height: 500px;
+      display: flex;
+      align-items: flex-end;
+      overflow: hidden;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .hero-bg {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      filter: brightness(0.45) contrast(1.06);
+    }
+
+    .hero-scrim {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(
+        180deg,
+        rgba(13, 15, 20, 0.35) 0%,
+        rgba(13, 15, 20, 0.65) 55%,
+        rgba(13, 15, 20, 0.98) 100%
+      );
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 2;
+      max-width: var(--max-w);
+      width: 100%;
+      margin: 0 auto;
+      padding: 56px 18px 36px;
+    }
+
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      background: rgba(13, 15, 20, 0.78);
+      border: 1px solid var(--border-lime);
+      color: var(--lime);
+      font-size: 0.8rem;
+      font-weight: 700;
+      padding: 6px 12px;
+      border-radius: 999px;
+      margin-bottom: 16px;
+    }
+
+    .hero-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--lime);
+    }
+
+    .hero-kicker {
+      font-family: 'Barlow Condensed', Pretendard, sans-serif;
+      font-size: clamp(2.6rem, 9vw, 4.5rem);
+      font-weight: 800;
+      line-height: 0.96;
+      letter-spacing: 0.03em;
+      color: var(--text);
+      margin-bottom: 10px;
+    }
+
+    .hero-kicker span {
+      color: var(--lime);
+    }
+
+    .hero-sub {
+      font-size: clamp(1.05rem, 3.2vw, 1.35rem);
+      font-weight: 700;
+      color: #e2e8f0;
+      margin-bottom: 12px;
+    }
+
+    .hero-desc {
+      font-size: 0.94rem;
+      color: var(--text-muted);
+      max-width: 580px;
+      margin-bottom: 24px;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 12px 20px;
+      border-radius: 12px;
+      font-size: 0.92rem;
+      font-weight: 800;
+      cursor: pointer;
+      border: 1px solid transparent;
+      transition: transform 0.14s ease, background 0.14s ease;
+    }
+
+    .btn:active {
+      transform: scale(0.98);
+    }
+
+    .btn-primary {
+      background: var(--lime);
+      color: #0d0f14;
+    }
+
+    .btn-secondary {
+      background: rgba(255, 255, 255, 0.08);
+      color: var(--text);
+      border-color: rgba(255, 255, 255, 0.16);
+    }
+
+    /* Hard Facts Strip */
+    .facts-strip {
+      background: var(--bg-elevated);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .facts-grid {
+      max-width: var(--max-w);
+      margin: 0 auto;
+      padding: 18px;
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 12px;
+    }
+
+    @media (min-width: 760px) {
+      .facts-grid {
+        grid-template-columns: repeat(4, 1fr);
+        padding: 22px 24px;
+      }
+      .hero-content {
+        padding: 72px 24px 44px;
+      }
+    }
+
+    .fact-item {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      padding: 14px;
+    }
+
+    .fact-val {
+      font-family: 'Barlow Condensed', 'JetBrains Mono', Pretendard, sans-serif;
+      font-size: 1.35rem;
+      font-weight: 800;
+      color: var(--lime);
+      line-height: 1.15;
+      margin-bottom: 4px;
+    }
+
+    .fact-label {
+      font-size: 0.8rem;
+      color: var(--text-muted);
+    }
+
+    /* Sections */
+    .section {
+      max-width: var(--max-w);
+      margin: 0 auto;
+      padding: 40px 18px 0;
+    }
+
+    @media (min-width: 760px) {
+      .section {
+        padding: 52px 24px 0;
+      }
+    }
+
+    .sec-head {
+      margin-bottom: 20px;
+    }
+
+    .sec-eyebrow {
+      font-family: 'JetBrains Mono', Pretendard, monospace;
+      font-size: 0.74rem;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      color: var(--lime);
+      text-transform: uppercase;
+      margin-bottom: 6px;
+    }
+
+    .sec-title {
+      font-size: 1.48rem;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      line-height: 1.25;
+    }
+
+    .sec-desc {
+      font-size: 0.9rem;
+      color: var(--text-muted);
+      margin-top: 6px;
+    }
+
+    /* Feature / Program Grid */
+    .grid-3 {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 12px;
+    }
+
+    @media (min-width: 760px) {
+      .grid-3 {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 16px;
+      }
+    }
+
+    .card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 20px;
+    }
+
+    .card-num {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.78rem;
+      font-weight: 700;
+      color: var(--lime);
+      margin-bottom: 10px;
+    }
+
+    .card h3 {
+      font-size: 1.08rem;
+      font-weight: 800;
+      margin-bottom: 8px;
+    }
+
+    .card p {
+      font-size: 0.88rem;
+      color: var(--text-muted);
+      line-height: 1.55;
+    }
+
+    /* Today's WOD */
+    .wod-wrap {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 16px;
+      background: var(--bg-card);
+      border: 1px solid var(--border-lime);
+      border-radius: var(--radius);
+      padding: 20px;
+    }
+
+    @media (min-width: 760px) {
+      .wod-wrap {
+        grid-template-columns: 1.1fr 0.9fr;
+        align-items: center;
+        padding: 24px;
+      }
+    }
+
+    .wod-date {
+      display: inline-block;
+      font-family: 'JetBrains Mono', Pretendard, monospace;
+      font-size: 0.78rem;
+      font-weight: 700;
+      color: #0d0f14;
+      background: var(--lime);
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+
+    .wod-format {
+      font-family: 'Barlow Condensed', Pretendard, sans-serif;
+      font-size: 1.45rem;
+      font-weight: 800;
+      letter-spacing: 0.04em;
+      color: var(--text);
+      margin-bottom: 12px;
+    }
+
+    .wod-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      margin-bottom: 14px;
+    }
+
+    .wod-list li {
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 10px 14px;
+      font-family: 'JetBrains Mono', Pretendard, monospace;
+      font-size: 0.9rem;
+      font-weight: 700;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .wod-list li span {
+      color: var(--lime);
+      font-size: 0.82rem;
+    }
+
+    .wod-cap {
+      font-size: 0.84rem;
+      font-weight: 700;
+      color: var(--lime);
+    }
+
+    .wod-note {
+      font-size: 0.82rem;
+      color: var(--text-muted);
+      margin-top: 8px;
+    }
+
+    .wod-poster {
+      width: 100%;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+      display: block;
+    }
+
+    /* Schedule Tabs */
+    .tabs {
+      display: inline-flex;
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 4px;
+      gap: 4px;
+      margin-bottom: 16px;
+    }
+
+    .tab-btn {
+      background: transparent;
+      border: 0;
+      color: var(--text-muted);
+      font-family: inherit;
+      font-size: 0.88rem;
+      font-weight: 700;
+      padding: 8px 16px;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+
+    .tab-btn.active {
+      background: var(--lime);
+      color: #0d0f14;
+    }
+
+    .schedule-panel {
+      display: none;
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 20px;
+    }
+
+    .schedule-panel.active {
+      display: block;
+    }
+
+    .sched-group-title {
+      font-size: 0.84rem;
+      font-weight: 800;
+      color: var(--lime);
+      margin-bottom: 10px;
+    }
+
+    .time-chips {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 8px;
+      margin-bottom: 18px;
+    }
+
+    @media (min-width: 600px) {
+      .time-chips {
+        grid-template-columns: repeat(5, 1fr);
+      }
+    }
+
+    .time-chip {
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 10px 8px;
+      text-align: center;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.94rem;
+      font-weight: 700;
+      color: var(--text);
+    }
+
+    .time-chip small {
+      display: block;
+      font-family: Pretendard, sans-serif;
+      font-size: 0.7rem;
+      font-weight: 600;
+      color: var(--text-muted);
+      margin-top: 2px;
+    }
+
+    .closed-note {
+      margin-top: 14px;
+      font-size: 0.82rem;
+      color: var(--text-dim);
+    }
+
+    /* Pricing Section (Regular Membership Focus) */
+    .pricing-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 16px;
+    }
+
+    @media (min-width: 760px) {
+      .pricing-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px;
+      }
+    }
+
+    .price-box {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .price-box.highlight {
+      border-color: var(--border-lime);
+      background: linear-gradient(180deg, rgba(202, 255, 45, 0.08) 0%, var(--bg-card) 100%);
+    }
+
+    .price-box-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 16px;
+    }
+
+    .price-box-head h3 {
+      font-size: 1.15rem;
+      font-weight: 800;
+    }
+
+    .tag-sub {
+      font-size: 0.74rem;
+      font-weight: 700;
+      color: var(--text-muted);
+      background: rgba(255, 255, 255, 0.06);
+      padding: 4px 10px;
+      border-radius: 999px;
+    }
+
+    .tag-pill {
+      font-size: 0.72rem;
+      font-weight: 800;
+      color: #0d0f14;
+      background: var(--lime);
+      padding: 4px 10px;
+      border-radius: 999px;
+    }
+
+    .price-hero {
+      margin-bottom: 18px;
+      display: flex;
+      align-items: baseline;
+      gap: 4px;
+      flex-wrap: wrap;
+    }
+
+    .price-num {
+      font-family: 'JetBrains Mono', Pretendard, monospace;
+      font-size: 2.1rem;
+      font-weight: 800;
+      color: var(--lime);
+      line-height: 1;
+    }
+
+    .price-unit {
+      font-size: 1rem;
+      font-weight: 700;
+      color: var(--text);
+    }
+
+    .price-badge {
+      display: inline-block;
+      width: 100%;
+      margin-top: 6px;
+      font-size: 0.8rem;
+      font-weight: 700;
+      color: var(--lime);
+    }
+
+    .benefit-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      margin-bottom: 24px;
+      flex-grow: 1;
+    }
+
+    .benefit-list li {
+      font-size: 0.88rem;
+      color: var(--text);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .benefit-list li::before {
+      content: "✓";
+      color: var(--lime);
+      font-weight: 900;
+      font-size: 0.85rem;
+    }
+
+    .btn-full {
+      width: 100%;
+      text-align: center;
+    }
+
+    .pricing-sub-note {
+      margin-top: 14px;
+      background: rgba(255, 255, 255, 0.03);
+      border: 1px dashed var(--border);
+      border-radius: var(--radius-sm);
+      padding: 12px 16px;
+      font-size: 0.84rem;
+      color: var(--text-muted);
+      text-align: center;
+    }
+
+    /* FAQ */
+    .faq-list {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .faq-item {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      overflow: hidden;
+    }
+
+    .faq-q {
+      width: 100%;
+      background: transparent;
+      border: 0;
+      color: var(--text);
+      font-family: inherit;
+      font-size: 0.95rem;
+      font-weight: 700;
+      text-align: left;
+      padding: 16px 18px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      cursor: pointer;
+    }
+
+    .faq-icon {
+      color: var(--lime);
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 1.1rem;
+      flex-shrink: 0;
+    }
+
+    .faq-a {
+      display: none;
+      padding: 0 18px 16px;
+      font-size: 0.88rem;
+      color: var(--text-muted);
+      line-height: 1.6;
+    }
+
+    .faq-item.open .faq-a {
+      display: block;
+    }
+
+    /* Location & Contact */
+    .loc-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 16px;
+    }
+
+    @media (min-width: 760px) {
+      .loc-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+
+    .loc-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .info-rows {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .info-row strong {
+      display: block;
+      font-size: 0.78rem;
+      color: var(--lime);
+      margin-bottom: 2px;
+    }
+
+    .info-row span {
+      font-size: 0.92rem;
+      color: var(--text);
+    }
+
+    .map-frame-wrap {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .map-frame {
+      width: 100%;
+      height: 240px;
+      border: 0;
+      display: block;
+      background: #11151d;
+    }
+
+    .map-links {
+      padding: 14px 16px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      border-top: 1px solid var(--border);
+    }
+
+    .chip-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 7px 13px;
+      font-size: 0.82rem;
+      font-weight: 700;
+      color: var(--text);
+    }
+
+    .chip-link.lime {
+      background: var(--lime-soft);
+      border-color: var(--border-lime);
+      color: var(--lime);
+    }
+
+    /* Footer */
+    footer {
+      max-width: var(--max-w);
+      margin: 44px auto 0;
+      padding: 22px 18px 0;
+      border-top: 1px solid var(--border);
+      font-size: 0.8rem;
+      color: var(--text-dim);
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    @media (min-width: 760px) {
+      footer {
+        padding: 24px 24px 0;
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+      }
+    }
+
+    /* WOD Archive & Photo Comments */
+    .wod-toolbar {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      margin-bottom: 14px;
+    }
+
+    @media (min-width: 760px) {
+      .wod-toolbar {
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+      }
+    }
+
+    .wod-search {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      color: var(--text);
+      font-family: inherit;
+      font-size: 0.88rem;
+      padding: 9px 14px;
+      width: 100%;
+      outline: none;
+    }
+
+    .wod-search:focus {
+      border-color: var(--border-lime);
+    }
+
+    @media (min-width: 760px) {
+      .wod-search {
+        max-width: 280px;
+      }
+    }
+
+    .wod-date-strip {
+      display: flex;
+      gap: 8px;
+      overflow-x: auto;
+      padding-bottom: 4px;
+      min-width: 0;
+    }
+
+    .wod-date-btn {
+      flex-shrink: 0;
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      color: var(--text-muted);
+      font-family: 'JetBrains Mono', Pretendard, monospace;
+      font-size: 0.82rem;
+      font-weight: 700;
+      padding: 8px 13px;
+      border-radius: 999px;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .wod-date-btn.active {
+      background: var(--lime);
+      border-color: var(--lime);
+      color: #0d0f14;
+    }
+
+    .wod-records-box {
+      margin-top: 16px;
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 18px;
+    }
+
+    .records-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-bottom: 14px;
+    }
+
+    .records-title {
+      font-size: 1rem;
+      font-weight: 800;
+    }
+
+    .records-count {
+      color: var(--lime);
+      font-family: 'JetBrains Mono', monospace;
+      margin-left: 4px;
+    }
+
+    .record-form {
+      background: rgba(255, 255, 255, 0.03);
+      border: 1px dashed var(--border-lime);
+      border-radius: 12px;
+      padding: 14px;
+      margin-bottom: 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .record-form-row {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 8px;
+    }
+
+    @media (min-width: 600px) {
+      .record-form-row {
+        grid-template-columns: 140px 1fr;
+      }
+    }
+
+    .record-input {
+      background: var(--bg-elevated);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      color: var(--text);
+      font-family: inherit;
+      font-size: 0.86rem;
+      padding: 9px 12px;
+      outline: none;
+      width: 100%;
+    }
+
+    .record-input:focus {
+      border-color: var(--border-lime);
+    }
+
+    .record-file-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .file-label {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: rgba(255, 255, 255, 0.07);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 8px 13px;
+      font-size: 0.84rem;
+      font-weight: 700;
+      cursor: pointer;
+      color: var(--text);
+    }
+
+    .file-label input {
+      display: none;
+    }
+
+    .record-preview {
+      max-height: 140px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      display: none;
+    }
+
+    .record-status {
+      font-size: 0.8rem;
+      color: var(--text-muted);
+    }
+
+    .records-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 12px;
+    }
+
+    @media (min-width: 680px) {
+      .records-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    .rec-card {
+      background: var(--bg-elevated);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .rec-img {
+      width: 100%;
+      max-height: 260px;
+      object-fit: cover;
+      cursor: zoom-in;
+      display: block;
+      background: #0a0c10;
+    }
+
+    .rec-body {
+      padding: 12px 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .rec-meta {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      font-size: 0.78rem;
+      color: var(--text-muted);
+    }
+
+    .rec-author {
+      font-weight: 800;
+      color: var(--lime);
+    }
+
+    .rec-note {
+      font-size: 0.88rem;
+      color: var(--text);
+    }
+
+    .rec-del {
+      background: transparent;
+      border: 0;
+      color: var(--text-dim);
+      font-size: 0.76rem;
+      cursor: pointer;
+      padding: 2px 4px;
+    }
+
+    .rec-empty {
+      font-size: 0.86rem;
+      color: var(--text-dim);
+      padding: 12px 0;
+    }
+
+    /* Lightbox */
+    .lightbox {
+      position: fixed;
+      inset: 0;
+      z-index: 200;
+      background: rgba(0, 0, 0, 0.9);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+    }
+
+    .lightbox.open {
+      display: flex;
+    }
+
+    .lightbox img {
+      max-width: 100%;
+      max-height: 90vh;
+      border-radius: 10px;
+      object-fit: contain;
+    }
+
+    .lightbox-close {
+      position: absolute;
+      top: 16px;
+      right: 16px;
+      background: rgba(255, 255, 255, 0.14);
+      border: 0;
+      color: #fff;
+      font-size: 1.2rem;
+      width: 38px;
+      height: 38px;
+      border-radius: 50%;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+  <!-- Sticky Top Nav -->
+  <header class="nav">
+    <div class="nav-inner">
+      <a href="#" class="brand">
+        CFGN TRAINING <span class="brand-tag">선릉점</span>
+      </a>
+      <nav class="nav-links" aria-label="주요 메뉴">
+        <a href="#class">정규 수업</a>
+        <a href="#wod">오늘의 WOD</a>
+        <a href="#schedule">시간표</a>
+        <a href="#pricing">회원권 안내</a>
+        <a href="#faq">Q&amp;A</a>
+        <a href="#location">오시는 길</a>
+      </nav>
+      <a href="tel:025010660" class="nav-cta">회원 등록 문의</a>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <img src="box-inside.jpg" alt="CFGN TRAINING 선릉점 박스 내부" class="hero-bg" />
+    <div class="hero-scrim"></div>
+    <div class="hero-content">
+      <div class="hero-badge">
+        <span class="hero-dot"></span>
+        선릉역 2번 출구 도보 3분 · 갑신빌딩 B1
+      </div>
+      <h1 class="hero-kicker">TRAIN <span>DIFFERENT</span></h1>
+      <p class="hero-sub">제대로 배우고, 함께 강해지는 곳 — CFGN TRAINING 선릉점</p>
+      <p class="hero-desc">
+        크로스핏 Level 2 코치진이 직접 이끄는 체계적인 그룹 수업.
+        초보자부터 경험자까지 각자의 체력 수준에 맞춰 무게와 동작을 맞춤 지도합니다.
+      </p>
+      <div class="hero-actions">
+        <a href="#pricing" class="btn btn-primary">정규 회원권 보기</a>
+        <a href="tel:025010660" class="btn btn-secondary">02-501-0660 전화 상담</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Hard Facts Strip (Regular Membership Focus) -->
+  <div class="facts-strip">
+    <div class="facts-grid">
+      <div class="fact-item">
+        <div class="fact-val">하루 9타임</div>
+        <div class="fact-label">06:30부터 20:30까지 자유 출석</div>
+      </div>
+      <div class="fact-item">
+        <div class="fact-val">CF-L2 코칭</div>
+        <div class="fact-label">크로스핏 레벨2 코치진 밀착 지도</div>
+      </div>
+      <div class="fact-item">
+        <div class="fact-val">맞춤 스케일링</div>
+        <div class="fact-label">초보자도 안전하게 난이도·무게 조절</div>
+      </div>
+      <div class="fact-item">
+        <div class="fact-val">역세권 도보 3분</div>
+        <div class="fact-label">선릉역 2번 출구, 꾸준한 운동 습관</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Why CFGN Class -->
+  <section class="section" id="class">
+    <div class="sec-head">
+      <div class="sec-eyebrow">WHY CFGN CLASS</div>
+      <h2 class="sec-title">혼자가 아니라 함께, 제대로 배우는 크로스핏</h2>
+      <p class="sec-desc">처음 시작하는 초보자부터 꾸준히 단련하는 회원까지, 모두를 위한 체계적인 정규 클래스입니다.</p>
+    </div>
+    <div class="grid-3">
+      <div class="card">
+        <div class="card-num">01 / SCALING</div>
+        <h3>초보자도 안전한 맞춤 코칭</h3>
+        <p>크로스핏이 처음이어도 걱정 없습니다. 레벨2 코치진이 개인의 움직임과 체력에 맞춰 무게와 난이도를 세심하게 조절해 드립니다.</p>
+      </div>
+      <div class="card">
+        <div class="card-num">02 / DAILY WOD</div>
+        <h3>매일 달라지는 전신 트레이닝</h3>
+        <p>체조·역도·심폐 지구력을 결합한 새로운 와드(WOD)로 지루함 없이 전신의 근력과 기능을 균형 있게 성장시킵니다.</p>
+      </div>
+      <div class="card">
+        <div class="card-num">03 / COMMUNITY</div>
+        <h3>함께 파이팅하는 응원의 에너지</h3>
+        <p>혼자 하면 포기하기 쉬운 고강도 운동도, 박스 회원들과 파이팅하며 끝까지 완주하는 특별한 성취감을 경험합니다.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Today's WOD & Archive -->
+  <section class="section" id="wod">
+    <div class="sec-head">
+      <div class="sec-eyebrow">WOD &amp; SCOREBOARD</div>
+      <h2 class="sec-title">오늘의 WOD · 지난 기록 보기</h2>
+      <p class="sec-desc">날짜별로 지난 와드를 찾아보고, 수업 후 화이트보드·운동 기록 사진을 남길 수 있습니다.</p>
+    </div>
+
+    <div class="wod-toolbar">
+      <div class="wod-date-strip" id="wod-date-strip" role="tablist" aria-label="와드 날짜 선택"></div>
+      <input type="search" id="wod-search" class="wod-search" placeholder="동작 또는 날짜 검색 (예: deadlift, 261210)" />
+    </div>
+
+    <div class="wod-wrap" id="wod-detail">
+      <div>
+        <span class="wod-date" id="wod-date-badge">261211 (금)</span>
+        <div class="wod-format" id="wod-format">4 ROUNDS FOR TIME</div>
+        <ul class="wod-list" id="wod-list"></ul>
+        <div class="wod-cap" id="wod-cap">* TIME CAP : 18 MIN</div>
+        <p class="wod-note">모든 동작과 무게는 수업 중 코치의 안내에 따라 개인 수준에 맞게 조절합니다.</p>
+      </div>
+      <div id="wod-poster-wrap">
+        <img src="wod-today.png" alt="오늘의 WOD 포스터" class="wod-poster" id="wod-poster-img" />
+      </div>
+    </div>
+
+    <div class="wod-records-box">
+      <div class="records-head">
+        <div class="records-title">
+          와드 기록 사진 <span class="records-count" id="records-count">0</span>
+        </div>
+        <button type="button" class="btn btn-secondary" id="toggle-record-form" style="padding: 8px 14px; font-size: 0.82rem;">+ 기록 사진 올리기</button>
+      </div>
+
+      <form class="record-form" id="record-form" style="display: none;">
+        <div class="record-form-row">
+          <input type="text" id="rec-author" class="record-input" placeholder="이름 (예: 코치 / 홍길동)" maxlength="30" />
+          <input type="text" id="rec-note" class="record-input" placeholder="메모 (예: 전 타임 기록 보드 / Rx 12:30)" maxlength="200" />
+        </div>
+        <div class="record-file-row">
+          <label class="file-label">
+            📷 사진 선택하기
+            <input type="file" id="rec-file" accept="image/*" />
+          </label>
+          <button type="submit" class="btn btn-primary" id="rec-submit" style="padding: 8px 16px; font-size: 0.84rem;" disabled>등록하기</button>
+        </div>
+        <img id="rec-preview" class="record-preview" alt="선택한 기록 사진 미리보기" />
+        <div class="record-status" id="rec-status">화이트보드나 운동 인증 사진을 선택해 주세요.</div>
+      </form>
+
+      <div class="records-grid" id="records-grid"></div>
+    </div>
+  </section>
+
+  <!-- Schedule -->
+  <section class="section" id="schedule">
+    <div class="sec-head">
+      <div class="sec-eyebrow">CLASS SCHEDULE</div>
+      <h2 class="sec-title">수업 시간표</h2>
+      <p class="sec-desc">출근 전 얼리버드부터 점심·퇴근 후 야간까지, 하루 9개 정규 수업을 운영합니다.</p>
+    </div>
+
+    <div class="tabs" role="tablist">
+      <button class="tab-btn active" data-tab="weekday" role="tab" aria-selected="true">평일 (월–금)</button>
+      <button class="tab-btn" data-tab="saturday" role="tab" aria-selected="false">토요일</button>
+    </div>
+
+    <div class="schedule-panel active" id="tab-weekday">
+      <div class="sched-group-title">정규 그룹 클래스 (WOD)</div>
+      <div class="time-chips">
+        <div class="time-chip">06:30<small>얼리버드</small></div>
+        <div class="time-chip">07:30<small>오전</small></div>
+        <div class="time-chip">11:30<small>런치</small></div>
+        <div class="time-chip">12:30<small>런치</small></div>
+        <div class="time-chip">16:30<small>오후</small></div>
+        <div class="time-chip">17:30<small>저녁</small></div>
+        <div class="time-chip">18:30<small>저녁</small></div>
+        <div class="time-chip">19:30<small>저녁</small></div>
+        <div class="time-chip">20:30<small>야간</small></div>
+      </div>
+      <p class="closed-note">자율운동(오픈짐) 08:30–11:30 · 13:30–16:30 · 21:30–22:30 | 운영시간 06:00–23:00 (일·공휴일 휴무)</p>
+    </div>
+
+    <div class="schedule-panel" id="tab-saturday">
+      <div class="sched-group-title">정규 그룹 클래스 (WOD)</div>
+      <div class="time-chips">
+        <div class="time-chip">12:00<small>토요 클래스</small></div>
+      </div>
+      <p class="closed-note">수업 외 시간(10:00–12:00, 13:00–14:00) 자율운동 가능 | 일·공휴일 휴무</p>
+    </div>
+  </section>
+
+  <!-- Pricing (Regular Membership Focus) -->
+  <section class="section" id="pricing">
+    <div class="sec-head">
+      <div class="sec-eyebrow">REGULAR MEMBERSHIP</div>
+      <h2 class="sec-title">정규 회원권 안내</h2>
+      <p class="sec-desc">선릉점에서 꾸준한 운동 루틴을 만들고 건강한 신체 변화를 완성할 정규 멤버십입니다.</p>
+    </div>
+
+    <div class="pricing-grid">
+      <div class="price-box">
+        <div>
+          <div class="price-box-head">
+            <h3>1개월 정규 회원권</h3>
+            <span class="tag-sub">입문 &amp; 루틴 형성</span>
+          </div>
+          <div class="price-hero">
+            <span class="price-num">270,000</span><span class="price-unit">원</span>
+          </div>
+          <ul class="benefit-list">
+            <li>하루 9타임 정규 클래스 자유 출석</li>
+            <li>크로스핏 Level 2 코치진 직접 지도</li>
+            <li>수업 외 자율운동(오픈짐) 시간 이용 가능</li>
+            <li>개별 샤워실 및 건물 내 무료 주차 지원</li>
+          </ul>
+        </div>
+        <a href="tel:025010660" class="btn btn-secondary btn-full">02-501-0660 등록 문의</a>
+      </div>
+
+      <div class="price-box highlight">
+        <div>
+          <div class="price-box-head">
+            <h3>3개월 정규 회원권</h3>
+            <span class="tag-pill">BEST CHOICE</span>
+          </div>
+          <div class="price-hero">
+            <span class="price-num">650,000</span><span class="price-unit">원</span>
+            <span class="price-badge">월 약 21.6만 · 16만원 절약 혜택</span>
+          </div>
+          <ul class="benefit-list">
+            <li>하루 9타임 정규 클래스 자유 출석</li>
+            <li>크로스핏 Level 2 코치진 직접 지도</li>
+            <li>수업 외 자율운동(오픈짐) 시간 이용 가능</li>
+            <li>개별 샤워실 및 건물 내 무료 주차 지원</li>
+            <li>꾸준한 운동 습관과 체력 변화에 가장 추천</li>
+          </ul>
+        </div>
+        <a href="tel:025010660" class="btn btn-primary btn-full">3개월 회원권 등록 문의</a>
+      </div>
+    </div>
+
+    <div class="pricing-sub-note">
+      <span>💡 타 박스 회원 드랍인(1일 30,000원) 및 1·2주 단기권 이용은 아래 Q&amp;A 및 전화(02-501-0660)로 안내해 드립니다.</span>
+    </div>
+  </section>
+
+  <!-- FAQ (Q&A) -->
+  <section class="section" id="faq">
+    <div class="sec-head">
+      <div class="sec-eyebrow">Q&amp;A</div>
+      <h2 class="sec-title">자주 묻는 질문</h2>
+      <p class="sec-desc">정규 수업 등록, 방문 드랍인, 시설 이용에 대해 자주 묻는 질문입니다.</p>
+    </div>
+    <div class="faq-list">
+      <div class="faq-item open">
+        <button class="faq-q" type="button">
+          <span>크로스핏이 처음이거나 체력이 약해도 정규 수업을 들을 수 있나요?</span>
+          <span class="faq-icon">−</span>
+        </button>
+        <div class="faq-a">
+          네, 전혀 문제없습니다! 크로스핏의 핵심은 모든 동작의 난이도와 무게를 개인 체력에 맞추는 '스케일링(Scaling)'입니다. 레벨2(CF-L2) 전문 코치진이 첫날부터 부상 없이 안전하고 재미있게 운동하실 수 있도록 1:1 눈높이로 지도해 드립니다.
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" type="button">
+          <span>하루 중 정해진 시간 외에 다른 수업 타임에도 갈 수 있나요?</span>
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-a">
+          네, 정규 회원은 평일 06:30부터 20:30까지 운영되는 9개 정규 클래스와 토요일 12:00 수업 중 본인의 일정에 맞는 시간에 자유롭게 출석하시면 됩니다. 스케줄이 유동적인 직장인 분들도 꾸준히 운동하시기 좋습니다.
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" type="button">
+          <span>주차와 샤워 시설은 어떻게 되어 있나요?</span>
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-a">
+          갑신빌딩 내 무료 주차가 가능하며, 박스 안에 개별 샤워실이 완비되어 있습니다. 출근 전 새벽 수업을 듣고 바로 출근하시거나 퇴근 후 운동 후 개운하게 귀가하실 수 있습니다.
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" type="button">
+          <span>타 박스 회원 드랍인(1일 방문)이나 단기 이용도 가능한가요?</span>
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-a">
+          네, 상시 드랍인이 가능합니다. 별도의 사전 예약 없이 수업 시간표에 맞춰 방문하시면 되며, 1회 이용 요금은 30,000원입니다. 출장이나 단기 체류 회원을 위한 1주(100,000원)·2주(170,000원) 단기 이용권도 마련되어 있습니다.
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" type="button">
+          <span>수업 외 자율운동(오픈짐)도 이용할 수 있나요?</span>
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-a">
+          정규 회원은 수업 외 시간(평일 08:30–11:30, 13:30–16:30, 21:30–22:30 및 토요일 10:00–12:00, 13:00–14:00)에 자유롭게 개인 보강 운동 및 스트레칭을 하실 수 있습니다.
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" type="button">
+          <span>정규 회원 등록 및 상담은 어떻게 신청하나요?</span>
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-a">
+          전화(02-501-0660) 또는 인스타그램(@cfgnsl) DM으로 연락 주시거나, 박스 운영 시간(평일 06:00~23:00)에 선릉로 418 갑신빌딩 지하 1층으로 직접 방문해 주시면 시설 안내와 함께 친절히 상담해 드립니다.
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Location & Contact -->
+  <section class="section" id="location">
+    <div class="sec-head">
+      <div class="sec-eyebrow">LOCATION &amp; CONTACT</div>
+      <h2 class="sec-title">오시는 길 및 문의</h2>
+    </div>
+
+    <div class="loc-grid">
+      <div class="loc-card">
+        <div class="info-rows">
+          <div class="info-row">
+            <strong>상호</strong>
+            <span>CFGN TRAINING 선릉점</span>
+          </div>
+          <div class="info-row">
+            <strong>주소</strong>
+            <span>서울특별시 강남구 선릉로 418 지하 1층 (대치동 898, 갑신빌딩 B1)<br />선릉역 2번 출구 도보 약 3분 (200m)</span>
+          </div>
+          <div class="info-row">
+            <strong>운영시간</strong>
+            <span>평일 06:00 – 23:00 · 토요일 10:00 – 14:00 (일·공휴일 휴무)</span>
+          </div>
+          <div class="info-row">
+            <strong>전화 / 인스타그램</strong>
+            <span>02-501-0660 · @cfgnsl</span>
+          </div>
+        </div>
+
+        <div class="hero-actions">
+          <a href="tel:025010660" class="btn btn-primary">전화 문의하기</a>
+          <a href="https://www.instagram.com/cfgnsl/" target="_blank" rel="noopener" class="btn btn-secondary">인스타그램 @cfgnsl</a>
+        </div>
+      </div>
+
+      <div class="map-frame-wrap">
+        <iframe
+          class="map-frame"
+          src="embed/googlemap/37.502253,127.050318,16"
+          title="CFGN TRAINING 선릉점 위치 지도"
+        ></iframe>
+        <div class="map-links">
+          <a class="chip-link lime" href="https://maps.google.com/?cid=2978704278351358851&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA" target="_blank" rel="noopener">구글 지도 열기</a>
+          <a class="chip-link" href="https://m.place.naver.com/place/36298384/home" target="_blank" rel="noopener">네이버 플레이스</a>
+          <a class="chip-link" href="https://place.map.kakao.com/23349139" target="_blank" rel="noopener">카카오맵</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <span>CFGN TRAINING 선릉점 · 서울 강남구 선릉로 418 갑신빌딩 B1</span>
+    <span>문의 02-501-0660 · @cfgnsl</span>
+  </footer>
+
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true">
+    <button type="button" class="lightbox-close" id="lightbox-close" aria-label="닫기">✕</button>
+    <img id="lightbox-img" src="" alt="기록 사진 크게 보기" />
+  </div>
+
+  <script>
+    // 정적 호스팅(GitHub Pages) 배포본: 백엔드(api/...)가 없으므로 업로드 UI와 서버 조회를 끕니다.
+    // 와드 51일치 조회·검색과 화이트보드 기록 사진 보기는 그대로 동작합니다.
+    const STATIC_HOST = true;
+
+    // WOD Archive Data (9월~12월 인스타 51일치 반영)
+    const WODS = [
+  {
+    "id": "261211",
+    "label": "261211 (금)",
+    "format": "4 ROUNDS FOR TIME",
+    "items": [
+      [
+        "15 BURPEE BOX JUMP OVERS",
+        "24 / 20 INCH"
+      ],
+      [
+        "30 DB HANG SNATCHES",
+        "50 / 35 LB"
+      ],
+      [
+        "15 TOES TO BARS",
+        "SCALING OK"
+      ]
+    ],
+    "cap": "* TIME CAP : 18 MIN",
+    "poster": "wod-today.png"
+  },
+  {
+    "id": "261210",
+    "label": "261210 (목)",
+    "format": "STRENGTH + EMOM",
+    "items": [
+      [
+        "1. BENCH PRESS",
+        "10-10-10-10-10 REPS"
+      ],
+      [
+        "2. E2MOM 10MIN · BIKE",
+        "10 / 8 CAL"
+      ]
+    ],
+    "cap": "",
+    "poster": ""
+  },
+  {
+    "id": "261209",
+    "label": "261209 (수)",
+    "format": "AMRAP 15 MIN",
+    "items": [
+      [
+        "400M RUN + 21 DEADLIFTS",
+        "185 / 125 LB"
+      ],
+      [
+        "400M RUN + 15 DEADLIFTS",
+        "225 / 155 LB"
+      ],
+      [
+        "400M RUN + 9 DEADLIFTS",
+        "275 / 185 LB"
+      ],
+      [
+        "400M RUN + MAX DEADLIFTS",
+        "315 / 205 LB"
+      ]
+    ],
+    "cap": "",
+    "poster": ""
+  },
+  {
+    "id": "261208",
+    "label": "261208 (화)",
+    "format": "FOR LOAD + FOR TIME",
+    "items": [
+      [
+        "1. 1 HANG SQUAT CLEAN",
+        "FOR LOAD"
+      ],
+      [
+        "2. 21 HANG SQUAT CLEANS + 21 PULL-UPS",
+        "95 / 65 LB"
+      ],
+      [
+        "15 HANG SQUAT CLEANS + 15 C2B PULL-UPS",
+        "135 / 95 LB"
+      ],
+      [
+        "9 HANG SQUAT CLEANS + 9 BAR MUSCLE-UPS",
+        "165 / 115 LB"
+      ]
+    ],
+    "cap": "* TIME CAP : 12 MIN",
+    "poster": ""
+  },
+  {
+    "id": "261207",
+    "label": "261207 (월)",
+    "format": "STRENGTH + FOR TIME",
+    "items": [
+      [
+        "1. SHOULDER PRESS",
+        "3 REPS × 5 SETS"
+      ],
+      [
+        "2. 18-14-10-6 SINGLE-LEG SQUATS",
+        "FOR TIME"
+      ],
+      [
+        "DUMBBELL PUSH PRESSES",
+        "50 / 35 LB DBs"
+      ],
+      [
+        "4 WALL WALKS AFTER EACH SET",
+        ""
+      ]
+    ],
+    "cap": "* TIME CAP : 10 MIN",
+    "poster": ""
+  },
+  {
+    "id": "261204",
+    "label": "261204 (금)",
+    "format": "AMRAP 9 MIN",
+    "items": [
+      [
+        "5-7-9-11-13 BURPEE PULL-UPS",
+        "LADDER"
+      ],
+      [
+        "DEADLIFTS",
+        "315 / 205 LB"
+      ],
+      [
+        "THEN MAX BAR MUSCLE-UPS",
+        "IN REMAINING TIME"
+      ]
+    ],
+    "cap": "",
+    "poster": ""
+  },
+  {
+    "id": "261203",
+    "label": "261203 (목)",
+    "format": "E2MOM 32 MIN",
+    "items": [
+      [
+        "1. BIKE",
+        "30 / 24 CAL"
+      ],
+      [
+        "2. GHD SIT-UPS",
+        "30 REPS"
+      ],
+      [
+        "3. RUN",
+        "300M"
+      ],
+      [
+        "4. FARMERS CARRY",
+        "150 FT · 90 / 60 LB"
+      ]
+    ],
+    "cap": "",
+    "poster": ""
+  },
+  {
+    "id": "261202",
+    "label": "261202 (수)",
+    "format": "STRENGTH + ON A 12-MINUTE CLOCK",
+    "items": [
+      [
+        "01. BACK SQUAT",
+        "3-3-3-3-3"
+      ],
+      [
+        "02. 4 ROUNDS OF 15 / 12 CAL ROW",
+        ""
+      ],
+      [
+        "50FT DB FRONT RACK WALKING LUNGES",
+        "50 / 35 LB DBs"
+      ],
+      [
+        "MAX CALORIES ON THE ROWER",
+        "WITH REMAINING TIME"
+      ]
+    ],
+    "cap": "",
+    "poster": ""
+  },
+  {
+    "id": "261201",
+    "label": "261201 (화)",
+    "format": "\"HELEN\" · 3 ROUNDS FOR TIME",
+    "items": [
+      [
+        "400M RUN",
+        ""
+      ],
+      [
+        "21 KETTLEBELL SWINGS",
+        "24 / 16 KG"
+      ],
+      [
+        "12 PULL-UPS",
+        ""
+      ]
+    ],
+    "cap": "* TIME CAP : 15 MIN",
+    "poster": ""
+  },
+  {
+    "id": "261130",
+    "label": "261130 (월)",
+    "format": "FOR TIME",
+    "items": [
+      [
+        "100 DOUBLE-UNDERS",
+        ""
+      ],
+      [
+        "7 BARBELL COMPLEXES",
+        "115 / 75 LB"
+      ],
+      [
+        "25 TOES-TO-BARS",
+        ""
+      ],
+      [
+        "7 BARBELL COMPLEXES + 25 TOES-TO-BARS + 7 BARBELL COMPLEXES",
+        "REPEAT"
+      ],
+      [
+        "100 DOUBLE-UNDERS",
+        ""
+      ],
+      [
+        "* BARBELL COMPLEX = 1 POWER CLEAN + 1 FRONT SQUAT + 1 PUSH PRESS + 1 THRUSTER",
+        "ALL SETS UNBROKEN"
+      ]
+    ],
+    "cap": "* TIME CAP : 15 MIN",
+    "poster": ""
+  },
+  {
+    "id": "261127",
+    "label": "261127 (금)",
+    "format": "AMRAP 20 MIN",
+    "items": [
+      [
+        "40 / 36 CAL BIKE",
+        ""
+      ],
+      [
+        "40 BACK SQUATS",
+        "135 / 95 LB"
+      ],
+      [
+        "* TEAM OF 2",
+        ""
+      ]
+    ],
+    "cap": "",
+    "poster": ""
+  },
+  {
+    "id": "261126",
+    "label": "261126 (목)",
+    "format": "FOR TIME",
+    "items": [
+      [
+        "15 BAR MUSCLE-UPS / 30 PULL-UPS",
+        ""
+      ],
+      [
+        "45 LINE FACING BURPEES",
+        ""
+      ],
+      [
+        "12 BAR MUSCLE-UPS / 24 PULL-UPS",
+        ""
+      ],
+      [
+        "36 LINE FACING BURPEES",
+        ""
+      ],
+      [
+        "9 BAR MUSCLE-UPS / 18 PULL-UPS",
+        ""
+      ],
+      [
+        "27 LINE FACING BURPEES",
+        ""
+      ]
+    ],
+    "cap": "* TIME CAP : 15 MIN",
+    "poster": ""
+  },
+  {
+    "id": "261125",
+    "label": "261125 (수)",
+    "format": "FOR TIME",
+    "items": [
+      [
+        "50 / 40 CAL ROW",
+        ""
+      ],
+      [
+        "35 TOES TO BARS",
+        ""
+      ],
+      [
+        "50 WALL BALL SHOTS",
+        "20 / 14 LB"
+      ],
+      [
+        "20 50FT (25x2) SHUTTLE RUN",
+        ""
+      ],
+      [
+        "50 WALL BALL SHOTS",
+        ""
+      ],
+      [
+        "35 TOES TO BARS",
+        ""
+      ],
+      [
+        "50 / 40 CAL ROW",
+        ""
+      ]
+    ],
+    "cap": "* TIME CAP : 20 MIN",
+    "poster": ""
+  },
+  {
+    "id": "261124",
+    "label": "261124 (화)",
+    "format": "EMOM + AMRAP",
+    "items": [
+      [
+        "1. EMOM 10MIN · 1 CLEAN & JERK",
+        ""
+      ],
+      [
+        "2. AMRAP 10MIN · 3 ROUNDS",
+        "100FT DB FARMERS CARRY + 5 WALL WALKS"
+      ],
+      [
+        "3 ROUNDS",
+        "100FT DB FARMERS CARRY + 10 HANDSTAND PUSH-UPS"
+      ],
+      [
+        "3 ROUNDS",
+        "100FT DB FARMERS CARRY + 50FT HANDSTAND WALK"
+      ]
+    ],
+    "cap": "* 50 / 35 LB DBs",
+    "poster": ""
+  },
+  {
+    "id": "261123",
+    "label": "261123 (월)",
+    "format": "STRENGTH + FOR TIME",
+    "items": [
+      [
+        "1. DEADLIFTS (STOP & GO)",
+        "3-3-3-3-3 REPS"
+      ],
+      [
+        "2. 21-15-15-15-9 SNATCHES",
+        "75 / 55 LB"
+      ],
+      [
+        "21-15-15-15-9 BOX JUMP OVERS",
+        "24 / 20 INCH"
+      ]
+    ],
+    "cap": "* TIME CAP : 10 MIN",
+    "poster": ""
+  },
+  {
+    "id": "261120",
+    "label": "261120 (금)",
+    "format": "EMOM 40 MIN",
+    "items": [
+      [
+        "1. ROW",
+        "15 / 12 CAL"
+      ],
+      [
+        "2. DB BENCH PRESSES",
+        "15 REPS · 50 / 35 LB"
+      ],
+      [
+        "3. ROW",
+        "15 / 12 CAL"
+      ],
+      [
+        "4. PUSH-UPS",
+        "15 REPS"
+      ]
+    ],
+    "cap": "",
+    "poster": ""
+  },
+  {
+    "id": "261119",
+    "label": "261119 (목)",
+    "format": "FOR TIME",
+    "items": [
+      [
+        "21 BOX JUMPS",
+        "30 / 24 INCH"
+      ],
+      [
+        "1000 / 800M BIKE",
+        ""
+      ],
+      [
+        "21 HANG POWER CLEANS",
+        "135 / 95 LB"
+      ],
+      [
+        "15 BOX JUMPS + 1000/800M BIKE",
+        ""
+      ],
+      [
+        "15 HANG POWER CLEANS",
+        "155 / 105 LB"
+      ],
+      [
+        "9 BOX JUMPS + 1000/800M BIKE",
+        ""
+      ],
+      [
+        "9 HANG POWER CLEANS",
+        "185 / 125 LB"
+      ]
+    ],
+    "cap": "* TIME CAP : 18 MIN",
+    "poster": ""
+  },
+  {
+    "id": "261118",
+    "label": "261118 (수)",
+    "format": "3 ROUNDS FOR TIME",
+    "items": [
+      [
+        "20 ALTERNATING DB SNATCHES",
+        "50 / 35 LB"
+      ],
+      [
+        "20 BURPEES OVER THE DUMBBELL",
+        ""
+      ],
+      [
+        "20 TOES TO BARS",
+        ""
+      ]
+    ],
+    "cap": "* TIME CAP : 15 MIN",
+    "poster": ""
+  },
+  {
+    "id": "261117",
+    "label": "261117 (화)",
+    "format": "FOR TIME",
+    "items": [
+      [
+        "30 / 24 CAL ROW",
+        ""
+      ],
+      [
+        "30 WALL BALL SHOTS",
+        "30 / 20 LB"
+      ],
+      [
+        "20 BAR MUSCLE-UPS",
+        ""
+      ],
+      [
+        "40 WALL BALL SHOTS",
+        ""
+      ],
+      [
+        "15 RING MUSCLE-UPS",
+        ""
+      ],
+      [
+        "50 WALL BALL SHOTS",
+        ""
+      ]
+    ],
+    "cap": "* TIME CAP : 16 MIN",
+    "poster": ""
+  },
+  {
+    "id": "261116",
+    "label": "261116 (월)",
+    "format": "FOR LOAD + SNATCH DEADLIFTS",
+    "items": [
+      [
+        "1. 1 SNATCH + 1 OVERHEAD SQUAT",
+        "FOR LOAD"
+      ],
+      [
+        "2. SNATCH DEADLIFTS",
+        "3-3-3-3-3 REPS"
+      ]
+    ],
+    "cap": "",
+    "poster": ""
+  },
+  {
+    "id": "261113",
+    "label": "261113 (금)",
+    "format": "1MIN ON / 1MIN OFF x 10 SETS",
+    "items": [
+      [
+        "10 UNBROKEN POWER CLEAN",
+        "135 / 95 LB"
+      ]
+    ],
+    "cap": "",
+    "poster": ""
+  },
+  {
+    "id": "261112",
+    "label": "261112 (목)",
+    "format": "STRENGTH + EMOM",
+    "items": [
+      [
+        "1. BENCH PRESS",
+        "5 REPS x 5 SETS (75%)"
+      ],
+      [
+        "2. EMOM UNTIL FAILURE · TOES TO BAR",
+        "START 1 REP, +1 REP EVERY 1MIN"
+      ]
+    ],
+    "cap": "",
+    "poster": ""
+  },
+  {
+    "id": "261111",
+    "label": "261111 (수)",
+    "format": "\"CHAD\" · FOR TIME",
+    "items": [
+      [
+        "1000 BOX STEP UPS",
+        "20 INCH · 45 / 35 LB VEST OR BACKPACK"
+      ],
+      [
+        "SCALING",
+        "750 / 500 REPS · BODYWEIGHT / LIGHTER LOAD"
+      ]
+    ],
+    "cap": "* 수업 공지: 오후 4시 30분부터 오픈짐 운영",
+    "poster": ""
+  },
+  {
+    "id": "261110",
+    "label": "261110 (화)",
+    "format": "STRENGTH + 5 ROUNDS FOR TIME",
+    "items": [
+      [
+        "1. BACK SQUAT",
+        "HEAVY SINGLE"
+      ],
+      [
+        "2. 4 WALL WALKS",
+        ""
+      ],
+      [
+        "8 CHEST-TO-WALL HANDSTAND PUSH-UPS",
+        ""
+      ],
+      [
+        "48 DOUBLE-UNDERS",
+        ""
+      ]
+    ],
+    "cap": "* TIME CAP : 15 MIN",
+    "poster": ""
+  },
+  {
+    "id": "261109",
+    "label": "261109 (월)",
+    "format": "3 ROUNDS FOR TIME",
+    "items": [
+      [
+        "20 / 16 CAL ROW",
+        ""
+      ],
+      [
+        "10 THRUSTERS",
+        "135 / 95 LB"
+      ],
+      [
+        "20 CHEST TO BAR PULL-UPS",
+        ""
+      ]
+    ],
+    "cap": "* TIME CAP : 12 MIN",
+    "poster": ""
+  },
+  {
+    "id": "261106",
+    "label": "261106 (금)",
+    "format": "STRENGTH + EVERY 2MIN x 5SETS",
+    "items": [
+      [
+        "1. DEADLIFT",
+        "HEAVY SINGLE"
+      ],
+      [
+        "2. 15 DEADLIFTS",
+        "225 / 155 LB"
+      ],
+      [
+        "MAX CAL ROW",
+        "* TOTAL REPS"
+      ]
+    ],
+    "cap": "",
+    "poster": ""
+  },
+  {
+    "id": "261105",
+    "label": "261105 (목)",
+    "format": "AMRAP 12 MIN",
+    "items": [
+      [
+        "15 PULL-UPS",
+        ""
+      ],
+      [
+        "3 SQUAT CLEANS",
+        "245 / 165 LB"
+      ]
+    ],
+    "cap": "",
+    "poster": ""
+  },
+  {
+    "id": "261104",
+    "label": "261104 (수)",
+    "format": "EMOM 24 MIN",
+    "items": [
+      [
+        "1. ROW",
+        "20 / 16 CAL"
+      ],
+      [
+        "2. RING DIPS OR RING PUSH-UPS",
+        "20 / 16 REPS"
+      ],
+      [
+        "3. BOX JUMP OVER AND STEP DOWN",
+        "20 REPS · 24 / 20 INCH"
+      ],
+      [
+        "4. REST",
+        ""
+      ]
+    ],
+    "cap": "",
+    "poster": ""
+  },
+  {
+    "id": "261103",
+    "label": "261103 (화)",
+    "format": "STRENGTH + AMRAP 4MIN x 3SETS",
+    "items": [
+      [
+        "1. BACK SQUAT",
+        "5 REPS x 3 SETS"
+      ],
+      [
+        "5 DEVIL PRESSES (SNATCH ONLY)",
+        "50 / 35 LB DBs"
+      ],
+      [
+        "7 CHEST TO BAR PULL-UPS",
+        ""
+      ]
+    ],
+    "cap": "* REST 2 MIN",
+    "poster": ""
+  },
+  {
+    "id": "261102",
+    "label": "261102 (월)",
+    "format": "EMOM 10MIN + AMRAP 9MIN",
+    "items": [
+      [
+        "1. EMOM 10MIN · ODD: 20/16 CAL BIKE",
+        ""
+      ],
+      [
+        "EMOM 10MIN · EVEN: 8 UNBROKEN CLEAN & JERKS",
+        "135 / 95 LB"
+      ],
+      [
+        "2. AMRAP 9MIN · 25FT HANDSTAND WALK OR 3 WALL WALKS",
+        ""
+      ],
+      [
+        "9 TOES-TO-BARS",
+        ""
+      ]
+    ],
+    "cap": "",
+    "poster": ""
+  },
+  {
+    "id": "261023",
+    "label": "261023 (금)",
+    "format": "FOR TIME",
+    "items": [
+      [
+        "40 PULL-UPS",
+        ""
+      ],
+      [
+        "30 CHEST TO BAR PULL-UPS",
+        ""
+      ],
+      [
+        "20 BAR MUSCLE-UPS",
+        ""
+      ],
+      [
+        "10 RING MUSCLE-UPS",
+        ""
+      ],
+      [
+        "* START & EVERY 1 MIN: 30 DOUBLE-UNDERS",
+        ""
+      ]
+    ],
+    "cap": "* TIME CAP : 15 MIN",
+    "poster": ""
+  },
+  {
+    "id": "261022",
+    "label": "261022 (목)",
+    "format": "STRENGTH + 4 ROUNDS FOR TIME",
+    "items": [
+      [
+        "1. BENCH PRESS",
+        "HEAVY SINGLE, THEN 80% MAX REPS"
+      ],
+      [
+        "2. 25 DEADLIFTS",
+        "185 / 125 LB"
+      ],
+      [
+        "25 PUSH-UPS",
+        ""
+      ]
+    ],
+    "cap": "* TIME CAP : 15 MIN",
+    "poster": ""
+  },
+  {
+    "id": "261021",
+    "label": "261021 (수)",
+    "format": "10 ROUNDS FOR TIME",
+    "items": [
+      [
+        "10 TOES-TO-BARS",
+        ""
+      ],
+      [
+        "10 BURPEES TO A TARGET",
+        "6 INCHES ABOVE OVERHEAD REACH"
+      ]
+    ],
+    "cap": "* TIME CAP : 20 MIN",
+    "poster": ""
+  },
+  {
+    "id": "261020",
+    "label": "261020 (화)",
+    "format": "EMOM + STRENGTH",
+    "items": [
+      [
+        "1. EMOM 14MIN · ODD: 3 POWER CLEANS",
+        "70~80% OF 1RM CLEAN"
+      ],
+      [
+        "EMOM 14MIN · EVEN: REST",
+        ""
+      ],
+      [
+        "2. BACK SQUAT",
+        "4 REPS x 4 SETS (80~85%)"
+      ]
+    ],
+    "cap": "",
+    "poster": ""
+  },
+  {
+    "id": "261019",
+    "label": "261019 (월)",
+    "format": "STRENGTH + 3 ROUNDS FOR TIME",
+    "items": [
+      [
+        "1. PUSH PRESS",
+        "3 REPS x 5 SETS"
+      ],
+      [
+        "2. 20 HANDSTAND PUSH-UPS",
+        ""
+      ],
+      [
+        "40 / 32 CAL ROW",
+        ""
+      ]
+    ],
+    "cap": "* TIME CAP : 12 MIN",
+    "poster": ""
+  },
+  {
+    "id": "261016",
+    "label": "261016 (금)",
+    "format": "FOR TIME · TEAM OF 3",
+    "items": [
+      [
+        "300 BENCH PRESSES",
+        ""
+      ],
+      [
+        "300 DEADLIFTS",
+        ""
+      ],
+      [
+        "300 / 240 CAL BIKE",
+        ""
+      ]
+    ],
+    "cap": "* TEAM OF 3 · NO TIME CAP",
+    "poster": ""
+  },
+  {
+    "id": "261015",
+    "label": "261015 (목)",
+    "format": "FOR TIME",
+    "items": [
+      [
+        "50 STRICT PULL-UPS",
+        ""
+      ],
+      [
+        "* EVERY TIME YOU BREAK: 10 BARBELL FRONT RACK STEP LUNGES",
+        "F 125 LB / M 185 LB"
+      ]
+    ],
+    "cap": "* TIME CAP : 15 MIN",
+    "poster": ""
+  },
+  {
+    "id": "261014",
+    "label": "261014 (수)",
+    "format": "20 ROUNDS FOR TIME",
+    "items": [
+      [
+        "21 DOUBLE-UNDERS",
+        ""
+      ],
+      [
+        "7 LINE FACING BURPEES",
+        ""
+      ],
+      [
+        "* AT 0:00 AND 10:00: 500M ROW",
+        ""
+      ]
+    ],
+    "cap": "* NO TIME CAP",
+    "poster": ""
+  },
+  {
+    "id": "261013",
+    "label": "261013 (화)",
+    "format": "FOR LOAD + BACK SQUAT",
+    "items": [
+      [
+        "1. 1 POWER CLEAN + 1 HANG SQUAT CLEAN + 1 JERK",
+        "FOR LOAD"
+      ],
+      [
+        "2. BACK SQUAT",
+        "3 REPS x 5 SETS (80~85% of 1RM)"
+      ]
+    ],
+    "cap": "",
+    "poster": ""
+  },
+  {
+    "id": "261012",
+    "label": "261012 (월)",
+    "format": "STRENGTH + AMRAP 2MIN ON/OFF",
+    "items": [
+      [
+        "1. SHOULDER PRESS",
+        "3RM, THEN 10 REPS x 2 SETS (75% of 3RM)"
+      ],
+      [
+        "2. 20 / 16 CAL ROW",
+        ""
+      ],
+      [
+        "15 TOES-TO-BARS",
+        ""
+      ],
+      [
+        "MAX UNBROKEN POWER CLEANS",
+        "135 / 95 LB"
+      ]
+    ],
+    "cap": "* AMRAP 2MIN ON / 2MIN OFF x 4 SETS",
+    "poster": ""
+  },
+  {
+    "id": "261008",
+    "label": "261008 (목)",
+    "format": "FOR TIME",
+    "items": [
+      [
+        "250FT D-BALL BEAR HUG CARRY + 35 TOES TO BARS",
+        ""
+      ],
+      [
+        "200FT + 30 TOES TO BARS",
+        ""
+      ],
+      [
+        "150FT + 25 TOES TO BARS",
+        ""
+      ],
+      [
+        "100FT + 20 TOES TO BARS",
+        ""
+      ],
+      [
+        "50FT + 15 TOES TO BARS",
+        ""
+      ],
+      [
+        "D-BALL",
+        "70 / 50 KG"
+      ]
+    ],
+    "cap": "* TIME CAP : 20 MIN",
+    "poster": ""
+  },
+  {
+    "id": "261007",
+    "label": "261007 (수)",
+    "format": "EVERY 6MIN x 6 ROUNDS + EMOM 10MIN",
+    "items": [
+      [
+        "1. 1000 / 900M ROW",
+        "SCORE: TOTAL TIME FOR ALL SIX ROWS"
+      ],
+      [
+        "2. EMOM 10MIN · BAR MUSCLE-UPS OR PULL-UPS",
+        "LOWEST ROUND REPS"
+      ]
+    ],
+    "cap": "",
+    "poster": ""
+  },
+  {
+    "id": "261006",
+    "label": "261006 (화)",
+    "format": "EMOM 10MIN x 2",
+    "items": [
+      [
+        "1. 3 SNATCHES",
+        "MIN 1 · REST MIN 2"
+      ],
+      [
+        "2. 10 PUSH JERKS + MAX FRONT SQUATS",
+        "MIN 1 · REST MIN 2"
+      ]
+    ],
+    "cap": "",
+    "poster": ""
+  },
+  {
+    "id": "261002",
+    "label": "261002 (금)",
+    "format": "AMRAP 10 MIN",
+    "items": [
+      [
+        "3-6-9-12-15... BURPEE BOX JUMP-OVERS",
+        "24 / 20 INCH"
+      ],
+      [
+        "DEADLIFTS",
+        "225 / 155 LB (LADDER WITH BURPEES)"
+      ]
+    ],
+    "cap": "",
+    "poster": ""
+  },
+  {
+    "id": "260930",
+    "label": "260930 (수)",
+    "format": "FOR LOAD + EMOM 10MIN",
+    "items": [
+      [
+        "1. 7 SETS FOR LOAD: 1 HANG POWER SNATCH + 1 OVERHEAD SQUAT + 1 HANG SQUAT SNATCH",
+        "INCREASE LOAD EACH SET"
+      ],
+      [
+        "POST-WORKOUT CHALLENGE · 3 SETS (1+1+1)",
+        "ONE ATTEMPT, HANDS STAY ON BAR"
+      ],
+      [
+        "2. EMOM 10MIN (LOWEST ROUND REPS)",
+        "GHD SIT-UP OR TOES TO BAR"
+      ]
+    ],
+    "cap": "",
+    "poster": ""
+  },
+  {
+    "id": "260929",
+    "label": "260929 (화)",
+    "format": "AMRAP 20 MIN",
+    "items": [
+      [
+        "30-FOOT HANDSTAND WALK",
+        "15FT = 1P"
+      ],
+      [
+        "250-METER ROW",
+        "50M = 1P"
+      ],
+      [
+        "3 L-SIT MUSCLE-UPS",
+        ""
+      ],
+      [
+        "250-METER ROW",
+        ""
+      ]
+    ],
+    "cap": "* 포인트 스코어링 (사진판 기준)",
+    "poster": ""
+  },
+  {
+    "id": "260928",
+    "label": "260928 (월)",
+    "format": "1MIN ON/2MIN OFF x 6SETS + 2MIN ON/2MIN OFF x 5SETS",
+    "items": [
+      [
+        "1. 3 CLEAN & JERKS",
+        "60~80%"
+      ],
+      [
+        "2. 20 CAL BIKE",
+        ""
+      ],
+      [
+        "MAX HANG SQUAT CLEANS",
+        "135 / 95 LB"
+      ]
+    ],
+    "cap": "",
+    "poster": ""
+  },
+  {
+    "id": "260927",
+    "label": "260927 (화)",
+    "format": "STRENGTH + \"CINDY\"",
+    "items": [
+      [
+        "1. BENCH PRESS",
+        "3-3-3-3-3"
+      ],
+      [
+        "2. \"CINDY\" AMRAP 20 MIN · 5 PULL-UPS",
+        ""
+      ],
+      [
+        "10 PUSH-UPS",
+        ""
+      ],
+      [
+        "15 SQUATS",
+        ""
+      ]
+    ],
+    "cap": "",
+    "poster": ""
+  },
+  {
+    "id": "260923",
+    "label": "260923 (수)",
+    "format": "STRENGTH + \"CINDY\" AMRAP 20MIN",
+    "items": [
+      [
+        "1. BENCH PRESS",
+        "3-3-3-3-3"
+      ],
+      [
+        "2. \"CINDY\" · 5 PULL-UPS",
+        ""
+      ],
+      [
+        "10 PUSH-UPS",
+        ""
+      ],
+      [
+        "15 SQUATS",
+        ""
+      ]
+    ],
+    "cap": "",
+    "poster": ""
+  },
+  {
+    "id": "260922",
+    "label": "260922 (화)",
+    "format": "FOR LOAD (IN 10MIN) + STRENGTH",
+    "items": [
+      [
+        "1. 1 SNATCH + 1 HANG SNATCH",
+        "FOR LOAD · IN 10 MIN"
+      ],
+      [
+        "2. BACK SQUATS",
+        "3 REPS x 10 SETS"
+      ]
+    ],
+    "cap": "",
+    "poster": ""
+  },
+  {
+    "id": "260921",
+    "label": "260921 (월)",
+    "format": "STRENGTH + FOR TIME",
+    "items": [
+      [
+        "1. SHOULDER PRESS",
+        "5 REPS x 5 SETS"
+      ],
+      [
+        "2. 25 BOX JUMPS + 15 CLEAN AND JERKS",
+        "24 / 20 INCH · 135 / 95 LB"
+      ],
+      [
+        "25 BOX JUMPS + 12 CLEAN AND JERKS",
+        ""
+      ],
+      [
+        "25 BOX JUMPS + 9 CLEAN AND JERKS",
+        ""
+      ],
+      [
+        "25 BOX JUMPS + 9 CLEAN AND JERKS",
+        ""
+      ]
+    ],
+    "cap": "* TIME CAP : 14 MIN",
+    "poster": ""
+  }
+];
+
+    // Static baseline records (available even on view-only links)
+    const STATIC_RECORDS = [
+  {
+    "id": "static-261210",
+    "wod_date": "261210",
+    "author": "CFGN 화이트보드",
+    "note": "261210 (목) 수업 전체 회원 기록",
+    "created_at": "2026-12-10",
+    "static_src": "ig-boards/board-261210.jpg",
+    "is_static": true
+  },
+  {
+    "id": "static-261209",
+    "wod_date": "261209",
+    "author": "CFGN 화이트보드",
+    "note": "261209 (수) 수업 전체 회원 기록",
+    "created_at": "2026-12-09",
+    "static_src": "ig-boards/board-261209.jpg",
+    "is_static": true
+  },
+  {
+    "id": "static-261208",
+    "wod_date": "261208",
+    "author": "CFGN 화이트보드",
+    "note": "261208 (화) 수업 전체 회원 기록",
+    "created_at": "2026-12-08",
+    "static_src": "ig-boards/board-261208.jpg",
+    "is_static": true
+  },
+  {
+    "id": "static-261207",
+    "wod_date": "261207",
+    "author": "CFGN 화이트보드",
+    "note": "261207 (월) 수업 전체 회원 기록",
+    "created_at": "2026-12-07",
+    "static_src": "ig-boards/board-261207.jpg",
+    "is_static": true
+  },
+  {
+    "id": "static-261204",
+    "wod_date": "261204",
+    "author": "CFGN 화이트보드",
+    "note": "261204 (금) 수업 전체 회원 기록",
+    "created_at": "2026-12-04",
+    "static_src": "ig-boards/board-261204.jpg",
+    "is_static": true
+  },
+  {
+    "id": "static-261203",
+    "wod_date": "261203",
+    "author": "CFGN 화이트보드",
+    "note": "261203 (목) 수업 전체 회원 기록",
+    "created_at": "2026-12-03",
+    "static_src": "ig-boards/board-261203.jpg",
+    "is_static": true
+  },
+  {
+    "id": "static-261202",
+    "wod_date": "261202",
+    "author": "CFGN 화이트보드",
+    "note": "261202 (수) 수업 전체 회원 기록",
+    "created_at": "2026-12-02",
+    "static_src": "ig-boards/board-261202.jpg",
+    "is_static": true
+  },
+  {
+    "id": "static-261201",
+    "wod_date": "261201",
+    "author": "CFGN 화이트보드",
+    "note": "261201 (화) 수업 전체 회원 기록",
+    "created_at": "2026-12-01",
+    "static_src": "ig-boards/board-261201.jpg",
+    "is_static": true
+  },
+  {
+    "id": "static-261130",
+    "wod_date": "261130",
+    "author": "CFGN 화이트보드",
+    "note": "261130 (월) 수업 전체 회원 기록",
+    "created_at": "2026-11-30",
+    "static_src": "ig-boards/board-261130.jpg",
+    "is_static": true
+  },
+  {
+    "id": "static-261127",
+    "wod_date": "261127",
+    "author": "CFGN 화이트보드",
+    "note": "261127 (금) 수업 전체 회원 기록",
+    "created_at": "2026-11-27",
+    "static_src": "ig-boards/board-261127.jpg",
+    "is_static": true
+  },
+  {
+    "id": "static-261126",
+    "wod_date": "261126",
+    "author": "CFGN 화이트보드",
+    "note": "261126 (목) 수업 전체 회원 기록",
+    "created_at": "2026-11-26",
+    "static_src": "ig-boards/board-261126.jpg",
+    "is_static": true
+  },
+  {
+    "id": "static-261125",
+    "wod_date": "261125",
+    "author": "CFGN 화이트보드",
+    "note": "261125 (수) 수업 전체 회원 기록",
+    "created_at": "2026-11-25",
+    "static_src": "ig-boards/board-261125.jpg",
+    "is_static": true
+  },
+  {
+    "id": "static-261124",
+    "wod_date": "261124",
+    "author": "CFGN 화이트보드",
+    "note": "261124 (화) 수업 전체 회원 기록",
+    "created_at": "2026-11-24",
+    "static_src": "ig-boards/board-261124.jpg",
+    "is_static": true
+  },
+  {
+    "id": "static-261123",
+    "wod_date": "261123",
+    "author": "CFGN 화이트보드",
+    "note": "261123 (월) 수업 전체 회원 기록",
+    "created_at": "2026-11-23",
+    "static_src": "ig-boards/board-261123.jpg",
+    "is_static": true
+  },
+  {
+    "id": "static-261120",
+    "wod_date": "261120",
+    "author": "CFGN 화이트보드",
+    "note": "261120 (금) 수업 전체 회원 기록",
+    "created_at": "2026-11-20",
+    "static_src": "ig-boards/board-261120.jpg",
+    "is_static": true
+  },
+  {
+    "id": "static-261119",
+    "wod_date": "261119",
+    "author": "CFGN 화이트보드",
+    "note": "261119 (목) 수업 전체 회원 기록",
+    "created_at": "2026-11-19",
+    "static_src": "ig-boards/board-261119.jpg",
+    "is_static": true
+  },
+  {
+    "id": "static-261118",
+    "wod_date": "261118",
+    "author": "CFGN 화이트보드",
+    "note": "261118 (수) 수업 전체 회원 기록",
+    "created_at": "2026-11-18",
+    "static_src": "ig-boards/board-261118.jpg",
+    "is_static": true
+  },
+  {
+    "id": "static-261117",
+    "wod_date": "261117",
+    "author": "CFGN 화이트보드",
+    "note": "261117 (화) 수업 전체 회원 기록",
+    "created_at": "2026-11-17",
+    "static_src": "ig-boards/board-261117.jpg",
+    "is_static": true
+  },
+  {
+    "id": "static-261116",
+    "wod_date": "261116",
+    "author": "CFGN 화이트보드",
+    "note": "261116 (월) 수업 전체 회원 기록",
+    "created_at": "2026-11-16",
+    "static_src": "ig-boards/board-261116.jpg",
+    "is_static": true
+  },
+  {
+    "id": "static-261113",
+    "wod_date": "261113",
+    "author": "CFGN 화이트보드",
+    "note": "261113 (금) 수업 전체 회원 기록",
+    "created_at": "2026-11-13",
+    "static_src": "ig-boards/board-261113.jpg",
+    "is_static": true
+  },
+  {
+    "id": "static-261112",
+    "wod_date": "261112",
+    "author": "CFGN 화이트보드",
+    "note": "261112 (목) 수업 전체 회원 기록",
+    "created_at": "2026-11-12",
+    "static_src": "ig-boards/board-261112.jpg",
+    "is_static": true
+  },
+  {
+    "id": "static-261111",
+    "wod_date": "261111",
+    "author": "CFGN 화이트보드",
+    "note": "261111 (수) 수업 전체 회원 기록",
+    "created_at": "2026-11-11",
+    "static_src": "ig-boards/board-261111.jpg",
+    "is_static": true
+  },
+  {
+    "id": "static-261110",
+    "wod_date": "261110",
+    "author": "CFGN 화이트보드",
+    "note": "261110 (화) 수업 전체 회원 기록",
+    "created_at": "2026-11-10",
+    "static_src": "ig-boards/board-261110.jpg",
+    "is_static": true
+  },
+  {
+    "id": "static-261109",
+    "wod_date": "261109",
+    "author": "CFGN 화이트보드",
+    "note": "261109 (월) 수업 전체 회원 기록",
+    "created_at": "2026-11-09",
+    "static_src": "ig-boards/board-261109.jpg",
+    "is_static": true
+  },
+  {
+    "id": "static-261106",
+    "wod_date": "261106",
+    "author": "CFGN 화이트보드",
+    "note": "261106 (금) 수업 전체 회원 기록",
+    "created_at": "2026-11-06",
+    "static_src": "ig-boards/board-261106.jpg",
+    "is_static": true
+  },
+  {
+    "id": "static-261105",
+    "wod_date": "261105",
+    "author": "CFGN 화이트보드",
+    "note": "261105 (목) 수업 전체 회원 기록",
+    "created_at": "2026-11-05",
+    "static_src": "ig-boards/board-261105.jpg",
+    "is_static": true
+  },
+  {
+    "id": "static-261104",
+    "wod_date": "261104",
+    "author": "CFGN 화이트보드",
+    "note": "261104 (수) 수업 전체 회원 기록",
+    "created_at": "2026-11-04",
+    "static_src": "ig-boards/board-261104.jpg",
+    "is_static": true
+  },
+  {
+    "id": "static-261103",
+    "wod_date": "261103",
+    "author": "CFGN 화이트보드",
+    "note": "261103 (화) 수업 전체 회원 기록",
+    "created_at": "2026-11-03",
+    "static_src": "ig-boards/board-261103.jpg",
+    "is_static": true
+  },
+  {
+    "id": "static-261102",
+    "wod_date": "261102",
+    "author": "CFGN 화이트보드",
+    "note": "261102 (월) 수업 전체 회원 기록",
+    "created_at": "2026-11-02",
+    "static_src": "ig-boards/board-261102.jpg",
+    "is_static": true
+  },
+  {
+    "id": "static-261022",
+    "wod_date": "261022",
+    "author": "CFGN 화이트보드",
+    "note": "261022 (목) 수업 전체 회원 기록",
+    "created_at": "2026-10-22",
+    "static_src": "ig-boards/board-261022.jpg",
+    "is_static": true
+  },
+  {
+    "id": "static-261021",
+    "wod_date": "261021",
+    "author": "CFGN 화이트보드",
+    "note": "261021 (수) 수업 전체 회원 기록",
+    "created_at": "2026-10-21",
+    "static_src": "ig-boards/board-261021.jpg",
+    "is_static": true
+  },
+  {
+    "id": "static-261020",
+    "wod_date": "261020",
+    "author": "CFGN 화이트보드",
+    "note": "261020 (화) 수업 전체 회원 기록",
+    "created_at": "2026-10-20",
+    "static_src": "ig-boards/board-261020.jpg",
+    "is_static": true
+  },
+  {
+    "id": "static-261019",
+    "wod_date": "261019",
+    "author": "CFGN 화이트보드",
+    "note": "261019 (월) 수업 전체 회원 기록",
+    "created_at": "2026-10-19",
+    "static_src": "ig-boards/board-261019.jpg",
+    "is_static": true
+  },
+  {
+    "id": "static-261016",
+    "wod_date": "261016",
+    "author": "CFGN 화이트보드",
+    "note": "261016 (금) 수업 전체 회원 기록",
+    "created_at": "2026-10-16",
+    "static_src": "ig-boards/board-261016.jpg",
+    "is_static": true
+  },
+  {
+    "id": "static-261015",
+    "wod_date": "261015",
+    "author": "CFGN 화이트보드",
+    "note": "261015 (목) 수업 전체 회원 기록",
+    "created_at": "2026-10-15",
+    "static_src": "ig-boards/board-261015.jpg",
+    "is_static": true
+  },
+  {
+    "id": "static-261014",
+    "wod_date": "261014",
+    "author": "CFGN 화이트보드",
+    "note": "261014 (수) 수업 전체 회원 기록",
+    "created_at": "2026-10-14",
+    "static_src": "ig-boards/board-261014.jpg",
+    "is_static": true
+  },
+  {
+    "id": "static-261013",
+    "wod_date": "261013",
+    "author": "CFGN 화이트보드",
+    "note": "261013 (화) 수업 전체 회원 기록",
+    "created_at": "2026-10-13",
+    "static_src": "ig-boards/board-261013.jpg",
+    "is_static": true
+  },
+  {
+    "id": "static-261012",
+    "wod_date": "261012",
+    "author": "CFGN 화이트보드",
+    "note": "261012 (월) 수업 전체 회원 기록",
+    "created_at": "2026-10-12",
+    "static_src": "ig-boards/board-261012.jpg",
+    "is_static": true
+  },
+  {
+    "id": "static-261008",
+    "wod_date": "261008",
+    "author": "CFGN 화이트보드",
+    "note": "261008 (목) 수업 전체 회원 기록",
+    "created_at": "2026-10-08",
+    "static_src": "ig-boards/board-261008.jpg",
+    "is_static": true
+  },
+  {
+    "id": "static-261007",
+    "wod_date": "261007",
+    "author": "CFGN 화이트보드",
+    "note": "261007 (수) 수업 전체 회원 기록",
+    "created_at": "2026-10-07",
+    "static_src": "ig-boards/board-261007.jpg",
+    "is_static": true
+  },
+  {
+    "id": "static-261006",
+    "wod_date": "261006",
+    "author": "CFGN 화이트보드",
+    "note": "261006 (화) 수업 전체 회원 기록",
+    "created_at": "2026-10-06",
+    "static_src": "ig-boards/board-261006.jpg",
+    "is_static": true
+  },
+  {
+    "id": "static-261002",
+    "wod_date": "261002",
+    "author": "CFGN 화이트보드",
+    "note": "261002 (금) 수업 전체 회원 기록",
+    "created_at": "2026-10-02",
+    "static_src": "ig-boards/board-261002.jpg",
+    "is_static": true
+  },
+  {
+    "id": "static-260930",
+    "wod_date": "260930",
+    "author": "CFGN 화이트보드",
+    "note": "260930 (수) 수업 전체 회원 기록",
+    "created_at": "2026-09-30",
+    "static_src": "ig-boards/board-260930.jpg",
+    "is_static": true
+  },
+  {
+    "id": "static-260929",
+    "wod_date": "260929",
+    "author": "CFGN 화이트보드",
+    "note": "260929 (화) 수업 전체 회원 기록",
+    "created_at": "2026-09-29",
+    "static_src": "ig-boards/board-260929.jpg",
+    "is_static": true
+  },
+  {
+    "id": "static-260928",
+    "wod_date": "260928",
+    "author": "CFGN 화이트보드",
+    "note": "260928 (월) 수업 전체 회원 기록",
+    "created_at": "2026-09-28",
+    "static_src": "ig-boards/board-260928.jpg",
+    "is_static": true
+  },
+  {
+    "id": "static-260927",
+    "wod_date": "260927",
+    "author": "CFGN 화이트보드",
+    "note": "260927 (화) 수업 전체 회원 기록",
+    "created_at": "2026-09-27",
+    "static_src": "ig-boards/board-260927.jpg",
+    "is_static": true
+  },
+  {
+    "id": "static-260922",
+    "wod_date": "260922",
+    "author": "CFGN 화이트보드",
+    "note": "260922 (화) 수업 전체 회원 기록",
+    "created_at": "2026-09-22",
+    "static_src": "ig-boards/board-260922.jpg",
+    "is_static": true
+  },
+  {
+    "id": "static-260921",
+    "wod_date": "260921",
+    "author": "CFGN 화이트보드",
+    "note": "260921 (월) 수업 전체 회원 기록",
+    "created_at": "2026-09-21",
+    "static_src": "ig-boards/board-260921.jpg",
+    "is_static": true
+  }
+];
+
+    let backendRecords = (window.initialData && Array.isArray(window.initialData.records))
+      ? window.initialData.records
+      : [];
+    let selectedWodId = WODS[0].id;
+    let searchQuery = "";
+    let pendingImageB64 = "";
+
+    const stripEl = document.getElementById("wod-date-strip");
+    const searchEl = document.getElementById("wod-search");
+    const dateBadgeEl = document.getElementById("wod-date-badge");
+    const formatEl = document.getElementById("wod-format");
+    const listEl = document.getElementById("wod-list");
+    const capEl = document.getElementById("wod-cap");
+    const posterWrapEl = document.getElementById("wod-poster-wrap");
+    const posterImgEl = document.getElementById("wod-poster-img");
+    const recordsCountEl = document.getElementById("records-count");
+    const recordsGridEl = document.getElementById("records-grid");
+
+    function allRecordsFor(wodId) {
+      const statics = STATIC_RECORDS.filter(r => r.wod_date === wodId);
+      const dynamics = backendRecords.filter(r => r.wod_date === wodId);
+      return [...dynamics, ...statics];
+    }
+
+    function renderStrip() {
+      stripEl.innerHTML = "";
+      const q = searchQuery.trim().toLowerCase();
+      const filtered = WODS.filter(w => {
+        if (!q) return true;
+        const text = [w.id, w.label, w.format, ...w.items.flat()].join(" ").toLowerCase();
+        return text.includes(q);
+      });
+      if (filtered.length > 0 && !filtered.some(w => w.id === selectedWodId)) {
+        selectedWodId = filtered[0].id;
+      }
+      if (filtered.length === 0) {
+        const emptyBtn = document.createElement("span");
+        emptyBtn.style.color = "var(--text-dim)";
+        emptyBtn.style.fontSize = "0.84rem";
+        emptyBtn.textContent = "검색 결과가 없습니다.";
+        stripEl.appendChild(emptyBtn);
+        return;
+      }
+      filtered.forEach(w => {
+        const btn = document.createElement("button");
+        btn.type = "button";
+        btn.className = "wod-date-btn" + (w.id === selectedWodId ? " active" : "");
+        const recCnt = allRecordsFor(w.id).length;
+        btn.textContent = recCnt > 0 ? `${w.label} 📷${recCnt}` : w.label;
+        btn.addEventListener("click", () => {
+          selectedWodId = w.id;
+          renderWod();
+        });
+        stripEl.appendChild(btn);
+      });
+    }
+
+    function renderWod() {
+      renderStrip();
+      const w = WODS.find(x => x.id === selectedWodId) || WODS[0];
+      dateBadgeEl.textContent = w.label;
+      formatEl.textContent = w.format;
+      listEl.innerHTML = "";
+      w.items.forEach(([name, spec]) => {
+        const li = document.createElement("li");
+        const nameNode = document.createTextNode(name + " ");
+        const span = document.createElement("span");
+        span.textContent = spec;
+        li.appendChild(nameNode);
+        li.appendChild(span);
+        listEl.appendChild(li);
+      });
+      capEl.textContent = w.cap;
+      capEl.style.display = w.cap ? "block" : "none";
+      if (w.poster) {
+        posterImgEl.src = w.poster;
+        posterWrapEl.style.display = "block";
+      } else {
+        posterWrapEl.style.display = "none";
+      }
+      renderRecords();
+    }
+
+    function openLightbox(src) {
+      document.getElementById("lightbox-img").src = src;
+      document.getElementById("lightbox").classList.add("open");
+    }
+
+    function renderRecords() {
+      const list = allRecordsFor(selectedWodId);
+      recordsCountEl.textContent = String(list.length);
+      recordsGridEl.innerHTML = "";
+      if (list.length === 0) {
+        const p = document.createElement("p");
+        p.className = "rec-empty";
+        p.textContent = "아직 등록된 기록 사진이 없습니다. 위 버튼으로 첫 기록을 남겨 보세요!";
+        recordsGridEl.appendChild(p);
+        return;
+      }
+      list.forEach(rec => {
+        const card = document.createElement("div");
+        card.className = "rec-card";
+
+        const img = document.createElement("img");
+        img.className = "rec-img";
+        const src = rec.is_static ? rec.static_src : `api/image/${rec.id}`;
+        img.src = src;
+        img.alt = `${rec.wod_date} 기록 사진`;
+        img.addEventListener("click", () => openLightbox(src));
+        card.appendChild(img);
+
+        const body = document.createElement("div");
+        body.className = "rec-body";
+
+        const meta = document.createElement("div");
+        meta.className = "rec-meta";
+
+        const authorSpan = document.createElement("span");
+        authorSpan.className = "rec-author";
+        authorSpan.textContent = rec.author || "기록";
+        meta.appendChild(authorSpan);
+
+        const rightMeta = document.createElement("span");
+        rightMeta.textContent = rec.created_at || "";
+        if (!rec.is_static) {
+          const delBtn = document.createElement("button");
+          delBtn.type = "button";
+          delBtn.className = "rec-del";
+          delBtn.textContent = " · 삭제";
+          delBtn.addEventListener("click", async () => {
+            try {
+              const res = await fetch(`api/records/${rec.id}`, { method: "DELETE" });
+              if (res.ok) {
+                backendRecords = backendRecords.filter(x => x.id !== rec.id);
+                renderWod();
+              }
+            } catch (e) {}
+          });
+          rightMeta.appendChild(delBtn);
+        }
+        meta.appendChild(rightMeta);
+        body.appendChild(meta);
+
+        if (rec.note) {
+          const noteEl = document.createElement("div");
+          noteEl.className = "rec-note";
+          noteEl.textContent = rec.note;
+          body.appendChild(noteEl);
+        }
+
+        card.appendChild(body);
+        recordsGridEl.appendChild(card);
+      });
+    }
+
+    searchEl.addEventListener("input", e => {
+      searchQuery = e.target.value;
+      renderWod();
+    });
+
+    // Toggle upload form
+    const toggleFormBtn = document.getElementById("toggle-record-form");
+    const recordForm = document.getElementById("record-form");
+    if (STATIC_HOST) {
+      // 서버가 없어 업로드를 받을 수 없으므로 버튼을 감춥니다(눌렀을 때 오류가 보이지 않도록).
+      toggleFormBtn.style.display = "none";
+    }
+    toggleFormBtn.addEventListener("click", () => {
+      const showing = recordForm.style.display !== "none";
+      recordForm.style.display = showing ? "none" : "flex";
+    });
+
+    // Image compression to stay well below 192KB request limit
+    function compressImage(file) {
+      return new Promise((resolve, reject) => {
+        const reader = new FileReader();
+        reader.onload = () => {
+          const img = new Image();
+          img.onload = () => {
+            const maxDim = 1000;
+            let w = img.width;
+            let h = img.height;
+            if (w > maxDim || h > maxDim) {
+              if (w >= h) {
+                h = Math.round(h * (maxDim / w));
+                w = maxDim;
+              } else {
+                w = Math.round(w * (maxDim / h));
+                h = maxDim;
+              }
+            }
+            const canvas = document.createElement("canvas");
+            canvas.width = w;
+            canvas.height = h;
+            const ctx = canvas.getContext("2d");
+            ctx.drawImage(img, 0, 0, w, h);
+            let q = 0.72;
+            let dataUrl = canvas.toDataURL("image/jpeg", q);
+            while (dataUrl.length > 165000 && q > 0.35) {
+              q -= 0.1;
+              dataUrl = canvas.toDataURL("image/jpeg", q);
+            }
+            resolve(dataUrl);
+          };
+          img.onerror = reject;
+          img.src = reader.result;
+        };
+        reader.onerror = reject;
+        reader.readAsDataURL(file);
+      });
+    }
+
+    const fileInput = document.getElementById("rec-file");
+    const previewEl = document.getElementById("rec-preview");
+    const submitBtn = document.getElementById("rec-submit");
+    const statusEl = document.getElementById("rec-status");
+
+    fileInput.addEventListener("change", async () => {
+      const file = fileInput.files && fileInput.files[0];
+      if (!file) return;
+      statusEl.textContent = "사진 용량을 맞추는 중...";
+      submitBtn.disabled = true;
+      try {
+        pendingImageB64 = await compressImage(file);
+        previewEl.src = pendingImageB64;
+        previewEl.style.display = "block";
+        submitBtn.disabled = false;
+        statusEl.textContent = "준비 완료! 등록하기를 눌러 주세요.";
+      } catch (err) {
+        statusEl.textContent = "사진을 읽지 못했습니다. 다른 사진을 선택해 주세요.";
+      }
+    });
+
+    recordForm.addEventListener("submit", async e => {
+      e.preventDefault();
+      if (!pendingImageB64) return;
+      submitBtn.disabled = true;
+      statusEl.textContent = "저장하는 중...";
+      try {
+        const res = await fetch("api/records", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({
+            wod_date: selectedWodId,
+            author: document.getElementById("rec-author").value.trim() || "기록",
+            note: document.getElementById("rec-note").value.trim(),
+            image_b64: pendingImageB64
+          })
+        });
+        const data = await res.json();
+        if (res.ok && data.record) {
+          backendRecords.unshift(data.record);
+          pendingImageB64 = "";
+          fileInput.value = "";
+          document.getElementById("rec-note").value = "";
+          previewEl.style.display = "none";
+          recordForm.style.display = "none";
+          statusEl.textContent = "화이트보드나 운동 인증 사진을 선택해 주세요.";
+          renderWod();
+        } else {
+          statusEl.textContent = "저장에 실패했습니다. (앱 안에서 열었을 때만 업로드 가능)";
+          submitBtn.disabled = false;
+        }
+      } catch (err) {
+        statusEl.textContent = "보기 전용 링크에서는 사진을 올릴 수 없습니다. 피클 앱에서 열어 주세요.";
+        submitBtn.disabled = false;
+      }
+    });
+
+    // Lightbox close
+    document.getElementById("lightbox-close").addEventListener("click", () => {
+      document.getElementById("lightbox").classList.remove("open");
+    });
+    document.getElementById("lightbox").addEventListener("click", e => {
+      if (e.target.id === "lightbox") {
+        document.getElementById("lightbox").classList.remove("open");
+      }
+    });
+
+    // Refresh records when returning to tab
+    document.addEventListener("visibilitychange", async () => {
+      if (document.visibilityState === "visible" && !STATIC_HOST) {
+        try {
+          const res = await fetch("api/records");
+          if (res.ok) {
+            const data = await res.json();
+            if (Array.isArray(data.records)) {
+              backendRecords = data.records;
+              renderWod();
+            }
+          }
+        } catch (e) {}
+      }
+    });
+
+    renderWod();
+
+    // Schedule tabs
+    const tabBtns = document.querySelectorAll('.tab-btn');
+    const panels = {
+      weekday: document.getElementById('tab-weekday'),
+      saturday: document.getElementById('tab-saturday')
+    };
+
+    tabBtns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        const key = btn.dataset.tab;
+        tabBtns.forEach(b => {
+          b.classList.toggle('active', b === btn);
+          b.setAttribute('aria-selected', b === btn ? 'true' : 'false');
+        });
+        Object.keys(panels).forEach(k => {
+          panels[k].classList.toggle('active', k === key);
+        });
+      });
+    });
+
+    // FAQ accordion
+    document.querySelectorAll('.faq-q').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const item = btn.closest('.faq-item');
+        const isOpen = item.classList.toggle('open');
+        btn.querySelector('.faq-icon').textContent = isOpen ? '−' : '+';
+      });
+    });
+  </script>
+</body>
+</html>
