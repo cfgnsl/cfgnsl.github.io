@@ -1471,7 +1471,7 @@
       <div class="map-frame-wrap">
         <iframe
           class="map-frame"
-          src="embed/googlemap/37.502253,127.050318,16"
+          src="https://maps.google.com/maps?q=37.502253,127.050318&amp;hl=ko&amp;z=16&amp;output=embed"
           title="CFGN TRAINING 선릉점 위치 지도"
         ></iframe>
         <div class="map-links">
@@ -3200,7 +3200,9 @@
       if (list.length === 0) {
         const p = document.createElement("p");
         p.className = "rec-empty";
-        p.textContent = "아직 등록된 기록 사진이 없습니다. 위 버튼으로 첫 기록을 남겨 보세요!";
+        p.textContent = STATIC_HOST
+          ? "아직 등록된 기록 사진이 없습니다."
+          : "아직 등록된 기록 사진이 없습니다. 위 버튼으로 첫 기록을 남겨 보세요!";
         recordsGridEl.appendChild(p);
         return;
       }
