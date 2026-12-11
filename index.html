@@ -3588,7 +3588,8 @@
           note: ar.label + " 수업 전체 회원 기록",
           created_at: (ar.post || "").slice(0, 10),
           static_src: ar.board,
-          is_static: true
+          is_static: true,
+          entries: Array.isArray(ar.entries) ? ar.entries : undefined
         });
       }
       return [...archived, ...dynamics, ...statics];
