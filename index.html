@@ -3410,7 +3410,11 @@
 
     // 과거 와드(2026-01 ~ 2026-09)는 wods-archive.js에서 불러와 함께 검색·표시합니다.
     const ARCHIVE_WODS = Array.isArray(window.WOD_ARCHIVE) ? window.WOD_ARCHIVE : [];
-    const ALL_WODS = WODS.concat(ARCHIVE_WODS);
+    const _wodMap = new Map();
+    WODS.concat(ARCHIVE_WODS).forEach(w => {
+      if (w && w.id && !_wodMap.has(w.id)) _wodMap.set(w.id, w);
+    });
+    const ALL_WODS = Array.from(_wodMap.values()).sort((a, b) => String(b.id).localeCompare(String(a.id)));
 
     let backendRecords = (window.initialData && Array.isArray(window.initialData.records))
       ? window.initialData.records
