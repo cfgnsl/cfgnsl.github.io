@@ -911,6 +911,31 @@
     }
 
     /* WOD Archive & Photo Comments */
+    .wod-year-strip {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-bottom: 10px;
+    }
+
+    .wod-year-btn {
+      background: transparent;
+      border: 1px solid var(--border);
+      color: var(--text-muted);
+      font-family: 'JetBrains Mono', Pretendard, monospace;
+      font-size: 0.76rem;
+      font-weight: 700;
+      padding: 5px 12px;
+      border-radius: 999px;
+      cursor: pointer;
+    }
+
+    .wod-year-btn.active {
+      background: var(--lime-soft);
+      border-color: var(--border-lime);
+      color: var(--lime);
+    }
+
     .wod-toolbar {
       display: flex;
       flex-direction: column;
@@ -1505,6 +1530,7 @@
     </div>
 
     <div class="wod-toolbar">
+    <div class="wod-year-strip" id="wod-year-strip" role="tablist" aria-label="연도 선택"></div>
       <div class="wod-date-strip" id="wod-date-strip" role="tablist" aria-label="와드 날짜 선택"></div>
       <input type="search" id="wod-search" class="wod-search" placeholder="동작 또는 날짜 검색 (예: deadlift, 261210)" />
     </div>
@@ -3394,6 +3420,7 @@
     let pendingImageB64 = "";
 
     const stripEl = document.getElementById("wod-date-strip");
+    const yearStripEl = document.getElementById("wod-year-strip");
     const searchEl = document.getElementById("wod-search");
     const dateBadgeEl = document.getElementById("wod-date-badge");
     const formatEl = document.getElementById("wod-format");
@@ -3410,10 +3437,34 @@
       return [...dynamics, ...statics];
     }
 
+    let selectedYear = "all";
+
+    function yearOf(w) { return "20" + String(w.id).slice(0, 2); }
+
+    function renderYearStrip() {
+      const years = [...new Set(ALL_WODS.map(yearOf))].sort().reverse();
+      yearStripEl.innerHTML = "";
+      ["전체", ...years].forEach(y => {
+        const btn = document.createElement("button");
+        btn.type = "button";
+        const active = (y === "전체" && selectedYear === "all") || y === selectedYear;
+        btn.className = "wod-year-btn" + (active ? " active" : "");
+        btn.textContent = y;
+        btn.addEventListener("click", () => {
+          selectedYear = y === "전체" ? "all" : y;
+          renderWod();
+        });
+        yearStripEl.appendChild(btn);
+      });
+    }
+
     function renderStrip() {
       stripEl.innerHTML = "";
       const q = searchQuery.trim().toLowerCase();
-      const filtered = ALL_WODS.filter(w => {
+      const scoped = (q || selectedYear === "all")
+        ? ALL_WODS
+        : ALL_WODS.filter(w => yearOf(w) === selectedYear);
+      const filtered = scoped.filter(w => {
         if (!q) return true;
         const text = [w.id, w.label, w.format, ...w.items.flat()].join(" ").toLowerCase();
         return text.includes(q);
@@ -3444,6 +3495,7 @@
     }
 
     function renderWod() {
+      renderYearStrip();
       renderStrip();
       const w = ALL_WODS.find(x => x.id === selectedWodId) || ALL_WODS[0];
       dateBadgeEl.textContent = w.label;
