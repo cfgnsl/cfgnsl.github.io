@@ -1164,6 +1164,88 @@
       color: var(--text);
     }
 
+    .rec-text-toggle {
+      margin-top: 8px;
+      align-self: flex-start;
+      background: rgba(196, 248, 42, 0.1);
+      color: var(--lime);
+      border: 1px solid rgba(196, 248, 42, 0.35);
+      border-radius: 8px;
+      padding: 6px 11px;
+      font-size: 0.8rem;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .rec-text-toggle:hover {
+      background: rgba(196, 248, 42, 0.18);
+    }
+
+    .rec-text-wrap {
+      margin-top: 10px;
+      border-top: 1px solid var(--border);
+      padding-top: 10px;
+      display: none;
+    }
+
+    .rec-text-wrap.open {
+      display: block;
+    }
+
+    .rec-text-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 6px 10px;
+    }
+
+    @media (min-width: 560px) {
+      .rec-text-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+      }
+    }
+
+    .rec-text-item {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 6px;
+      padding: 5px 8px;
+      background: rgba(255, 255, 255, 0.03);
+      border: 1px solid rgba(255, 255, 255, 0.06);
+      border-radius: 6px;
+      font-size: 0.78rem;
+      line-height: 1.3;
+    }
+
+    .rec-text-item.hit {
+      border-color: var(--lime);
+      background: rgba(196, 248, 42, 0.12);
+    }
+
+    .rec-text-name {
+      color: var(--text);
+      font-weight: 600;
+      white-space: nowrap;
+    }
+
+    .rec-text-score {
+      display: flex;
+      align-items: baseline;
+      gap: 4px;
+      font-family: "JetBrains Mono", monospace;
+      font-size: 0.74rem;
+      white-space: nowrap;
+    }
+
+    .rec-text-wt {
+      color: #ff7b7b;
+      font-weight: 700;
+    }
+
+    .rec-text-res {
+      color: var(--text-muted);
+    }
+
     .rec-del {
       background: transparent;
       border: 0;
@@ -2984,7 +3066,53 @@
     "note": "261211 (금) 수업 전체 회원 기록",
     "created_at": "2026-12-11",
     "static_src": "ig-boards/board-261211.jpg",
-    "is_static": true
+    "is_static": true,
+    "entries": [
+      ["노태주", "40", "3:23"],
+      ["박준영", "Rx", "3:41"],
+      ["홍은식", "Rx", "16:22"],
+      ["홍진숙", "20", "18:13"],
+      ["김용진", "Rx", "3:15"],
+      ["이철민", "25", "17:40"],
+      ["양수민", "40", "17:16"],
+      ["김동석", "30", "3"],
+      ["최희연", "25", "17:46"],
+      ["윤현준", "Rx", "17:59"],
+      ["심동석", "30", "16:49"],
+      ["홍세라", "20", "15:59"],
+      ["김경태", "40", "15:29"],
+      ["정구명", "Rx", "3:11"],
+      ["이지환", "40", "3:28"],
+      ["최은우", "10", "16:59"],
+      ["윤국원", "Rx", "3:47 / 18:45"],
+      ["백원일", "35", "16:29"],
+      ["오세욱", "50", "3:20"],
+      ["황유빈", "Rx", "3:28"],
+      ["홍지훈", "40", "3:35"],
+      ["최맥", "30", "16:26"],
+      ["이진섭", "40", "3:53"],
+      ["이승민", "30", "15:52"],
+      ["노유진", "20", "14:44"],
+      ["장재우", "35", "17:10"],
+      ["한지일", "Rx", "3:7"],
+      ["김연화", "15", "18:00"],
+      ["김승이", "25", "3:30"],
+      ["김재형", "Rx", "14:37"],
+      ["I'm", "Rx", "16:36"],
+      ["김영은", "Rx", "16:37"],
+      ["김도연", "15", "15:19"],
+      ["최영규", "35", "17:49"],
+      ["이지은", "25", "17:20"],
+      ["이기연", "40", "17:37"],
+      ["오승수", "35", "3:4"],
+      ["이석환", "Rx", "16:02"],
+      ["모규원", "25", "16:43"],
+      ["김문경", "Rx", "17:14"],
+      ["이윤서", "25", "13:31"],
+      ["한민열", "40", "16:18"],
+      ["정두화", "Rx", "3:32"],
+      ["박혜인", "Rx", "14:23"]
+    ]
   },
   {
     "id": "static-261210",
@@ -3495,7 +3623,10 @@
         : ALL_WODS.filter(w => yearOf(w) === selectedYear);
       const filtered = scoped.filter(w => {
         if (!q) return true;
-        const text = [w.id, w.label, w.format, ...w.items.flat()].join(" ").toLowerCase();
+        const recText = allRecordsFor(w.id)
+          .flatMap(r => Array.isArray(r.entries) ? r.entries.flat() : [])
+          .join(" ");
+        const text = [w.id, w.label, w.format, ...w.items.flat(), recText].join(" ").toLowerCase();
         return text.includes(q);
       });
       if (filtered.length > 0 && !filtered.some(w => w.id === selectedWodId)) {
@@ -3621,6 +3752,61 @@
           noteEl.className = "rec-note";
           noteEl.textContent = rec.note;
           body.appendChild(noteEl);
+        }
+
+        if (Array.isArray(rec.entries) && rec.entries.length > 0) {
+          const q = searchQuery.trim().toLowerCase();
+          const hasHit = q && rec.entries.some(e => e.join(" ").toLowerCase().includes(q));
+          const toggleBtn = document.createElement("button");
+          toggleBtn.type = "button";
+          toggleBtn.className = "rec-text-toggle";
+          toggleBtn.textContent = hasHit
+            ? `📝 기록 텍스트 접기 (${rec.entries.length}명)`
+            : `📝 기록 텍스트 보기 (${rec.entries.length}명)`;
+
+          const wrap = document.createElement("div");
+          wrap.className = "rec-text-wrap" + (hasHit ? " open" : "");
+
+          const grid = document.createElement("div");
+          grid.className = "rec-text-grid";
+          rec.entries.forEach(([name, wt, res]) => {
+            const item = document.createElement("div");
+            const isHit = q && [name, wt, res].join(" ").toLowerCase().includes(q);
+            item.className = "rec-text-item" + (isHit ? " hit" : "");
+
+            const nameSpan = document.createElement("span");
+            nameSpan.className = "rec-text-name";
+            nameSpan.textContent = name;
+            item.appendChild(nameSpan);
+
+            const scoreSpan = document.createElement("span");
+            scoreSpan.className = "rec-text-score";
+            if (wt) {
+              const wtSpan = document.createElement("span");
+              wtSpan.className = "rec-text-wt";
+              wtSpan.textContent = wt;
+              scoreSpan.appendChild(wtSpan);
+            }
+            if (res) {
+              const resSpan = document.createElement("span");
+              resSpan.className = "rec-text-res";
+              resSpan.textContent = res;
+              scoreSpan.appendChild(resSpan);
+            }
+            item.appendChild(scoreSpan);
+            grid.appendChild(item);
+          });
+          wrap.appendChild(grid);
+
+          toggleBtn.addEventListener("click", () => {
+            const opened = wrap.classList.toggle("open");
+            toggleBtn.textContent = opened
+              ? `📝 기록 텍스트 접기 (${rec.entries.length}명)`
+              : `📝 기록 텍스트 보기 (${rec.entries.length}명)`;
+          });
+
+          body.appendChild(toggleBtn);
+          body.appendChild(wrap);
         }
 
         card.appendChild(body);
