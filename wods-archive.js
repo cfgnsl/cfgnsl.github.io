@@ -1,5 +1,5 @@
 // CFGN TRAINING 과거 와드 아카이브 — 인스타그램 @cfgnsl 게시물(노트/포스터/화이트보드)에서 옮긴 텍스트
-// 생성: 2026-12-11 · 범위: 2025-01-02 ~ 2026-10-30 (425일)
+// 생성: 2026-12-11 · 범위: 2025-01-02 ~ 2026-10-30 (425일) · 화이트보드 기록 사진 425장 연결
 window.WOD_ARCHIVE = [
  {
   "id": "261030",
@@ -21,7 +21,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "poster",
-  "post": "2026-10-30 01:04"
+  "post": "2026-10-30 01:04",
+  "board": "ig-boards/board-261030.jpg"
  },
  {
   "id": "261029",
@@ -39,7 +40,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "poster",
-  "post": "2026-10-29 04:44"
+  "post": "2026-10-29 04:44",
+  "board": "ig-boards/board-261029.jpg"
  },
  {
   "id": "261028",
@@ -69,7 +71,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "poster",
-  "post": "2026-10-28 02:22"
+  "post": "2026-10-28 02:22",
+  "board": "ig-boards/board-261028.jpg"
  },
  {
   "id": "261027",
@@ -127,7 +130,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "poster",
-  "post": "2026-10-27 03:45"
+  "post": "2026-10-27 03:45",
+  "board": "ig-boards/board-261027.jpg"
  },
  {
   "id": "261026",
@@ -153,7 +157,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "poster",
-  "post": "2026-10-26 02:32"
+  "post": "2026-10-26 02:32",
+  "board": "ig-boards/board-261026.jpg"
  },
  {
   "id": "260918",
@@ -175,7 +180,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "poster",
-  "post": "2026-09-18 00:15"
+  "post": "2026-09-18 00:15",
+  "board": "ig-boards/board-260918.jpg"
  },
  {
   "id": "260917",
@@ -197,7 +203,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "poster",
-  "post": "2026-09-17 01:31"
+  "post": "2026-09-17 01:31",
+  "board": "ig-boards/board-260917.jpg"
  },
  {
   "id": "260916",
@@ -235,7 +242,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2026-09-16 04:58"
+  "post": "2026-09-16 04:58",
+  "board": "ig-boards/board-260916.jpg"
  },
  {
   "id": "260915",
@@ -273,7 +281,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "poster",
-  "post": "2026-09-15 02:28"
+  "post": "2026-09-15 02:28",
+  "board": "ig-boards/board-260915.jpg"
  },
  {
   "id": "260914",
@@ -299,7 +308,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "poster",
-  "post": "2026-09-13 21:22"
+  "post": "2026-09-13 21:22",
+  "board": "ig-boards/board-260914.jpg"
  },
  {
   "id": "260911",
@@ -357,7 +367,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "poster",
-  "post": "2026-09-11 01:38"
+  "post": "2026-09-11 01:38",
+  "board": "ig-boards/board-260911.jpg"
  },
  {
   "id": "260910",
@@ -387,7 +398,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "poster",
-  "post": "2026-09-09 23:59"
+  "post": "2026-09-09 23:59",
+  "board": "ig-boards/board-260910.jpg"
  },
  {
   "id": "260909",
@@ -401,7 +413,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "poster",
-  "post": "2026-09-08 23:41"
+  "post": "2026-09-08 23:41",
+  "board": "ig-boards/board-260909.jpg"
  },
  {
   "id": "260908",
@@ -423,7 +436,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2026-09-08 03:17"
+  "post": "2026-09-08 03:17",
+  "board": "ig-boards/board-260908.jpg"
  },
  {
   "id": "260907",
@@ -453,7 +467,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "poster",
-  "post": "2026-09-06 23:29"
+  "post": "2026-09-06 23:29",
+  "board": "ig-boards/board-260907.jpg"
  },
  {
   "id": "260904",
@@ -499,7 +514,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "poster",
-  "post": "2026-09-04 04:00"
+  "post": "2026-09-04 04:00",
+  "board": "ig-boards/board-260904.jpg"
  },
  {
   "id": "260903",
@@ -533,7 +549,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "poster",
-  "post": "2026-09-03 04:11"
+  "post": "2026-09-03 04:11",
+  "board": "ig-boards/board-260903.jpg"
  },
  {
   "id": "260902",
@@ -571,7 +588,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "poster",
-  "post": "2026-09-02 04:10"
+  "post": "2026-09-02 04:10",
+  "board": "ig-boards/board-260902.jpg"
  },
  {
   "id": "260901",
@@ -589,7 +607,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "poster",
-  "post": "2026-09-01 02:08"
+  "post": "2026-09-01 02:08",
+  "board": "ig-boards/board-260901.jpg"
  },
  {
   "id": "260831",
@@ -607,7 +626,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "poster",
-  "post": "2026-08-30 23:14"
+  "post": "2026-08-30 23:14",
+  "board": "ig-boards/board-260831.jpg"
  },
  {
   "id": "260828",
@@ -621,7 +641,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "poster",
-  "post": "2026-08-28 00:50"
+  "post": "2026-08-28 00:50",
+  "board": "ig-boards/board-260828.jpg"
  },
  {
   "id": "260827",
@@ -648,7 +669,8 @@ window.WOD_ARCHIVE = [
   ],
   "src": "poster",
   "post": "2026-08-27 04:44",
-  "note": "벤치프레스 세트 수가 선수 이미지에 가려 읽을 수 없음"
+  "note": "벤치프레스 세트 수가 선수 이미지에 가려 읽을 수 없음",
+  "board": "ig-boards/board-260827.jpg"
  },
  {
   "id": "260826",
@@ -678,7 +700,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "poster",
-  "post": "2026-08-26 01:22"
+  "post": "2026-08-26 01:22",
+  "board": "ig-boards/board-260826.jpg"
  },
  {
   "id": "260825",
@@ -692,7 +715,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "poster",
-  "post": "2026-08-25 02:21"
+  "post": "2026-08-25 02:21",
+  "board": "ig-boards/board-260825.jpg"
  },
  {
   "id": "260824",
@@ -718,7 +742,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "poster",
-  "post": "2026-08-23 23:04"
+  "post": "2026-08-23 23:04",
+  "board": "ig-boards/board-260824.jpg"
  },
  {
   "id": "260821",
@@ -756,7 +781,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "poster",
-  "post": "2026-08-21 03:45"
+  "post": "2026-08-21 03:45",
+  "board": "ig-boards/board-260821.jpg"
  },
  {
   "id": "260820",
@@ -778,7 +804,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "poster",
-  "post": "2026-08-20 05:38"
+  "post": "2026-08-20 05:38",
+  "board": "ig-boards/board-260820.jpg"
  },
  {
   "id": "260819",
@@ -804,7 +831,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2026-08-19 02:56"
+  "post": "2026-08-19 02:56",
+  "board": "ig-boards/board-260819.jpg"
  },
  {
   "id": "260818",
@@ -846,7 +874,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2026-08-17 21:47"
+  "post": "2026-08-17 21:47",
+  "board": "ig-boards/board-260818.jpg"
  },
  {
   "id": "260814",
@@ -884,7 +913,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2026-08-14 03:47"
+  "post": "2026-08-14 03:47",
+  "board": "ig-boards/board-260814.jpg"
  },
  {
   "id": "260813",
@@ -954,7 +984,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2026-08-13 03:15"
+  "post": "2026-08-13 03:15",
+  "board": "ig-boards/board-260813.jpg"
  },
  {
   "id": "260812",
@@ -976,7 +1007,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2026-08-12 03:40"
+  "post": "2026-08-12 03:40",
+  "board": "ig-boards/board-260812.jpg"
  },
  {
   "id": "260811",
@@ -1022,7 +1054,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2026-08-11 04:41"
+  "post": "2026-08-11 04:41",
+  "board": "ig-boards/board-260811.jpg"
  },
  {
   "id": "260810",
@@ -1052,7 +1085,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2026-08-09 23:05"
+  "post": "2026-08-09 23:05",
+  "board": "ig-boards/board-260810.jpg"
  },
  {
   "id": "260807",
@@ -1098,7 +1132,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2026-08-07 03:17"
+  "post": "2026-08-07 03:17",
+  "board": "ig-boards/board-260807.jpg"
  },
  {
   "id": "260806",
@@ -1136,7 +1171,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2026-08-06 00:27"
+  "post": "2026-08-06 00:27",
+  "board": "ig-boards/board-260806.jpg"
  },
  {
   "id": "260805",
@@ -1162,7 +1198,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2026-08-05 05:08"
+  "post": "2026-08-05 05:08",
+  "board": "ig-boards/board-260805.jpg"
  },
  {
   "id": "260804",
@@ -1192,7 +1229,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2026-08-04 02:24"
+  "post": "2026-08-04 02:24",
+  "board": "ig-boards/board-260804.jpg"
  },
  {
   "id": "260803",
@@ -1238,7 +1276,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2026-08-02 16:51"
+  "post": "2026-08-02 16:51",
+  "board": "ig-boards/board-260803.jpg"
  },
  {
   "id": "260731",
@@ -1280,7 +1319,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2026-07-31 01:43"
+  "post": "2026-07-31 01:43",
+  "board": "ig-boards/board-260731.jpg"
  },
  {
   "id": "260730",
@@ -1318,7 +1358,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2026-07-30 02:34"
+  "post": "2026-07-30 02:34",
+  "board": "ig-boards/board-260730.jpg"
  },
  {
   "id": "260729",
@@ -1340,7 +1381,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2026-07-29 01:07"
+  "post": "2026-07-29 01:07",
+  "board": "ig-boards/board-260729.jpg"
  },
  {
   "id": "260728",
@@ -1386,7 +1428,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2026-07-28 01:17"
+  "post": "2026-07-28 01:17",
+  "board": "ig-boards/board-260728.jpg"
  },
  {
   "id": "260727",
@@ -1424,7 +1467,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2026-07-26 23:54"
+  "post": "2026-07-26 23:54",
+  "board": "ig-boards/board-260727.jpg"
  },
  {
   "id": "260724",
@@ -1446,7 +1490,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2026-07-24 02:04"
+  "post": "2026-07-24 02:04",
+  "board": "ig-boards/board-260724.jpg"
  },
  {
   "id": "260723",
@@ -1480,7 +1525,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2026-07-23 04:04"
+  "post": "2026-07-23 04:04",
+  "board": "ig-boards/board-260723.jpg"
  },
  {
   "id": "260722",
@@ -1530,7 +1576,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2026-07-22 04:44"
+  "post": "2026-07-22 04:44",
+  "board": "ig-boards/board-260722.jpg"
  },
  {
   "id": "260721",
@@ -1580,7 +1627,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2026-07-21 02:03"
+  "post": "2026-07-21 02:03",
+  "board": "ig-boards/board-260721.jpg"
  },
  {
   "id": "260720",
@@ -1630,7 +1678,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2026-07-20 02:54"
+  "post": "2026-07-20 02:54",
+  "board": "ig-boards/board-260720.jpg"
  },
  {
   "id": "260716",
@@ -1672,7 +1721,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2026-07-16 03:30"
+  "post": "2026-07-16 03:30",
+  "board": "ig-boards/board-260716.jpg"
  },
  {
   "id": "260715",
@@ -1702,7 +1752,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2026-07-15 01:55"
+  "post": "2026-07-15 01:55",
+  "board": "ig-boards/board-260715.jpg"
  },
  {
   "id": "260714",
@@ -1736,7 +1787,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2026-07-14 02:10"
+  "post": "2026-07-14 02:10",
+  "board": "ig-boards/board-260714.jpg"
  },
  {
   "id": "260713",
@@ -1782,7 +1834,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2026-07-12 22:12"
+  "post": "2026-07-12 22:12",
+  "board": "ig-boards/board-260713.jpg"
  },
  {
   "id": "260710",
@@ -1812,7 +1865,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2026-07-10 02:47"
+  "post": "2026-07-10 02:47",
+  "board": "ig-boards/board-260710.jpg"
  },
  {
   "id": "260709",
@@ -1854,7 +1908,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2026-07-09 05:42"
+  "post": "2026-07-09 05:42",
+  "board": "ig-boards/board-260709.jpg"
  },
  {
   "id": "260708",
@@ -1880,7 +1935,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2026-07-08 01:58"
+  "post": "2026-07-08 01:58",
+  "board": "ig-boards/board-260708.jpg"
  },
  {
   "id": "260707",
@@ -1926,7 +1982,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2026-07-07 02:03"
+  "post": "2026-07-07 02:03",
+  "board": "ig-boards/board-260707.jpg"
  },
  {
   "id": "260706",
@@ -1984,7 +2041,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2026-07-05 22:27"
+  "post": "2026-07-05 22:27",
+  "board": "ig-boards/board-260706.jpg"
  },
  {
   "id": "260703",
@@ -2002,7 +2060,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2026-07-03 03:33"
+  "post": "2026-07-03 03:33",
+  "board": "ig-boards/board-260703.jpg"
  },
  {
   "id": "260702",
@@ -2040,7 +2099,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2026-07-02 03:16"
+  "post": "2026-07-02 03:16",
+  "board": "ig-boards/board-260702.jpg"
  },
  {
   "id": "260701",
@@ -2058,7 +2118,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2026-07-01 03:15"
+  "post": "2026-07-01 03:15",
+  "board": "ig-boards/board-260701.jpg"
  },
  {
   "id": "260630",
@@ -2092,7 +2153,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2026-06-30 03:15"
+  "post": "2026-06-30 03:15",
+  "board": "ig-boards/board-260630.jpg"
  },
  {
   "id": "260629",
@@ -2130,7 +2192,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2026-06-28 22:45"
+  "post": "2026-06-28 22:45",
+  "board": "ig-boards/board-260629.jpg"
  },
  {
   "id": "260626",
@@ -2144,7 +2207,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2026-06-26 04:34"
+  "post": "2026-06-26 04:34",
+  "board": "ig-boards/board-260626.jpg"
  },
  {
   "id": "260625",
@@ -2158,7 +2222,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2026-06-25 00:28"
+  "post": "2026-06-25 00:28",
+  "board": "ig-boards/board-260625.jpg"
  },
  {
   "id": "260624",
@@ -2201,7 +2266,8 @@ window.WOD_ARCHIVE = [
   ],
   "src": "note",
   "post": "2026-06-24 01:54",
-  "note": "괄호 뒤 이모지 1개 생략"
+  "note": "괄호 뒤 이모지 1개 생략",
+  "board": "ig-boards/board-260624.jpg"
  },
  {
   "id": "260623",
@@ -2223,7 +2289,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2026-06-23 04:30"
+  "post": "2026-06-23 04:30",
+  "board": "ig-boards/board-260623.jpg"
  },
  {
   "id": "260622",
@@ -2245,7 +2312,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2026-06-22 01:24"
+  "post": "2026-06-22 01:24",
+  "board": "ig-boards/board-260622.jpg"
  },
  {
   "id": "260619",
@@ -2275,7 +2343,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2026-06-19 02:03"
+  "post": "2026-06-19 02:03",
+  "board": "ig-boards/board-260619.jpg"
  },
  {
   "id": "260618",
@@ -2297,7 +2366,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2026-06-18 00:35"
+  "post": "2026-06-18 00:35",
+  "board": "ig-boards/board-260618.jpg"
  },
  {
   "id": "260617",
@@ -2319,7 +2389,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2026-06-17 02:09"
+  "post": "2026-06-17 02:09",
+  "board": "ig-boards/board-260617.jpg"
  },
  {
   "id": "260616",
@@ -2345,7 +2416,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2026-06-16 00:32"
+  "post": "2026-06-16 00:32",
+  "board": "ig-boards/board-260616.jpg"
  },
  {
   "id": "260615",
@@ -2367,7 +2439,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2026-06-14 21:24"
+  "post": "2026-06-14 21:24",
+  "board": "ig-boards/board-260615.jpg"
  },
  {
   "id": "260612",
@@ -2389,7 +2462,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2026-06-12 03:17"
+  "post": "2026-06-12 03:17",
+  "board": "ig-boards/board-260612.jpg"
  },
  {
   "id": "260611",
@@ -2411,7 +2485,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2026-06-11 05:00"
+  "post": "2026-06-11 05:00",
+  "board": "ig-boards/board-260611.jpg"
  },
  {
   "id": "260610",
@@ -2429,7 +2504,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2026-06-10 02:15"
+  "post": "2026-06-10 02:15",
+  "board": "ig-boards/board-260610.jpg"
  },
  {
   "id": "260609",
@@ -2511,7 +2587,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2026-06-09 01:58"
+  "post": "2026-06-09 01:58",
+  "board": "ig-boards/board-260609.jpg"
  },
  {
   "id": "260608",
@@ -2565,7 +2642,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2026-06-08 01:25"
+  "post": "2026-06-08 01:25",
+  "board": "ig-boards/board-260608.jpg"
  },
  {
   "id": "260605",
@@ -2591,7 +2669,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2026-06-05 03:28"
+  "post": "2026-06-05 03:28",
+  "board": "ig-boards/board-260605.jpg"
  },
  {
   "id": "260604",
@@ -2629,7 +2708,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2026-06-03 22:24"
+  "post": "2026-06-03 22:24",
+  "board": "ig-boards/board-260604.jpg"
  },
  {
   "id": "260602",
@@ -2659,7 +2739,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2026-06-02 03:33"
+  "post": "2026-06-02 03:33",
+  "board": "ig-boards/board-260602.jpg"
  },
  {
   "id": "260601",
@@ -2677,7 +2758,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2026-06-01 05:06"
+  "post": "2026-06-01 05:06",
+  "board": "ig-boards/board-260601.jpg"
  },
  {
   "id": "260529",
@@ -2695,7 +2777,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2026-05-29 02:04"
+  "post": "2026-05-29 02:04",
+  "board": "ig-boards/board-260529.jpg"
  },
  {
   "id": "260528",
@@ -2721,7 +2804,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2026-05-28 02:26"
+  "post": "2026-05-28 02:26",
+  "board": "ig-boards/board-260528.jpg"
  },
  {
   "id": "260527",
@@ -2763,7 +2847,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2026-05-27 01:11"
+  "post": "2026-05-27 01:11",
+  "board": "ig-boards/board-260527.jpg"
  },
  {
   "id": "260526",
@@ -2781,7 +2866,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2026-05-26 03:05"
+  "post": "2026-05-26 03:05",
+  "board": "ig-boards/board-260526.jpg"
  },
  {
   "id": "260522",
@@ -2807,7 +2893,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2026-05-22 01:33"
+  "post": "2026-05-22 01:33",
+  "board": "ig-boards/board-260522.jpg"
  },
  {
   "id": "260521",
@@ -2833,7 +2920,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2026-05-21 02:18"
+  "post": "2026-05-21 02:18",
+  "board": "ig-boards/board-260521.jpg"
  },
  {
   "id": "260520",
@@ -2851,7 +2939,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2026-05-20 05:20"
+  "post": "2026-05-20 05:20",
+  "board": "ig-boards/board-260520.jpg"
  },
  {
   "id": "260519",
@@ -2881,7 +2970,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2026-05-19 01:43"
+  "post": "2026-05-19 01:43",
+  "board": "ig-boards/board-260519.jpg"
  },
  {
   "id": "260518",
@@ -2899,7 +2989,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2026-05-17 18:50"
+  "post": "2026-05-17 18:50",
+  "board": "ig-boards/board-260518.jpg"
  },
  {
   "id": "260515",
@@ -2929,7 +3020,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2026-05-15 03:01"
+  "post": "2026-05-15 03:01",
+  "board": "ig-boards/board-260515.jpg"
  },
  {
   "id": "260514",
@@ -2951,7 +3043,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2026-05-14 05:01"
+  "post": "2026-05-14 05:01",
+  "board": "ig-boards/board-260514.jpg"
  },
  {
   "id": "260513",
@@ -2973,7 +3066,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2026-05-13 01:05"
+  "post": "2026-05-13 01:05",
+  "board": "ig-boards/board-260513.jpg"
  },
  {
   "id": "260512",
@@ -2995,7 +3089,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2026-05-12 05:16"
+  "post": "2026-05-12 05:16",
+  "board": "ig-boards/board-260512.jpg"
  },
  {
   "id": "260511",
@@ -3045,7 +3140,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2026-05-10 23:10"
+  "post": "2026-05-10 23:10",
+  "board": "ig-boards/board-260511.jpg"
  },
  {
   "id": "260508",
@@ -3063,7 +3159,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2026-05-08 01:08"
+  "post": "2026-05-08 01:08",
+  "board": "ig-boards/board-260508.jpg"
  },
  {
   "id": "260507",
@@ -3089,7 +3186,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2026-05-07 00:07"
+  "post": "2026-05-07 00:07",
+  "board": "ig-boards/board-260507.jpg"
  },
  {
   "id": "260506",
@@ -3143,7 +3241,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2026-05-05 23:15"
+  "post": "2026-05-05 23:15",
+  "board": "ig-boards/board-260506.jpg"
  },
  {
   "id": "260504",
@@ -3169,7 +3268,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2026-05-04 01:16"
+  "post": "2026-05-04 01:16",
+  "board": "ig-boards/board-260504.jpg"
  },
  {
   "id": "260430",
@@ -3195,7 +3295,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2026-04-30 05:03"
+  "post": "2026-04-30 05:03",
+  "board": "ig-boards/board-260430.jpg"
  },
  {
   "id": "260429",
@@ -3225,7 +3326,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2026-04-29 01:50"
+  "post": "2026-04-29 01:50",
+  "board": "ig-boards/board-260429.jpg"
  },
  {
   "id": "260428",
@@ -3263,7 +3365,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2026-04-28 02:54"
+  "post": "2026-04-28 02:54",
+  "board": "ig-boards/board-260428.jpg"
  },
  {
   "id": "260427",
@@ -3301,7 +3404,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2026-04-26 22:51"
+  "post": "2026-04-26 22:51",
+  "board": "ig-boards/board-260427.jpg"
  },
  {
   "id": "260424",
@@ -3328,7 +3432,8 @@ window.WOD_ARCHIVE = [
   ],
   "src": "note",
   "post": "2026-04-24 03:10",
-  "written_date": "240424"
+  "written_date": "240424",
+  "board": "ig-boards/board-260424.jpg"
  },
  {
   "id": "260423",
@@ -3351,7 +3456,8 @@ window.WOD_ARCHIVE = [
   ],
   "src": "note",
   "post": "2026-04-23 02:09",
-  "written_date": "240423"
+  "written_date": "240423",
+  "board": "ig-boards/board-260423.jpg"
  },
  {
   "id": "260422",
@@ -3390,7 +3496,8 @@ window.WOD_ARCHIVE = [
   ],
   "src": "note",
   "post": "2026-04-22 05:13",
-  "written_date": "240422"
+  "written_date": "240422",
+  "board": "ig-boards/board-260422.jpg"
  },
  {
   "id": "260421",
@@ -3412,7 +3519,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2026-04-21 02:38"
+  "post": "2026-04-21 02:38",
+  "board": "ig-boards/board-260421.jpg"
  },
  {
   "id": "260420",
@@ -3442,7 +3550,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2026-04-19 20:10"
+  "post": "2026-04-19 20:10",
+  "board": "ig-boards/board-260420.jpg"
  },
  {
   "id": "260417",
@@ -3468,7 +3577,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2026-04-17 01:27"
+  "post": "2026-04-17 01:27",
+  "board": "ig-boards/board-260417.jpg"
  },
  {
   "id": "260416",
@@ -3490,7 +3600,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2026-04-16 01:33"
+  "post": "2026-04-16 01:33",
+  "board": "ig-boards/board-260416.jpg"
  },
  {
   "id": "260415",
@@ -3520,7 +3631,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2026-04-15 02:00"
+  "post": "2026-04-15 02:00",
+  "board": "ig-boards/board-260415.jpg"
  },
  {
   "id": "260414",
@@ -3554,7 +3666,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2026-04-13 23:20"
+  "post": "2026-04-13 23:20",
+  "board": "ig-boards/board-260414.jpg"
  },
  {
   "id": "260413",
@@ -3576,7 +3689,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2026-04-13 00:54"
+  "post": "2026-04-13 00:54",
+  "board": "ig-boards/board-260413.jpg"
  },
  {
   "id": "260410",
@@ -3610,7 +3724,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2026-04-10 01:47"
+  "post": "2026-04-10 01:47",
+  "board": "ig-boards/board-260410.jpg"
  },
  {
   "id": "260409",
@@ -3632,7 +3747,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2026-04-08 23:53"
+  "post": "2026-04-08 23:53",
+  "board": "ig-boards/board-260409.jpg"
  },
  {
   "id": "260408",
@@ -3654,7 +3770,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2026-04-08 00:37"
+  "post": "2026-04-08 00:37",
+  "board": "ig-boards/board-260408.jpg"
  },
  {
   "id": "260407",
@@ -3712,7 +3829,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2026-04-07 02:00"
+  "post": "2026-04-07 02:00",
+  "board": "ig-boards/board-260407.jpg"
  },
  {
   "id": "260406",
@@ -3738,7 +3856,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2026-04-05 21:39"
+  "post": "2026-04-05 21:39",
+  "board": "ig-boards/board-260406.jpg"
  },
  {
   "id": "260403",
@@ -3764,7 +3883,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2026-04-03 03:35"
+  "post": "2026-04-03 03:35",
+  "board": "ig-boards/board-260403.jpg"
  },
  {
   "id": "260402",
@@ -3778,7 +3898,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2026-04-02 04:14"
+  "post": "2026-04-02 04:14",
+  "board": "ig-boards/board-260402.jpg"
  },
  {
   "id": "260401",
@@ -3812,7 +3933,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2026-04-01 00:34"
+  "post": "2026-04-01 00:34",
+  "board": "ig-boards/board-260401.jpg"
  },
  {
   "id": "260331",
@@ -3866,7 +3988,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2026-03-31 04:25"
+  "post": "2026-03-31 04:25",
+  "board": "ig-boards/board-260331.jpg"
  },
  {
   "id": "260330",
@@ -3892,7 +4015,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2026-03-29 20:57"
+  "post": "2026-03-29 20:57",
+  "board": "ig-boards/board-260330.jpg"
  },
  {
   "id": "260327",
@@ -3910,7 +4034,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2026-03-27 00:26"
+  "post": "2026-03-27 00:26",
+  "board": "ig-boards/board-260327.jpg"
  },
  {
   "id": "260326",
@@ -3964,7 +4089,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2026-03-26 04:23"
+  "post": "2026-03-26 04:23",
+  "board": "ig-boards/board-260326.jpg"
  },
  {
   "id": "260325",
@@ -3990,7 +4116,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2026-03-25 02:53"
+  "post": "2026-03-25 02:53",
+  "board": "ig-boards/board-260325.jpg"
  },
  {
   "id": "260324",
@@ -4024,7 +4151,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2026-03-24 02:00"
+  "post": "2026-03-24 02:00",
+  "board": "ig-boards/board-260324.jpg"
  },
  {
   "id": "260323",
@@ -4062,7 +4190,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2026-03-22 19:26"
+  "post": "2026-03-22 19:26",
+  "board": "ig-boards/board-260323.jpg"
  },
  {
   "id": "260320",
@@ -4076,7 +4205,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2026-03-20 00:56"
+  "post": "2026-03-20 00:56",
+  "board": "ig-boards/board-260320.jpg"
  },
  {
   "id": "260319",
@@ -4098,7 +4228,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2026-03-19 01:28"
+  "post": "2026-03-19 01:28",
+  "board": "ig-boards/board-260319.jpg"
  },
  {
   "id": "260318",
@@ -4168,7 +4299,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2026-03-18 04:25"
+  "post": "2026-03-18 04:25",
+  "board": "ig-boards/board-260318.jpg"
  },
  {
   "id": "260317",
@@ -4190,7 +4322,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2026-03-17 01:47"
+  "post": "2026-03-17 01:47",
+  "board": "ig-boards/board-260317.jpg"
  },
  {
   "id": "260316",
@@ -4224,7 +4357,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2026-03-16 21:28"
+  "post": "2026-03-16 21:28",
+  "board": "ig-boards/board-260316.jpg"
  },
  {
   "id": "260313",
@@ -4234,7 +4368,8 @@ window.WOD_ARCHIVE = [
   "items": [],
   "src": "note",
   "post": "2026-03-13 01:24",
-  "note": "오픈 와드 번호(26.3)만 게시됨 — 와드 내용은 게시물에 없음"
+  "note": "오픈 와드 번호(26.3)만 게시됨 — 와드 내용은 게시물에 없음",
+  "board": "ig-boards/board-260313.jpg"
  },
  {
   "id": "260312",
@@ -4272,7 +4407,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2026-03-12 01:08"
+  "post": "2026-03-12 01:08",
+  "board": "ig-boards/board-260312.jpg"
  },
  {
   "id": "260311",
@@ -4314,7 +4450,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2026-03-11 03:20"
+  "post": "2026-03-11 03:20",
+  "board": "ig-boards/board-260311.jpg"
  },
  {
   "id": "260310",
@@ -4336,7 +4473,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2026-03-10 02:45"
+  "post": "2026-03-10 02:45",
+  "board": "ig-boards/board-260310.jpg"
  },
  {
   "id": "260309",
@@ -4374,7 +4512,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2026-03-08 21:06"
+  "post": "2026-03-08 21:06",
+  "board": "ig-boards/board-260309.jpg"
  },
  {
   "id": "260306",
@@ -4384,7 +4523,8 @@ window.WOD_ARCHIVE = [
   "items": [],
   "src": "note",
   "post": "2026-03-05 23:36",
-  "note": "오픈 와드 번호(26.2)만 게시됨 — 와드 내용은 게시물에 없음"
+  "note": "오픈 와드 번호(26.2)만 게시됨 — 와드 내용은 게시물에 없음",
+  "board": "ig-boards/board-260306.jpg"
  },
  {
   "id": "260305",
@@ -4406,7 +4546,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2026-03-05 04:01"
+  "post": "2026-03-05 04:01",
+  "board": "ig-boards/board-260305.jpg"
  },
  {
   "id": "260304",
@@ -4428,7 +4569,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2026-03-04 01:04"
+  "post": "2026-03-04 01:04",
+  "board": "ig-boards/board-260304.jpg"
  },
  {
   "id": "260303",
@@ -4458,7 +4600,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2026-03-03 01:33"
+  "post": "2026-03-03 01:33",
+  "board": "ig-boards/board-260303.jpg"
  },
  {
   "id": "260227",
@@ -4468,7 +4611,8 @@ window.WOD_ARCHIVE = [
   "items": [],
   "src": "note",
   "post": "2026-02-27 00:12",
-  "note": "오픈 와드 번호(26.1)만 게시됨 — 와드 내용은 게시물에 없음"
+  "note": "오픈 와드 번호(26.1)만 게시됨 — 와드 내용은 게시물에 없음",
+  "board": "ig-boards/board-260227.jpg"
  },
  {
   "id": "260226",
@@ -4494,7 +4638,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2026-02-26 01:34"
+  "post": "2026-02-26 01:34",
+  "board": "ig-boards/board-260226.jpg"
  },
  {
   "id": "260225",
@@ -4524,7 +4669,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2026-02-25 00:13"
+  "post": "2026-02-25 00:13",
+  "board": "ig-boards/board-260225.jpg"
  },
  {
   "id": "260224",
@@ -4574,7 +4720,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2026-02-24 02:55"
+  "post": "2026-02-24 02:55",
+  "board": "ig-boards/board-260224.jpg"
  },
  {
   "id": "260223",
@@ -4592,7 +4739,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2026-02-22 23:50"
+  "post": "2026-02-22 23:50",
+  "board": "ig-boards/board-260223.jpg"
  },
  {
   "id": "260220",
@@ -4614,7 +4762,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2026-02-20 03:33"
+  "post": "2026-02-20 03:33",
+  "board": "ig-boards/board-260220.jpg"
  },
  {
   "id": "260219",
@@ -4672,7 +4821,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2026-02-19 00:27"
+  "post": "2026-02-19 00:27",
+  "board": "ig-boards/board-260219.jpg"
  },
  {
   "id": "260213",
@@ -4694,7 +4844,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2026-02-13 02:41"
+  "post": "2026-02-13 02:41",
+  "board": "ig-boards/board-260213.jpg"
  },
  {
   "id": "260212",
@@ -4716,7 +4867,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2026-02-12 03:14"
+  "post": "2026-02-12 03:14",
+  "board": "ig-boards/board-260212.jpg"
  },
  {
   "id": "260211",
@@ -4746,7 +4898,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2026-02-11 01:44"
+  "post": "2026-02-11 01:44",
+  "board": "ig-boards/board-260211.jpg"
  },
  {
   "id": "260210",
@@ -4764,7 +4917,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2026-02-10 05:03"
+  "post": "2026-02-10 05:03",
+  "board": "ig-boards/board-260210.jpg"
  },
  {
   "id": "260209",
@@ -4786,7 +4940,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2026-02-09 04:57"
+  "post": "2026-02-09 04:57",
+  "board": "ig-boards/board-260209.jpg"
  },
  {
   "id": "260206",
@@ -4812,7 +4967,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2026-02-06 02:43"
+  "post": "2026-02-06 02:43",
+  "board": "ig-boards/board-260206.jpg"
  },
  {
   "id": "260205",
@@ -4838,7 +4994,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2026-02-05 01:12"
+  "post": "2026-02-05 01:12",
+  "board": "ig-boards/board-260205.jpg"
  },
  {
   "id": "260204",
@@ -4876,7 +5033,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2026-02-04 03:14"
+  "post": "2026-02-04 03:14",
+  "board": "ig-boards/board-260204.jpg"
  },
  {
   "id": "260203",
@@ -4910,7 +5068,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2026-02-03 01:20"
+  "post": "2026-02-03 01:20",
+  "board": "ig-boards/board-260203.jpg"
  },
  {
   "id": "260202",
@@ -4932,7 +5091,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2026-02-02 03:15"
+  "post": "2026-02-02 03:15",
+  "board": "ig-boards/board-260202.jpg"
  },
  {
   "id": "260130",
@@ -4950,7 +5110,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2026-01-30 03:13"
+  "post": "2026-01-30 03:13",
+  "board": "ig-boards/board-260130.jpg"
  },
  {
   "id": "260129",
@@ -4976,7 +5137,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2026-01-29 02:21"
+  "post": "2026-01-29 02:21",
+  "board": "ig-boards/board-260129.jpg"
  },
  {
   "id": "260128",
@@ -4990,7 +5152,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2026-01-28 01:31"
+  "post": "2026-01-28 01:31",
+  "board": "ig-boards/board-260128.jpg"
  },
  {
   "id": "260127",
@@ -5012,7 +5175,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2026-01-27 00:43"
+  "post": "2026-01-27 00:43",
+  "board": "ig-boards/board-260127.jpg"
  },
  {
   "id": "260126",
@@ -5042,7 +5206,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2026-01-25 21:35"
+  "post": "2026-01-25 21:35",
+  "board": "ig-boards/board-260126.jpg"
  },
  {
   "id": "260123",
@@ -5084,7 +5249,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2026-01-23 02:27"
+  "post": "2026-01-23 02:27",
+  "board": "ig-boards/board-260123.jpg"
  },
  {
   "id": "260122",
@@ -5118,7 +5284,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2026-01-21 23:35"
+  "post": "2026-01-21 23:35",
+  "board": "ig-boards/board-260122.jpg"
  },
  {
   "id": "260121",
@@ -5140,7 +5307,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2026-01-21 00:55"
+  "post": "2026-01-21 00:55",
+  "board": "ig-boards/board-260121.jpg"
  },
  {
   "id": "260120",
@@ -5190,7 +5358,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2026-01-20 01:00"
+  "post": "2026-01-20 01:00",
+  "board": "ig-boards/board-260120.jpg"
  },
  {
   "id": "260119",
@@ -5216,7 +5385,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2026-01-18 21:18"
+  "post": "2026-01-18 21:18",
+  "board": "ig-boards/board-260119.jpg"
  },
  {
   "id": "260116",
@@ -5254,7 +5424,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2026-01-16 03:05"
+  "post": "2026-01-16 03:05",
+  "board": "ig-boards/board-260116.jpg"
  },
  {
   "id": "260115",
@@ -5292,7 +5463,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2026-01-15 00:22"
+  "post": "2026-01-15 00:22",
+  "board": "ig-boards/board-260115.jpg"
  },
  {
   "id": "260114",
@@ -5322,7 +5494,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2026-01-14 05:01"
+  "post": "2026-01-14 05:01",
+  "board": "ig-boards/board-260114.jpg"
  },
  {
   "id": "260113",
@@ -5352,7 +5525,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2026-01-13 00:52"
+  "post": "2026-01-13 00:52",
+  "board": "ig-boards/board-260113.jpg"
  },
  {
   "id": "260112",
@@ -5378,7 +5552,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2026-01-12 00:10"
+  "post": "2026-01-12 00:10",
+  "board": "ig-boards/board-260112.jpg"
  },
  {
   "id": "260109",
@@ -5428,7 +5603,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2026-01-09 03:35"
+  "post": "2026-01-09 03:35",
+  "board": "ig-boards/board-260109.jpg"
  },
  {
   "id": "260108",
@@ -5447,7 +5623,8 @@ window.WOD_ARCHIVE = [
   ],
   "src": "note",
   "post": "2026-01-08 02:07",
-  "note": "노트 캡처가 잘려 있고, 게시물의 화이트보드는 전날(260107) 기록임"
+  "note": "노트 캡처가 잘려 있고, 게시물의 화이트보드는 전날(260107) 기록임",
+  "board": "ig-boards/board-260108.jpg"
  },
  {
   "id": "260107",
@@ -5489,7 +5666,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2026-01-07 04:08"
+  "post": "2026-01-07 04:08",
+  "board": "ig-boards/board-260107.jpg"
  },
  {
   "id": "260106",
@@ -5551,7 +5729,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2026-01-06 02:22"
+  "post": "2026-01-06 02:22",
+  "board": "ig-boards/board-260106.jpg"
  },
  {
   "id": "260105",
@@ -5597,7 +5776,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2026-01-04 22:07"
+  "post": "2026-01-04 22:07",
+  "board": "ig-boards/board-260105.jpg"
  },
  {
   "id": "260102",
@@ -5627,7 +5807,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2026-01-02 02:52"
+  "post": "2026-01-02 02:52",
+  "board": "ig-boards/board-260102.jpg"
  },
  {
   "id": "251231",
@@ -5649,7 +5830,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2025-12-31 00:42"
+  "post": "2025-12-31 00:42",
+  "board": "ig-boards/board-251231.jpg"
  },
  {
   "id": "251230",
@@ -5663,7 +5845,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2025-12-30 02:33"
+  "post": "2025-12-30 02:33",
+  "board": "ig-boards/board-251230.jpg"
  },
  {
   "id": "251229",
@@ -5685,7 +5868,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2025-12-28 23:24"
+  "post": "2025-12-28 23:24",
+  "board": "ig-boards/board-251229.jpg"
  },
  {
   "id": "251226",
@@ -5723,7 +5907,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2025-12-28 00:29"
+  "post": "2025-12-28 00:29",
+  "board": "ig-boards/board-251226.jpg"
  },
  {
   "id": "251224",
@@ -5761,7 +5946,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2025-12-24 01:07"
+  "post": "2025-12-24 01:07",
+  "board": "ig-boards/board-251224.jpg"
  },
  {
   "id": "251223",
@@ -5799,7 +5985,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2025-12-23 04:43"
+  "post": "2025-12-23 04:43",
+  "board": "ig-boards/board-251223.jpg"
  },
  {
   "id": "251222",
@@ -5825,7 +6012,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2025-12-21 19:54"
+  "post": "2025-12-21 19:54",
+  "board": "ig-boards/board-251222.jpg"
  },
  {
   "id": "251219",
@@ -5843,7 +6031,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2025-12-19 00:48"
+  "post": "2025-12-19 00:48",
+  "board": "ig-boards/board-251219.jpg"
  },
  {
   "id": "251218",
@@ -5917,7 +6106,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2025-12-18 02:13"
+  "post": "2025-12-18 02:13",
+  "board": "ig-boards/board-251218.jpg"
  },
  {
   "id": "251217",
@@ -5967,7 +6157,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2025-12-17 03:24"
+  "post": "2025-12-17 03:24",
+  "board": "ig-boards/board-251217.jpg"
  },
  {
   "id": "251216",
@@ -5989,7 +6180,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2025-12-16 04:53"
+  "post": "2025-12-16 04:53",
+  "board": "ig-boards/board-251216.jpg"
  },
  {
   "id": "251215",
@@ -6011,7 +6203,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2025-12-15 03:21"
+  "post": "2025-12-15 03:21",
+  "board": "ig-boards/board-251215.jpg"
  },
  {
   "id": "251212",
@@ -6045,7 +6238,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2025-12-12 01:23"
+  "post": "2025-12-12 01:23",
+  "board": "ig-boards/board-251212.jpg"
  },
  {
   "id": "251211",
@@ -6067,7 +6261,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2025-12-11 00:10"
+  "post": "2025-12-11 00:10",
+  "board": "ig-boards/board-251211.jpg"
  },
  {
   "id": "251210",
@@ -6085,7 +6280,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2025-12-10 02:49"
+  "post": "2025-12-10 02:49",
+  "board": "ig-boards/board-251210.jpg"
  },
  {
   "id": "251209",
@@ -6115,7 +6311,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2025-12-09 02:56"
+  "post": "2025-12-09 02:56",
+  "board": "ig-boards/board-251209.jpg"
  },
  {
   "id": "251208",
@@ -6161,7 +6358,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2025-12-07 20:19"
+  "post": "2025-12-07 20:19",
+  "board": "ig-boards/board-251208.jpg"
  },
  {
   "id": "251205",
@@ -6195,7 +6393,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2025-12-05 00:35"
+  "post": "2025-12-05 00:35",
+  "board": "ig-boards/board-251205.jpg"
  },
  {
   "id": "251204",
@@ -6225,7 +6424,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2025-12-04 00:01"
+  "post": "2025-12-04 00:01",
+  "board": "ig-boards/board-251204.jpg"
  },
  {
   "id": "251203",
@@ -6255,7 +6455,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2025-12-02 23:48"
+  "post": "2025-12-02 23:48",
+  "board": "ig-boards/board-251203.jpg"
  },
  {
   "id": "251202",
@@ -6293,7 +6494,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2025-12-01 23:34"
+  "post": "2025-12-01 23:34",
+  "board": "ig-boards/board-251202.jpg"
  },
  {
   "id": "251201",
@@ -6315,7 +6517,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2025-11-30 19:42"
+  "post": "2025-11-30 19:42",
+  "board": "ig-boards/board-251201.jpg"
  },
  {
   "id": "251128",
@@ -6333,7 +6536,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2025-11-28 00:34"
+  "post": "2025-11-28 00:34",
+  "board": "ig-boards/board-251128.jpg"
  },
  {
   "id": "251127",
@@ -6351,7 +6555,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2025-11-27 02:35"
+  "post": "2025-11-27 02:35",
+  "board": "ig-boards/board-251127.jpg"
  },
  {
   "id": "251126",
@@ -6377,7 +6582,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2025-11-26 04:13"
+  "post": "2025-11-26 04:13",
+  "board": "ig-boards/board-251126.jpg"
  },
  {
   "id": "251125",
@@ -6407,7 +6613,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2025-11-25 00:48"
+  "post": "2025-11-25 00:48",
+  "board": "ig-boards/board-251125.jpg"
  },
  {
   "id": "251124",
@@ -6433,7 +6640,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2025-11-23 18:41"
+  "post": "2025-11-23 18:41",
+  "board": "ig-boards/board-251124.jpg"
  },
  {
   "id": "251121",
@@ -6451,7 +6659,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2025-11-21 00:38"
+  "post": "2025-11-21 00:38",
+  "board": "ig-boards/board-251121.jpg"
  },
  {
   "id": "251120",
@@ -6473,7 +6682,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2025-11-20 04:38"
+  "post": "2025-11-20 04:38",
+  "board": "ig-boards/board-251120.jpg"
  },
  {
   "id": "251119",
@@ -6503,7 +6713,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2025-11-19 01:05"
+  "post": "2025-11-19 01:05",
+  "board": "ig-boards/board-251119.jpg"
  },
  {
   "id": "251118",
@@ -6553,7 +6764,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2025-11-17 23:29"
+  "post": "2025-11-17 23:29",
+  "board": "ig-boards/board-251118.jpg"
  },
  {
   "id": "251117",
@@ -6575,7 +6787,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2025-11-16 21:10"
+  "post": "2025-11-16 21:10",
+  "board": "ig-boards/board-251117.jpg"
  },
  {
   "id": "251114",
@@ -6597,7 +6810,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2025-11-14 00:24"
+  "post": "2025-11-14 00:24",
+  "board": "ig-boards/board-251114.jpg"
  },
  {
   "id": "251113",
@@ -6619,7 +6833,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2025-11-13 02:30"
+  "post": "2025-11-13 02:30",
+  "board": "ig-boards/board-251113.jpg"
  },
  {
   "id": "251112",
@@ -6661,7 +6876,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2025-11-11 23:46"
+  "post": "2025-11-11 23:46",
+  "board": "ig-boards/board-251112.jpg"
  },
  {
   "id": "251111",
@@ -6683,7 +6899,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2025-11-11 01:12"
+  "post": "2025-11-11 01:12",
+  "board": "ig-boards/board-251111.jpg"
  },
  {
   "id": "251110",
@@ -6697,7 +6914,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2025-11-09 23:39"
+  "post": "2025-11-09 23:39",
+  "board": "ig-boards/board-251110.jpg"
  },
  {
   "id": "251107",
@@ -6723,7 +6941,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2025-11-07 00:51"
+  "post": "2025-11-07 00:51",
+  "board": "ig-boards/board-251107.jpg"
  },
  {
   "id": "251106",
@@ -6745,7 +6964,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2025-11-06 03:39"
+  "post": "2025-11-06 03:39",
+  "board": "ig-boards/board-251106.jpg"
  },
  {
   "id": "251105",
@@ -6767,7 +6987,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2025-11-05 04:55"
+  "post": "2025-11-05 04:55",
+  "board": "ig-boards/board-251105.jpg"
  },
  {
   "id": "251104",
@@ -6789,7 +7010,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2025-11-04 01:13"
+  "post": "2025-11-04 01:13",
+  "board": "ig-boards/board-251104.jpg"
  },
  {
   "id": "251103",
@@ -6803,7 +7025,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2025-11-02 21:18"
+  "post": "2025-11-02 21:18",
+  "board": "ig-boards/board-251103.jpg"
  },
  {
   "id": "251031",
@@ -6829,7 +7052,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2025-10-31 01:09"
+  "post": "2025-10-31 01:09",
+  "board": "ig-boards/board-251031.jpg"
  },
  {
   "id": "251030",
@@ -6851,7 +7075,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2025-10-29 22:54"
+  "post": "2025-10-29 22:54",
+  "board": "ig-boards/board-251030.jpg"
  },
  {
   "id": "251029",
@@ -6873,7 +7098,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2025-10-29 05:03"
+  "post": "2025-10-29 05:03",
+  "board": "ig-boards/board-251029.jpg"
  },
  {
   "id": "251028",
@@ -6895,7 +7121,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2025-10-28 00:43"
+  "post": "2025-10-28 00:43",
+  "board": "ig-boards/board-251028.jpg"
  },
  {
   "id": "251027",
@@ -6917,7 +7144,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2025-10-26 23:41"
+  "post": "2025-10-26 23:41",
+  "board": "ig-boards/board-251027.jpg"
  },
  {
   "id": "251024",
@@ -6939,7 +7167,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2025-10-24 04:42"
+  "post": "2025-10-24 04:42",
+  "board": "ig-boards/board-251024.jpg"
  },
  {
   "id": "251023",
@@ -6965,7 +7194,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2025-10-23 00:02"
+  "post": "2025-10-23 00:02",
+  "board": "ig-boards/board-251023.jpg"
  },
  {
   "id": "251022",
@@ -6991,7 +7221,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2025-10-22 00:47"
+  "post": "2025-10-22 00:47",
+  "board": "ig-boards/board-251022.jpg"
  },
  {
   "id": "251021",
@@ -7010,7 +7241,8 @@ window.WOD_ARCHIVE = [
   ],
   "src": "note",
   "post": "2025-10-21 03:10",
-  "note": "원문 날짜가 \"25q021(화)\"로 잘못 적혀 있음"
+  "note": "원문 날짜가 \"25q021(화)\"로 잘못 적혀 있음",
+  "board": "ig-boards/board-251021.jpg"
  },
  {
   "id": "251020",
@@ -7028,7 +7260,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2025-10-19 23:52"
+  "post": "2025-10-19 23:52",
+  "board": "ig-boards/board-251020.jpg"
  },
  {
   "id": "251017",
@@ -7046,7 +7279,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2025-10-17 04:58"
+  "post": "2025-10-17 04:58",
+  "board": "ig-boards/board-251017.jpg"
  },
  {
   "id": "251016",
@@ -7068,7 +7302,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2025-10-16 04:57"
+  "post": "2025-10-16 04:57",
+  "board": "ig-boards/board-251016.jpg"
  },
  {
   "id": "251015",
@@ -7114,7 +7349,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2025-10-14 23:48"
+  "post": "2025-10-14 23:48",
+  "board": "ig-boards/board-251015.jpg"
  },
  {
   "id": "251014",
@@ -7136,7 +7372,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2025-10-14 03:25"
+  "post": "2025-10-14 03:25",
+  "board": "ig-boards/board-251014.jpg"
  },
  {
   "id": "251013",
@@ -7158,7 +7395,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2025-10-12 20:25"
+  "post": "2025-10-12 20:25",
+  "board": "ig-boards/board-251013.jpg"
  },
  {
   "id": "251010",
@@ -7184,7 +7422,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2025-10-09 18:24"
+  "post": "2025-10-09 18:24",
+  "board": "ig-boards/board-251010.jpg"
  },
  {
   "id": "251002",
@@ -7210,7 +7449,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2025-10-02 04:13"
+  "post": "2025-10-02 04:13",
+  "board": "ig-boards/board-251002.jpg"
  },
  {
   "id": "251001",
@@ -7232,7 +7472,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2025-10-01 04:50"
+  "post": "2025-10-01 04:50",
+  "board": "ig-boards/board-251001.jpg"
  },
  {
   "id": "250930",
@@ -7250,7 +7491,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2025-09-30 02:08"
+  "post": "2025-09-30 02:08",
+  "board": "ig-boards/board-250930.jpg"
  },
  {
   "id": "250929",
@@ -7284,7 +7526,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2025-09-28 20:27"
+  "post": "2025-09-28 20:27",
+  "board": "ig-boards/board-250929.jpg"
  },
  {
   "id": "250926",
@@ -7330,7 +7573,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2025-09-26 03:42"
+  "post": "2025-09-26 03:42",
+  "board": "ig-boards/board-250926.jpg"
  },
  {
   "id": "250925",
@@ -7356,7 +7600,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2025-09-25 03:32"
+  "post": "2025-09-25 03:32",
+  "board": "ig-boards/board-250925.jpg"
  },
  {
   "id": "250924",
@@ -7374,7 +7619,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2025-09-24 02:59"
+  "post": "2025-09-24 02:59",
+  "board": "ig-boards/board-250924.jpg"
  },
  {
   "id": "250923",
@@ -7392,7 +7638,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2025-09-23 00:48"
+  "post": "2025-09-23 00:48",
+  "board": "ig-boards/board-250923.jpg"
  },
  {
   "id": "250922",
@@ -7418,7 +7665,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2025-09-21 20:47"
+  "post": "2025-09-21 20:47",
+  "board": "ig-boards/board-250922.jpg"
  },
  {
   "id": "250919",
@@ -7440,7 +7688,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2025-09-19 02:17"
+  "post": "2025-09-19 02:17",
+  "board": "ig-boards/board-250919.jpg"
  },
  {
   "id": "250918",
@@ -7454,7 +7703,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2025-09-18 00:59"
+  "post": "2025-09-18 00:59",
+  "board": "ig-boards/board-250918.jpg"
  },
  {
   "id": "250917",
@@ -7484,7 +7734,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2025-09-17 02:47"
+  "post": "2025-09-17 02:47",
+  "board": "ig-boards/board-250917.jpg"
  },
  {
   "id": "250916",
@@ -7506,7 +7757,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2025-09-16 02:52"
+  "post": "2025-09-16 02:52",
+  "board": "ig-boards/board-250916.jpg"
  },
  {
   "id": "250915",
@@ -7524,7 +7776,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2025-09-14 17:44"
+  "post": "2025-09-14 17:44",
+  "board": "ig-boards/board-250915.jpg"
  },
  {
   "id": "250912",
@@ -7546,7 +7799,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2025-09-12 00:36"
+  "post": "2025-09-12 00:36",
+  "board": "ig-boards/board-250912.jpg"
  },
  {
   "id": "250911",
@@ -7568,7 +7822,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2025-09-11 02:05"
+  "post": "2025-09-11 02:05",
+  "board": "ig-boards/board-250911.jpg"
  },
  {
   "id": "250910",
@@ -7594,7 +7849,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2025-09-10 02:08"
+  "post": "2025-09-10 02:08",
+  "board": "ig-boards/board-250910.jpg"
  },
  {
   "id": "250909",
@@ -7624,7 +7880,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2025-09-09 00:27"
+  "post": "2025-09-09 00:27",
+  "board": "ig-boards/board-250909.jpg"
  },
  {
   "id": "250908",
@@ -7650,7 +7907,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2025-09-07 22:57"
+  "post": "2025-09-07 22:57",
+  "board": "ig-boards/board-250908.jpg"
  },
  {
   "id": "250905",
@@ -7680,7 +7938,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2025-09-05 01:05"
+  "post": "2025-09-05 01:05",
+  "board": "ig-boards/board-250905.jpg"
  },
  {
   "id": "250904",
@@ -7734,7 +7993,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2025-09-04 04:25"
+  "post": "2025-09-04 04:25",
+  "board": "ig-boards/board-250904.jpg"
  },
  {
   "id": "250903",
@@ -7756,7 +8016,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2025-09-03 04:44"
+  "post": "2025-09-03 04:44",
+  "board": "ig-boards/board-250903.jpg"
  },
  {
   "id": "250902",
@@ -7786,7 +8047,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2025-09-02 01:03"
+  "post": "2025-09-02 01:03",
+  "board": "ig-boards/board-250902.jpg"
  },
  {
   "id": "250901",
@@ -7808,7 +8070,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2025-08-31 21:13"
+  "post": "2025-08-31 21:13",
+  "board": "ig-boards/board-250901.jpg"
  },
  {
   "id": "250829",
@@ -7826,7 +8089,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2025-08-29 03:49"
+  "post": "2025-08-29 03:49",
+  "board": "ig-boards/board-250829.jpg"
  },
  {
   "id": "250828",
@@ -7852,7 +8116,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2025-08-28 01:39"
+  "post": "2025-08-28 01:39",
+  "board": "ig-boards/board-250828.jpg"
  },
  {
   "id": "250827",
@@ -7878,7 +8143,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2025-08-27 01:52"
+  "post": "2025-08-27 01:52",
+  "board": "ig-boards/board-250827.jpg"
  },
  {
   "id": "250826",
@@ -7908,7 +8174,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2025-08-26 00:37"
+  "post": "2025-08-26 00:37",
+  "board": "ig-boards/board-250826.jpg"
  },
  {
   "id": "250825",
@@ -7930,7 +8197,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2025-08-24 22:02"
+  "post": "2025-08-24 22:02",
+  "board": "ig-boards/board-250825.jpg"
  },
  {
   "id": "250822",
@@ -7952,7 +8220,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2025-08-22 03:23"
+  "post": "2025-08-22 03:23",
+  "board": "ig-boards/board-250822.jpg"
  },
  {
   "id": "250821",
@@ -7974,7 +8243,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2025-08-21 02:00"
+  "post": "2025-08-21 02:00",
+  "board": "ig-boards/board-250821.jpg"
  },
  {
   "id": "250820",
@@ -7992,7 +8262,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2025-08-20 02:14"
+  "post": "2025-08-20 02:14",
+  "board": "ig-boards/board-250820.jpg"
  },
  {
   "id": "250819",
@@ -8010,7 +8281,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2025-08-19 03:53"
+  "post": "2025-08-19 03:53",
+  "board": "ig-boards/board-250819.jpg"
  },
  {
   "id": "250818",
@@ -8032,7 +8304,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2025-08-17 22:47"
+  "post": "2025-08-17 22:47",
+  "board": "ig-boards/board-250818.jpg"
  },
  {
   "id": "250814",
@@ -8090,7 +8363,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2025-08-14 00:59"
+  "post": "2025-08-14 00:59",
+  "board": "ig-boards/board-250814.jpg"
  },
  {
   "id": "250813",
@@ -8108,7 +8382,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2025-08-13 00:24"
+  "post": "2025-08-13 00:24",
+  "board": "ig-boards/board-250813.jpg"
  },
  {
   "id": "250812",
@@ -8126,7 +8401,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2025-08-12 00:11"
+  "post": "2025-08-12 00:11",
+  "board": "ig-boards/board-250812.jpg"
  },
  {
   "id": "250811",
@@ -8164,7 +8440,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2025-08-11 00:09"
+  "post": "2025-08-11 00:09",
+  "board": "ig-boards/board-250811.jpg"
  },
  {
   "id": "250808",
@@ -8198,7 +8475,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2025-08-08 03:44"
+  "post": "2025-08-08 03:44",
+  "board": "ig-boards/board-250808.jpg"
  },
  {
   "id": "250807",
@@ -8228,7 +8506,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2025-08-07 00:57"
+  "post": "2025-08-07 00:57",
+  "board": "ig-boards/board-250807.jpg"
  },
  {
   "id": "250806",
@@ -8254,7 +8533,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2025-08-05 23:40"
+  "post": "2025-08-05 23:40",
+  "board": "ig-boards/board-250806.jpg"
  },
  {
   "id": "250805",
@@ -8284,7 +8564,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2025-08-05 00:43"
+  "post": "2025-08-05 00:43",
+  "board": "ig-boards/board-250805.jpg"
  },
  {
   "id": "250804",
@@ -8302,7 +8583,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2025-08-03 20:57"
+  "post": "2025-08-03 20:57",
+  "board": "ig-boards/board-250804.jpg"
  },
  {
   "id": "250801",
@@ -8352,7 +8634,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2025-08-01 01:54"
+  "post": "2025-08-01 01:54",
+  "board": "ig-boards/board-250801.jpg"
  },
  {
   "id": "250731",
@@ -8361,7 +8644,8 @@ window.WOD_ARCHIVE = [
   "cap": "",
   "items": [],
   "src": "note",
-  "post": "2025-07-31 00:08"
+  "post": "2025-07-31 00:08",
+  "board": "ig-boards/board-250731.jpg"
  },
  {
   "id": "250730",
@@ -8383,7 +8667,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2025-07-30 03:26"
+  "post": "2025-07-30 03:26",
+  "board": "ig-boards/board-250730.jpg"
  },
  {
   "id": "250729",
@@ -8457,7 +8742,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2025-07-29 03:24"
+  "post": "2025-07-29 03:24",
+  "board": "ig-boards/board-250729.jpg"
  },
  {
   "id": "250728",
@@ -8479,7 +8765,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2025-07-28 01:39"
+  "post": "2025-07-28 01:39",
+  "board": "ig-boards/board-250728.jpg"
  },
  {
   "id": "250725",
@@ -8501,7 +8788,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2025-07-25 02:32"
+  "post": "2025-07-25 02:32",
+  "board": "ig-boards/board-250725.jpg"
  },
  {
   "id": "250724",
@@ -8527,7 +8815,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2025-07-24 01:33"
+  "post": "2025-07-24 01:33",
+  "board": "ig-boards/board-250724.jpg"
  },
  {
   "id": "250723",
@@ -8545,7 +8834,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2025-07-23 03:06"
+  "post": "2025-07-23 03:06",
+  "board": "ig-boards/board-250723.jpg"
  },
  {
   "id": "250722",
@@ -8563,7 +8853,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2025-07-22 03:18"
+  "post": "2025-07-22 03:18",
+  "board": "ig-boards/board-250722.jpg"
  },
  {
   "id": "250721",
@@ -8589,7 +8880,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2025-07-21 00:26"
+  "post": "2025-07-21 00:26",
+  "board": "ig-boards/board-250721.jpg"
  },
  {
   "id": "250718",
@@ -8615,7 +8907,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2025-07-17 23:35"
+  "post": "2025-07-17 23:35",
+  "board": "ig-boards/board-250718.jpg"
  },
  {
   "id": "250717",
@@ -8641,7 +8934,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2025-07-17 00:01"
+  "post": "2025-07-17 00:01",
+  "board": "ig-boards/board-250717.jpg"
  },
  {
   "id": "250716",
@@ -8671,7 +8965,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2025-07-16 00:57"
+  "post": "2025-07-16 00:57",
+  "board": "ig-boards/board-250716.jpg"
  },
  {
   "id": "250715",
@@ -8713,7 +9008,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2025-07-15 03:43"
+  "post": "2025-07-15 03:43",
+  "board": "ig-boards/board-250715.jpg"
  },
  {
   "id": "250714",
@@ -8739,7 +9035,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2025-07-13 22:17"
+  "post": "2025-07-13 22:17",
+  "board": "ig-boards/board-250714.jpg"
  },
  {
   "id": "250711",
@@ -8777,7 +9074,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2025-07-11 01:28"
+  "post": "2025-07-11 01:28",
+  "board": "ig-boards/board-250711.jpg"
  },
  {
   "id": "250710",
@@ -8815,7 +9113,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2025-07-10 03:47"
+  "post": "2025-07-10 03:47",
+  "board": "ig-boards/board-250710.jpg"
  },
  {
   "id": "250709",
@@ -8837,7 +9136,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2025-07-09 01:33"
+  "post": "2025-07-09 01:33",
+  "board": "ig-boards/board-250709.jpg"
  },
  {
   "id": "250708",
@@ -8859,7 +9159,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2025-07-08 00:23"
+  "post": "2025-07-08 00:23",
+  "board": "ig-boards/board-250708.jpg"
  },
  {
   "id": "250707",
@@ -8881,7 +9182,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2025-07-06 20:35"
+  "post": "2025-07-06 20:35",
+  "board": "ig-boards/board-250707.jpg"
  },
  {
   "id": "250704",
@@ -8903,7 +9205,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2025-07-04 00:20"
+  "post": "2025-07-04 00:20",
+  "board": "ig-boards/board-250704.jpg"
  },
  {
   "id": "250703",
@@ -8941,7 +9244,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2025-07-03 02:13"
+  "post": "2025-07-03 02:13",
+  "board": "ig-boards/board-250703.jpg"
  },
  {
   "id": "250702",
@@ -8967,7 +9271,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2025-07-02 03:06"
+  "post": "2025-07-02 03:06",
+  "board": "ig-boards/board-250702.jpg"
  },
  {
   "id": "250701",
@@ -8990,7 +9295,8 @@ window.WOD_ARCHIVE = [
   ],
   "src": "note",
   "post": "2025-07-01 02:43",
-  "weekday_written": "월"
+  "weekday_written": "월",
+  "board": "ig-boards/board-250701.jpg"
  },
  {
   "id": "250630",
@@ -9012,7 +9318,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2025-06-29 21:13"
+  "post": "2025-06-29 21:13",
+  "board": "ig-boards/board-250630.jpg"
  },
  {
   "id": "250627",
@@ -9026,7 +9333,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2025-06-27 00:51"
+  "post": "2025-06-27 00:51",
+  "board": "ig-boards/board-250627.jpg"
  },
  {
   "id": "250626",
@@ -9052,7 +9360,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2025-06-26 04:21"
+  "post": "2025-06-26 04:21",
+  "board": "ig-boards/board-250626.jpg"
  },
  {
   "id": "250625",
@@ -9074,7 +9383,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2025-06-25 04:11"
+  "post": "2025-06-25 04:11",
+  "board": "ig-boards/board-250625.jpg"
  },
  {
   "id": "250624",
@@ -9100,7 +9410,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2025-06-24 01:45"
+  "post": "2025-06-24 01:45",
+  "board": "ig-boards/board-250624.jpg"
  },
  {
   "id": "250623",
@@ -9122,7 +9433,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2025-06-22 21:55"
+  "post": "2025-06-22 21:55",
+  "board": "ig-boards/board-250623.jpg"
  },
  {
   "id": "250620",
@@ -9148,7 +9460,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2025-06-20 01:22"
+  "post": "2025-06-20 01:22",
+  "board": "ig-boards/board-250620.jpg"
  },
  {
   "id": "250619",
@@ -9170,7 +9483,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2025-06-19 02:06"
+  "post": "2025-06-19 02:06",
+  "board": "ig-boards/board-250619.jpg"
  },
  {
   "id": "250618",
@@ -9192,7 +9506,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2025-06-18 02:29"
+  "post": "2025-06-18 02:29",
+  "board": "ig-boards/board-250618.jpg"
  },
  {
   "id": "250617",
@@ -9218,7 +9533,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2025-06-16 23:33"
+  "post": "2025-06-16 23:33",
+  "board": "ig-boards/board-250617.jpg"
  },
  {
   "id": "250616",
@@ -9268,7 +9584,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2025-06-15 18:19"
+  "post": "2025-06-15 18:19",
+  "board": "ig-boards/board-250616.jpg"
  },
  {
   "id": "250613",
@@ -9306,7 +9623,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2025-06-13 01:57"
+  "post": "2025-06-13 01:57",
+  "board": "ig-boards/board-250613.jpg"
  },
  {
   "id": "250612",
@@ -9328,7 +9646,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2025-06-11 23:54"
+  "post": "2025-06-11 23:54",
+  "board": "ig-boards/board-250612.jpg"
  },
  {
   "id": "250611",
@@ -9350,7 +9669,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2025-06-11 02:27"
+  "post": "2025-06-11 02:27",
+  "board": "ig-boards/board-250611.jpg"
  },
  {
   "id": "250610",
@@ -9372,7 +9692,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2025-06-10 00:36"
+  "post": "2025-06-10 00:36",
+  "board": "ig-boards/board-250610.jpg"
  },
  {
   "id": "250609",
@@ -9398,7 +9719,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2025-06-08 22:43"
+  "post": "2025-06-08 22:43",
+  "board": "ig-boards/board-250609.jpg"
  },
  {
   "id": "250605",
@@ -9416,7 +9738,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2025-06-05 00:40"
+  "post": "2025-06-05 00:40",
+  "board": "ig-boards/board-250605.jpg"
  },
  {
   "id": "250604",
@@ -9446,7 +9769,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2025-06-03 21:05"
+  "post": "2025-06-03 21:05",
+  "board": "ig-boards/board-250604.jpg"
  },
  {
   "id": "250602",
@@ -9480,7 +9804,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2025-06-01 18:13"
+  "post": "2025-06-01 18:13",
+  "board": "ig-boards/board-250602.jpg"
  },
  {
   "id": "250530",
@@ -9498,7 +9823,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2025-05-30 01:40"
+  "post": "2025-05-30 01:40",
+  "board": "ig-boards/board-250530.jpg"
  },
  {
   "id": "250529",
@@ -9528,7 +9854,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2025-05-28 23:06"
+  "post": "2025-05-28 23:06",
+  "board": "ig-boards/board-250529.jpg"
  },
  {
   "id": "250528",
@@ -9550,7 +9877,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2025-05-28 02:01"
+  "post": "2025-05-28 02:01",
+  "board": "ig-boards/board-250528.jpg"
  },
  {
   "id": "250527",
@@ -9580,7 +9908,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2025-05-27 00:30"
+  "post": "2025-05-27 00:30",
+  "board": "ig-boards/board-250527.jpg"
  },
  {
   "id": "250526",
@@ -9606,7 +9935,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2025-05-25 19:19"
+  "post": "2025-05-25 19:19",
+  "board": "ig-boards/board-250526.jpg"
  },
  {
   "id": "250523",
@@ -9628,7 +9958,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2025-05-23 03:21"
+  "post": "2025-05-23 03:21",
+  "board": "ig-boards/board-250523.jpg"
  },
  {
   "id": "250522",
@@ -9650,7 +9981,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2025-05-22 01:24"
+  "post": "2025-05-22 01:24",
+  "board": "ig-boards/board-250522.jpg"
  },
  {
   "id": "250521",
@@ -9676,7 +10008,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2025-05-21 00:15"
+  "post": "2025-05-21 00:15",
+  "board": "ig-boards/board-250521.jpg"
  },
  {
   "id": "250520",
@@ -9694,7 +10027,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2025-05-20 03:58"
+  "post": "2025-05-20 03:58",
+  "board": "ig-boards/board-250520.jpg"
  },
  {
   "id": "250519",
@@ -9708,7 +10042,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2025-05-19 04:30"
+  "post": "2025-05-19 04:30",
+  "board": "ig-boards/board-250519.jpg"
  },
  {
   "id": "250516",
@@ -9750,7 +10085,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2025-05-16 02:03"
+  "post": "2025-05-16 02:03",
+  "board": "ig-boards/board-250516.jpg"
  },
  {
   "id": "250515",
@@ -9772,7 +10108,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2025-05-15 01:06"
+  "post": "2025-05-15 01:06",
+  "board": "ig-boards/board-250515.jpg"
  },
  {
   "id": "250514",
@@ -9790,7 +10127,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2025-05-13 23:49"
+  "post": "2025-05-13 23:49",
+  "board": "ig-boards/board-250514.jpg"
  },
  {
   "id": "250513",
@@ -9804,7 +10142,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2025-05-13 01:59"
+  "post": "2025-05-13 01:59",
+  "board": "ig-boards/board-250513.jpg"
  },
  {
   "id": "250512",
@@ -9826,7 +10165,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2025-05-11 21:49"
+  "post": "2025-05-11 21:49",
+  "board": "ig-boards/board-250512.jpg"
  },
  {
   "id": "250509",
@@ -9888,7 +10228,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2025-05-09 02:19"
+  "post": "2025-05-09 02:19",
+  "board": "ig-boards/board-250509.jpg"
  },
  {
   "id": "250508",
@@ -9926,7 +10267,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2025-05-08 02:11"
+  "post": "2025-05-08 02:11",
+  "board": "ig-boards/board-250508.jpg"
  },
  {
   "id": "250507",
@@ -9944,7 +10286,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2025-05-06 19:45"
+  "post": "2025-05-06 19:45",
+  "board": "ig-boards/board-250507.jpg"
  },
  {
   "id": "250502",
@@ -9974,7 +10317,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2025-05-02 02:02"
+  "post": "2025-05-02 02:02",
+  "board": "ig-boards/board-250502.jpg"
  },
  {
   "id": "250501",
@@ -9988,7 +10332,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2025-05-01 01:49"
+  "post": "2025-05-01 01:49",
+  "board": "ig-boards/board-250501.jpg"
  },
  {
   "id": "250430",
@@ -10014,7 +10359,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2025-04-29 23:57"
+  "post": "2025-04-29 23:57",
+  "board": "ig-boards/board-250430.jpg"
  },
  {
   "id": "250429",
@@ -10036,7 +10382,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2025-04-29 04:06"
+  "post": "2025-04-29 04:06",
+  "board": "ig-boards/board-250429.jpg"
  },
  {
   "id": "250428",
@@ -10058,7 +10405,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2025-04-27 18:45"
+  "post": "2025-04-27 18:45",
+  "board": "ig-boards/board-250428.jpg"
  },
  {
   "id": "250425",
@@ -10084,7 +10432,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2025-04-25 02:22"
+  "post": "2025-04-25 02:22",
+  "board": "ig-boards/board-250425.jpg"
  },
  {
   "id": "250424",
@@ -10114,7 +10463,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2025-04-24 00:21"
+  "post": "2025-04-24 00:21",
+  "board": "ig-boards/board-250424.jpg"
  },
  {
   "id": "250423",
@@ -10132,7 +10482,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2025-04-23 03:27"
+  "post": "2025-04-23 03:27",
+  "board": "ig-boards/board-250423.jpg"
  },
  {
   "id": "250422",
@@ -10186,7 +10537,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2025-04-22 03:35"
+  "post": "2025-04-22 03:35",
+  "board": "ig-boards/board-250422.jpg"
  },
  {
   "id": "250421",
@@ -10232,7 +10584,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2025-04-20 23:08"
+  "post": "2025-04-20 23:08",
+  "board": "ig-boards/board-250421.jpg"
  },
  {
   "id": "250418",
@@ -10254,7 +10607,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2025-04-18 00:28"
+  "post": "2025-04-18 00:28",
+  "board": "ig-boards/board-250418.jpg"
  },
  {
   "id": "250417",
@@ -10288,7 +10642,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2025-04-17 00:53"
+  "post": "2025-04-17 00:53",
+  "board": "ig-boards/board-250417.jpg"
  },
  {
   "id": "250416",
@@ -10310,7 +10665,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2025-04-16 05:24"
+  "post": "2025-04-16 05:24",
+  "board": "ig-boards/board-250416.jpg"
  },
  {
   "id": "250415",
@@ -10332,7 +10688,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2025-04-15 02:08"
+  "post": "2025-04-15 02:08",
+  "board": "ig-boards/board-250415.jpg"
  },
  {
   "id": "250414",
@@ -10354,7 +10711,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2025-04-13 22:03"
+  "post": "2025-04-13 22:03",
+  "board": "ig-boards/board-250414.jpg"
  },
  {
   "id": "250411",
@@ -10380,7 +10738,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2025-04-11 02:28"
+  "post": "2025-04-11 02:28",
+  "board": "ig-boards/board-250411.jpg"
  },
  {
   "id": "250410",
@@ -10414,7 +10773,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2025-04-10 00:53"
+  "post": "2025-04-10 00:53",
+  "board": "ig-boards/board-250410.jpg"
  },
  {
   "id": "250409",
@@ -10436,7 +10796,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2025-04-09 02:28"
+  "post": "2025-04-09 02:28",
+  "board": "ig-boards/board-250409.jpg"
  },
  {
   "id": "250408",
@@ -10458,7 +10819,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2025-04-08 01:16"
+  "post": "2025-04-08 01:16",
+  "board": "ig-boards/board-250408.jpg"
  },
  {
   "id": "250407",
@@ -10484,7 +10846,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2025-04-06 21:59"
+  "post": "2025-04-06 21:59",
+  "board": "ig-boards/board-250407.jpg"
  },
  {
   "id": "250404",
@@ -10506,7 +10869,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2025-04-04 04:45"
+  "post": "2025-04-04 04:45",
+  "board": "ig-boards/board-250404.jpg"
  },
  {
   "id": "250403",
@@ -10524,7 +10888,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2025-04-03 03:36"
+  "post": "2025-04-03 03:36",
+  "board": "ig-boards/board-250403.jpg"
  },
  {
   "id": "250402",
@@ -10562,7 +10927,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2025-04-02 02:56"
+  "post": "2025-04-02 02:56",
+  "board": "ig-boards/board-250402.jpg"
  },
  {
   "id": "250401",
@@ -10588,7 +10954,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2025-03-31 23:57"
+  "post": "2025-03-31 23:57",
+  "board": "ig-boards/board-250401.jpg"
  },
  {
   "id": "250331",
@@ -10610,7 +10977,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2025-03-31 01:12"
+  "post": "2025-03-31 01:12",
+  "board": "ig-boards/board-250331.jpg"
  },
  {
   "id": "250328",
@@ -10632,7 +11000,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2025-03-28 05:06"
+  "post": "2025-03-28 05:06",
+  "board": "ig-boards/board-250328.jpg"
  },
  {
   "id": "250327",
@@ -10654,7 +11023,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2025-03-27 02:21"
+  "post": "2025-03-27 02:21",
+  "board": "ig-boards/board-250327.jpg"
  },
  {
   "id": "250326",
@@ -10684,7 +11054,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2025-03-26 02:29"
+  "post": "2025-03-26 02:29",
+  "board": "ig-boards/board-250326.jpg"
  },
  {
   "id": "250325",
@@ -10706,7 +11077,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2025-03-25 00:12"
+  "post": "2025-03-25 00:12",
+  "board": "ig-boards/board-250325.jpg"
  },
  {
   "id": "250324",
@@ -10736,7 +11108,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2025-03-23 22:26"
+  "post": "2025-03-23 22:26",
+  "board": "ig-boards/board-250324.jpg"
  },
  {
   "id": "250321",
@@ -10770,7 +11143,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2025-03-21 02:18"
+  "post": "2025-03-21 02:18",
+  "board": "ig-boards/board-250321.jpg"
  },
  {
   "id": "250320",
@@ -10792,7 +11166,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2025-03-20 02:02"
+  "post": "2025-03-20 02:02",
+  "board": "ig-boards/board-250320.jpg"
  },
  {
   "id": "250319",
@@ -10830,7 +11205,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2025-03-19 01:58"
+  "post": "2025-03-19 01:58",
+  "board": "ig-boards/board-250319.jpg"
  },
  {
   "id": "250318",
@@ -10856,7 +11232,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2025-03-18 02:18"
+  "post": "2025-03-18 02:18",
+  "board": "ig-boards/board-250318.jpg"
  },
  {
   "id": "250317",
@@ -10878,7 +11255,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2025-03-17 01:08"
+  "post": "2025-03-17 01:08",
+  "board": "ig-boards/board-250317.jpg"
  },
  {
   "id": "250314",
@@ -10888,7 +11266,8 @@ window.WOD_ARCHIVE = [
   "items": [],
   "src": "note",
   "post": "2025-03-13 23:39",
-  "note": "오픈 와드 번호(25.3)만 게시됨 — 와드 내용은 게시물에 없음"
+  "note": "오픈 와드 번호(25.3)만 게시됨 — 와드 내용은 게시물에 없음",
+  "board": "ig-boards/board-250314.jpg"
  },
  {
   "id": "250313",
@@ -10926,7 +11305,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2025-03-13 03:12"
+  "post": "2025-03-13 03:12",
+  "board": "ig-boards/board-250313.jpg"
  },
  {
   "id": "250312",
@@ -10952,7 +11332,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2025-03-12 00:34"
+  "post": "2025-03-12 00:34",
+  "board": "ig-boards/board-250312.jpg"
  },
  {
   "id": "250311",
@@ -10990,7 +11371,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2025-03-11 00:36"
+  "post": "2025-03-11 00:36",
+  "board": "ig-boards/board-250311.jpg"
  },
  {
   "id": "250310",
@@ -11016,7 +11398,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2025-03-10 00:11"
+  "post": "2025-03-10 00:11",
+  "board": "ig-boards/board-250310.jpg"
  },
  {
   "id": "250307",
@@ -11026,7 +11409,8 @@ window.WOD_ARCHIVE = [
   "items": [],
   "src": "note",
   "post": "2025-03-07 00:06",
-  "note": "오픈 와드 번호(25.2)만 게시됨 — 와드 내용은 게시물에 없음"
+  "note": "오픈 와드 번호(25.2)만 게시됨 — 와드 내용은 게시물에 없음",
+  "board": "ig-boards/board-250307.jpg"
  },
  {
   "id": "250306",
@@ -11044,7 +11428,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2025-03-06 00:02"
+  "post": "2025-03-06 00:02",
+  "board": "ig-boards/board-250306.jpg"
  },
  {
   "id": "250305",
@@ -11074,7 +11459,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2025-03-05 00:51"
+  "post": "2025-03-05 00:51",
+  "board": "ig-boards/board-250305.jpg"
  },
  {
   "id": "250304",
@@ -11100,7 +11486,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2025-03-04 03:55"
+  "post": "2025-03-04 03:55",
+  "board": "ig-boards/board-250304.jpg"
  },
  {
   "id": "250228",
@@ -11126,7 +11513,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2025-02-28 01:28"
+  "post": "2025-02-28 01:28",
+  "board": "ig-boards/board-250228.jpg"
  },
  {
   "id": "250227",
@@ -11152,7 +11540,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2025-02-27 02:24"
+  "post": "2025-02-27 02:24",
+  "board": "ig-boards/board-250227.jpg"
  },
  {
   "id": "250226",
@@ -11174,7 +11563,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2025-02-26 00:52"
+  "post": "2025-02-26 00:52",
+  "board": "ig-boards/board-250226.jpg"
  },
  {
   "id": "250225",
@@ -11196,7 +11586,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2025-02-25 02:07"
+  "post": "2025-02-25 02:07",
+  "board": "ig-boards/board-250225.jpg"
  },
  {
   "id": "250224",
@@ -11218,7 +11609,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2025-02-23 22:38"
+  "post": "2025-02-23 22:38",
+  "board": "ig-boards/board-250224.jpg"
  },
  {
   "id": "250221",
@@ -11236,7 +11628,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2025-02-21 03:28"
+  "post": "2025-02-21 03:28",
+  "board": "ig-boards/board-250221.jpg"
  },
  {
   "id": "250220",
@@ -11258,7 +11651,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2025-02-20 01:51"
+  "post": "2025-02-20 01:51",
+  "board": "ig-boards/board-250220.jpg"
  },
  {
   "id": "250219",
@@ -11292,7 +11686,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2025-02-19 01:54"
+  "post": "2025-02-19 01:54",
+  "board": "ig-boards/board-250219.jpg"
  },
  {
   "id": "250218",
@@ -11310,7 +11705,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2025-02-17 23:47"
+  "post": "2025-02-17 23:47",
+  "board": "ig-boards/board-250218.jpg"
  },
  {
   "id": "250217",
@@ -11328,7 +11724,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2025-02-17 00:21"
+  "post": "2025-02-17 00:21",
+  "board": "ig-boards/board-250217.jpg"
  },
  {
   "id": "250214",
@@ -11346,7 +11743,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2025-02-14 02:27"
+  "post": "2025-02-14 02:27",
+  "board": "ig-boards/board-250214.jpg"
  },
  {
   "id": "250213",
@@ -11380,7 +11778,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2025-02-13 02:48"
+  "post": "2025-02-13 02:48",
+  "board": "ig-boards/board-250213.jpg"
  },
  {
   "id": "250212",
@@ -11398,7 +11797,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2025-02-12 01:43"
+  "post": "2025-02-12 01:43",
+  "board": "ig-boards/board-250212.jpg"
  },
  {
   "id": "250211",
@@ -11432,7 +11832,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2025-02-11 01:10"
+  "post": "2025-02-11 01:10",
+  "board": "ig-boards/board-250211.jpg"
  },
  {
   "id": "250210",
@@ -11454,7 +11855,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2025-02-10 01:31"
+  "post": "2025-02-10 01:31",
+  "board": "ig-boards/board-250210.jpg"
  },
  {
   "id": "250207",
@@ -11480,7 +11882,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2025-02-07 01:45"
+  "post": "2025-02-07 01:45",
+  "board": "ig-boards/board-250207.jpg"
  },
  {
   "id": "250206",
@@ -11498,7 +11901,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2025-02-06 00:12"
+  "post": "2025-02-06 00:12",
+  "board": "ig-boards/board-250206.jpg"
  },
  {
   "id": "250205",
@@ -11520,7 +11924,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2025-02-05 00:04"
+  "post": "2025-02-05 00:04",
+  "board": "ig-boards/board-250205.jpg"
  },
  {
   "id": "250204",
@@ -11542,7 +11947,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2025-02-04 00:26"
+  "post": "2025-02-04 00:26",
+  "board": "ig-boards/board-250204.jpg"
  },
  {
   "id": "250203",
@@ -11564,7 +11970,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2025-02-02 22:41"
+  "post": "2025-02-02 22:41",
+  "board": "ig-boards/board-250203.jpg"
  },
  {
   "id": "250131",
@@ -11590,7 +11997,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2025-01-30 21:46"
+  "post": "2025-01-30 21:46",
+  "board": "ig-boards/board-250131.jpg"
  },
  {
   "id": "250124",
@@ -11612,7 +12020,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2025-01-24 01:03"
+  "post": "2025-01-24 01:03",
+  "board": "ig-boards/board-250124.jpg"
  },
  {
   "id": "250123",
@@ -11630,7 +12039,8 @@ window.WOD_ARCHIVE = [
    ]
   ],
   "src": "note",
-  "post": "2025-01-22 23:33"
+  "post": "2025-01-22 23:33",
+  "board": "ig-boards/board-250123.jpg"
  },
  {
   "id": "250122",
@@ -11657,7 +12067,8 @@ window.WOD_ARCHIVE = [
   ],
   "src": "note",
   "post": "2025-01-22 04:26",
-  "written_date": "240122"
+  "written_date": "240122",
+  "board": "ig-boards/board-250122.jpg"
  },
  {
   "id": "250121",
@@ -11680,7 +12091,8 @@ window.WOD_ARCHIVE = [
   ],
   "src": "note",
   "post": "2025-01-21 00:55",
-  "written_date": "240121"
+  "written_date": "240121",
+  "board": "ig-boards/board-250121.jpg"
  },
  {
   "id": "250120",
@@ -11699,7 +12111,8 @@ window.WOD_ARCHIVE = [
   ],
   "src": "note",
   "post": "2025-01-20 00:22",
-  "written_date": "240120"
+  "written_date": "240120",
+  "board": "ig-boards/board-250120.jpg"
  },
  {
   "id": "250117",
@@ -11722,7 +12135,8 @@ window.WOD_ARCHIVE = [
   ],
   "src": "note",
   "post": "2025-01-17 00:42",
-  "written_date": "240117"
+  "written_date": "240117",
+  "board": "ig-boards/board-250117.jpg"
  },
  {
   "id": "250116",
@@ -11745,7 +12159,8 @@ window.WOD_ARCHIVE = [
   ],
   "src": "note",
   "post": "2025-01-16 02:54",
-  "written_date": "240116"
+  "written_date": "240116",
+  "board": "ig-boards/board-250116.jpg"
  },
  {
   "id": "250115",
@@ -11776,7 +12191,8 @@ window.WOD_ARCHIVE = [
   ],
   "src": "note",
   "post": "2025-01-15 00:41",
-  "written_date": "240115"
+  "written_date": "240115",
+  "board": "ig-boards/board-250115.jpg"
  },
  {
   "id": "250114",
@@ -11799,7 +12215,8 @@ window.WOD_ARCHIVE = [
   ],
   "src": "note",
   "post": "2025-01-13 23:42",
-  "written_date": "240114"
+  "written_date": "240114",
+  "board": "ig-boards/board-250114.jpg"
  },
  {
   "id": "250113",
@@ -11826,7 +12243,8 @@ window.WOD_ARCHIVE = [
   ],
   "src": "note",
   "post": "2025-01-12 21:14",
-  "written_date": "240113"
+  "written_date": "240113",
+  "board": "ig-boards/board-250113.jpg"
  },
  {
   "id": "250110",
@@ -11849,7 +12267,8 @@ window.WOD_ARCHIVE = [
   ],
   "src": "note",
   "post": "2025-01-10 00:39",
-  "written_date": "240110"
+  "written_date": "240110",
+  "board": "ig-boards/board-250110.jpg"
  },
  {
   "id": "250109",
@@ -11872,7 +12291,8 @@ window.WOD_ARCHIVE = [
   ],
   "src": "note",
   "post": "2025-01-08 23:19",
-  "written_date": "240109"
+  "written_date": "240109",
+  "board": "ig-boards/board-250109.jpg"
  },
  {
   "id": "250108",
@@ -11915,7 +12335,8 @@ window.WOD_ARCHIVE = [
   ],
   "src": "note",
   "post": "2025-01-08 04:02",
-  "written_date": "240108"
+  "written_date": "240108",
+  "board": "ig-boards/board-250108.jpg"
  },
  {
   "id": "250107",
@@ -11938,7 +12359,8 @@ window.WOD_ARCHIVE = [
   ],
   "src": "note",
   "post": "2025-01-07 00:52",
-  "written_date": "240107"
+  "written_date": "240107",
+  "board": "ig-boards/board-250107.jpg"
  },
  {
   "id": "250106",
@@ -11965,7 +12387,8 @@ window.WOD_ARCHIVE = [
   ],
   "src": "note",
   "post": "2025-01-05 20:56",
-  "written_date": "240106"
+  "written_date": "240106",
+  "board": "ig-boards/board-250106.jpg"
  },
  {
   "id": "250103",
@@ -11984,7 +12407,8 @@ window.WOD_ARCHIVE = [
   ],
   "src": "note",
   "post": "2025-01-03 00:10",
-  "written_date": "240103"
+  "written_date": "240103",
+  "board": "ig-boards/board-250103.jpg"
  },
  {
   "id": "250102",
@@ -12027,6 +12451,7 @@ window.WOD_ARCHIVE = [
   ],
   "src": "note",
   "post": "2025-01-01 21:56",
-  "written_date": "240102"
+  "written_date": "240102",
+  "board": "ig-boards/board-250102.jpg"
  }
 ];

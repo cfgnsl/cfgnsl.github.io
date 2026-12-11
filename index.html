@@ -3434,7 +3434,20 @@
     function allRecordsFor(wodId) {
       const statics = STATIC_RECORDS.filter(r => r.wod_date === wodId);
       const dynamics = backendRecords.filter(r => r.wod_date === wodId);
-      return [...dynamics, ...statics];
+      const archived = [];
+      const ar = ALL_WODS.find(x => x.id === wodId);
+      if (ar && ar.board && !statics.some(s => s.static_src === ar.board)) {
+        archived.push({
+          id: "board-" + wodId,
+          wod_date: wodId,
+          author: "CFGN 화이트보드",
+          note: ar.label + " 수업 전체 회원 기록",
+          created_at: (ar.post || "").slice(0, 10),
+          static_src: ar.board,
+          is_static: true
+        });
+      }
+      return [...archived, ...dynamics, ...statics];
     }
 
     let selectedYear = "all";
