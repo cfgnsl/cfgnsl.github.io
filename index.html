@@ -108,6 +108,36 @@
       color: var(--lime);
     }
 
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-shrink: 0;
+    }
+
+    .nav-wod {
+      display: inline-flex;
+      align-items: center;
+      background: rgba(255, 255, 255, 0.08);
+      color: var(--text);
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      font-size: 0.78rem;
+      font-weight: 700;
+      padding: 8px 11px;
+      border-radius: 999px;
+      white-space: nowrap;
+      transition: transform 0.15s ease, border-color 0.15s ease;
+    }
+
+    .nav-wod:hover {
+      border-color: var(--lime);
+      color: var(--lime);
+    }
+
+    .nav-wod:active {
+      transform: scale(0.97);
+    }
+
     .nav-cta {
       display: inline-flex;
       align-items: center;
@@ -1139,13 +1169,16 @@
       </a>
       <nav class="nav-links" aria-label="주요 메뉴">
         <a href="#class">정규 수업</a>
-        <a href="#wod">오늘의 WOD</a>
         <a href="#schedule">시간표</a>
         <a href="#pricing">회원권 안내</a>
         <a href="#faq">Q&amp;A</a>
         <a href="#location">오시는 길</a>
+        <a href="#wod">와드 확인</a>
       </nav>
-      <a href="tel:025010660" class="nav-cta">회원 등록 문의</a>
+      <div class="nav-actions">
+        <a href="#wod" class="nav-wod">와드 확인</a>
+        <a href="tel:025010660" class="nav-cta">회원 등록 문의</a>
+      </div>
     </div>
   </header>
 
