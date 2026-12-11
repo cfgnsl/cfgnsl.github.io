@@ -3172,7 +3172,8 @@
       renderStrip();
       const w = WODS.find(x => x.id === selectedWodId) || WODS[0];
       dateBadgeEl.textContent = w.label;
-      formatEl.textContent = w.format;
+      formatEl.textContent = "";
+      formatEl.style.display = "none";
       listEl.innerHTML = "";
       w.items.forEach(([name, spec]) => {
         const li = document.createElement("li");
