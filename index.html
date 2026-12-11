@@ -1617,7 +1617,7 @@
     <div class="wod-toolbar">
     <div class="wod-year-strip" id="wod-year-strip" role="tablist" aria-label="연도 선택"></div>
       <div class="wod-date-strip" id="wod-date-strip" role="tablist" aria-label="와드 날짜 선택"></div>
-      <input type="search" id="wod-search" class="wod-search" placeholder="동작 또는 날짜 검색 (예: deadlift, 261210)" />
+      <input type="search" id="wod-search" class="wod-search" placeholder="동작·날짜·이름 검색 (띄어쓰기로 여러 개 가능, 예: snatch toes)" />
     </div>
 
     <div class="wod-wrap" id="wod-detail">
@@ -3618,16 +3618,17 @@
     function renderStrip() {
       stripEl.innerHTML = "";
       const q = searchQuery.trim().toLowerCase();
+      const terms = q.split(/[\s,]+/).filter(Boolean);
       const scoped = (q || selectedYear === "all")
         ? ALL_WODS
         : ALL_WODS.filter(w => yearOf(w) === selectedYear);
       const filtered = scoped.filter(w => {
-        if (!q) return true;
+        if (terms.length === 0) return true;
         const recText = allRecordsFor(w.id)
           .flatMap(r => Array.isArray(r.entries) ? r.entries.flat() : [])
           .join(" ");
         const text = [w.id, w.label, w.format, ...w.items.flat(), recText].join(" ").toLowerCase();
-        return text.includes(q);
+        return terms.every(t => text.includes(t));
       });
       if (filtered.length > 0 && !filtered.some(w => w.id === selectedWodId)) {
         selectedWodId = filtered[0].id;
@@ -3756,7 +3757,11 @@
 
         if (Array.isArray(rec.entries) && rec.entries.length > 0) {
           const q = searchQuery.trim().toLowerCase();
-          const hasHit = q && rec.entries.some(e => e.join(" ").toLowerCase().includes(q));
+          const terms = q.split(/[\s,]+/).filter(Boolean);
+          const hasHit = terms.length > 0 && rec.entries.some(e => {
+            const et = e.join(" ").toLowerCase();
+            return terms.some(t => et.includes(t));
+          });
           const toggleBtn = document.createElement("button");
           toggleBtn.type = "button";
           toggleBtn.className = "rec-text-toggle";
@@ -3771,7 +3776,8 @@
           grid.className = "rec-text-grid";
           rec.entries.forEach(([name, wt, res]) => {
             const item = document.createElement("div");
-            const isHit = q && [name, wt, res].join(" ").toLowerCase().includes(q);
+            const et = [name, wt, res].join(" ").toLowerCase();
+            const isHit = terms.length > 0 && terms.some(t => et.includes(t));
             item.className = "rec-text-item" + (isHit ? " hit" : "");
 
             const nameSpan = document.createElement("span");
