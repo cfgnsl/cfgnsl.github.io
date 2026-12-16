@@ -1,5 +1,5 @@
 // CFGN TRAINING 과거 와드 아카이브 — 인스타그램 @cfgnsl 게시물(노트/포스터/화이트보드)에서 옮긴 텍스트
-// 생성: 2026-12-15 · 범위: 2021-01-18 ~ 2026-10-30 (1274일) · 화이트보드 기록 사진 1272장 연결
+// 생성: 2026-12-16 · 범위: 2021-01-18 ~ 2026-10-30 (1399일) · 화이트보드 기록 사진 1397장 연결
 window.WOD_ARCHIVE = [
  {
   "id": "261030",
@@ -32980,6 +32980,4901 @@ window.WOD_ARCHIVE = [
   "src": "note",
   "post": "2022-01-03 01:36",
   "board": "ig-boards/board-220103.jpg"
+ },
+ {
+  "id": "211231",
+  "label": "211231 (금)",
+  "format": "",
+  "cap": "",
+  "items": [
+   [
+    "-wod",
+    ""
+   ],
+   [
+    "(team of 2)",
+    ""
+   ],
+   [
+    "amrap 22min",
+    ""
+   ],
+   [
+    "21/16 cal row",
+    ""
+   ],
+   [
+    "12 push jerks, 155/105lb",
+    ""
+   ],
+   [
+    "31 double unders",
+    ""
+   ],
+   [
+    "*1round rotate",
+    ""
+   ]
+  ],
+  "src": "note",
+  "post": "2021-12-31 03:50",
+  "board": "ig-boards/board-211231.jpg"
+ },
+ {
+  "id": "211230",
+  "label": "211230 (목)",
+  "format": "",
+  "cap": "",
+  "items": [
+   [
+    "-wod",
+    ""
+   ],
+   [
+    "amrap 20min",
+    ""
+   ],
+   [
+    "21 toes to bars",
+    ""
+   ],
+   [
+    "7 deadlifts, 315/215lb",
+    ""
+   ],
+   [
+    "14 step lunge, 50/35lb DBs",
+    ""
+   ]
+  ],
+  "src": "note",
+  "post": "2021-12-30 01:45",
+  "board": "ig-boards/board-211230.jpg"
+ },
+ {
+  "id": "211229",
+  "label": "211229 (수)",
+  "format": "",
+  "cap": "*time cap: 20min",
+  "items": [
+   [
+    "-wod",
+    ""
+   ],
+   [
+    "4rounds for time of;",
+    ""
+   ],
+   [
+    "500m row",
+    ""
+   ],
+   [
+    "30 sit-ups",
+    ""
+   ],
+   [
+    "10 muscle-ups",
+    ""
+   ],
+   [
+    "*scaled",
+    ""
+   ],
+   [
+    "A: 7 muscle-ups",
+    ""
+   ],
+   [
+    "B: 5 muscle-ups",
+    ""
+   ],
+   [
+    "C: 3 muscle-ups",
+    ""
+   ],
+   [
+    "D: 10 burpee pull-ups",
+    ""
+   ]
+  ],
+  "src": "note",
+  "post": "2021-12-29 03:34",
+  "board": "ig-boards/board-211229.jpg"
+ },
+ {
+  "id": "211228",
+  "label": "211228 (화)",
+  "format": "",
+  "cap": "*time cap : 15min",
+  "items": [
+   [
+    "-wod",
+    ""
+   ],
+   [
+    "for time of:",
+    ""
+   ],
+   [
+    "12 hang power snatches 75/55",
+    ""
+   ],
+   [
+    "10 hang power snatches 95/65",
+    ""
+   ],
+   [
+    "8 hang power snatches 135/85",
+    ""
+   ],
+   [
+    "6 hang power snatches 155/105",
+    ""
+   ],
+   [
+    "4 hang power snatches 185/125",
+    ""
+   ],
+   [
+    "2 hang power snatches 205/135",
+    ""
+   ],
+   [
+    "(Every round 12 c2b pull-ups)",
+    ""
+   ]
+  ],
+  "src": "note",
+  "post": "2021-12-28 03:03",
+  "board": "ig-boards/board-211228.jpg"
+ },
+ {
+  "id": "211227",
+  "label": "211227 (월)",
+  "format": "",
+  "cap": "*time cap : 20min",
+  "items": [
+   [
+    "-wod",
+    ""
+   ],
+   [
+    "for time of;",
+    ""
+   ],
+   [
+    "27-21-15-9 reps",
+    ""
+   ],
+   [
+    "cal bike",
+    ""
+   ],
+   [
+    "front squats, 135/95lb",
+    ""
+   ],
+   [
+    "ring dips",
+    ""
+   ]
+  ],
+  "src": "note",
+  "post": "2021-12-26 22:53",
+  "board": "ig-boards/board-211227.jpg"
+ },
+ {
+  "id": "211224",
+  "label": "211224 (금)",
+  "format": "",
+  "cap": "*time cap: 30min",
+  "items": [
+   [
+    "-wod",
+    ""
+   ],
+   [
+    "(team of 2)",
+    ""
+   ],
+   [
+    "for time of:",
+    ""
+   ],
+   [
+    "100 cal bike",
+    ""
+   ],
+   [
+    "100 GHD sit-ups",
+    ""
+   ],
+   [
+    "80 KB swing, 32/24kg",
+    ""
+   ],
+   [
+    "80 toes to bar",
+    ""
+   ],
+   [
+    "60 KB goblet squat, 32/24kg",
+    ""
+   ],
+   [
+    "60 muscle-ups",
+    ""
+   ]
+  ],
+  "src": "note",
+  "post": "2021-12-24 02:54",
+  "board": "ig-boards/board-211224.jpg"
+ },
+ {
+  "id": "211223",
+  "label": "211223 (목)",
+  "format": "",
+  "cap": "",
+  "items": [
+   [
+    "-wod",
+    ""
+   ],
+   [
+    "amrap 12min",
+    ""
+   ],
+   [
+    "15/12 cal row",
+    ""
+   ],
+   [
+    "15 handstand push-ups",
+    ""
+   ],
+   [
+    "30 double unders",
+    ""
+   ]
+  ],
+  "src": "note",
+  "post": "2021-12-23 04:46",
+  "board": "ig-boards/board-211223.jpg"
+ },
+ {
+  "id": "211222",
+  "label": "211222 (수)",
+  "format": "",
+  "cap": "*time cap: 24min",
+  "items": [
+   [
+    "-wod",
+    ""
+   ],
+   [
+    "for time of:",
+    ""
+   ],
+   [
+    "3rounds",
+    ""
+   ],
+   [
+    "6 c2b pull-ups   Rx'd   A   B   C   D   E:무게고정",
+    ""
+   ],
+   [
+    "6 squat cleans, 95/65lb (75/65/45/35lb)",
+    ""
+   ],
+   [
+    "3rounds",
+    ""
+   ],
+   [
+    "7 c2b pull-ups",
+    ""
+   ],
+   [
+    "5 squat cleans, 135/95lb (105/95/75/55lb)",
+    ""
+   ],
+   [
+    "3rounds",
+    ""
+   ],
+   [
+    "8 c2b pull-ups",
+    ""
+   ],
+   [
+    "4 squat cleans, 185/135lb (135/115/95/65lb)",
+    ""
+   ],
+   [
+    "3rounds",
+    ""
+   ],
+   [
+    "9 c2b pull-ups",
+    ""
+   ],
+   [
+    "3 squat cleans, 225/155lb (155/135/105/75lb)",
+    ""
+   ],
+   [
+    "3rounds",
+    ""
+   ],
+   [
+    "10 c2b pull-ups",
+    ""
+   ],
+   [
+    "2 squat cleans, 245/175lb (185/145/115/80lb)",
+    ""
+   ],
+   [
+    "3rounds",
+    ""
+   ],
+   [
+    "11 c2b pull-ups",
+    ""
+   ],
+   [
+    "1 squat cleans, 265/185lb (205/155/125/85lb)",
+    ""
+   ]
+  ],
+  "src": "note",
+  "post": "2021-12-22 04:21",
+  "board": "ig-boards/board-211222.jpg"
+ },
+ {
+  "id": "211221",
+  "label": "211221 (화)",
+  "format": "",
+  "cap": "",
+  "items": [
+   [
+    "-wod",
+    ""
+   ],
+   [
+    "1.",
+    ""
+   ],
+   [
+    "emom 10min",
+    ""
+   ],
+   [
+    "bar facing burpee",
+    ""
+   ],
+   [
+    "*score: minimum reps",
+    ""
+   ],
+   [
+    "2.",
+    ""
+   ],
+   [
+    "(team of 3)",
+    ""
+   ],
+   [
+    "amrap 21min",
+    ""
+   ],
+   [
+    "cal bike erg",
+    ""
+   ],
+   [
+    "1min on / 2min Off",
+    ""
+   ],
+   [
+    "*score : total cal",
+    ""
+   ]
+  ],
+  "src": "note",
+  "post": "2021-12-21 04:50",
+  "board": "ig-boards/board-211221.jpg"
+ },
+ {
+  "id": "211220",
+  "label": "211220 (월)",
+  "format": "",
+  "cap": "",
+  "items": [
+   [
+    "-wod",
+    ""
+   ],
+   [
+    "amrap 10min",
+    ""
+   ],
+   [
+    "10 deadlifts (185/125lb)",
+    ""
+   ],
+   [
+    "10 toes to bars",
+    ""
+   ],
+   [
+    "10 push ups",
+    ""
+   ]
+  ],
+  "src": "note",
+  "post": "2021-12-20 03:50",
+  "board": "ig-boards/board-211220.jpg"
+ },
+ {
+  "id": "211217",
+  "label": "211217 (금)",
+  "format": "",
+  "cap": "*time cap : 20min",
+  "items": [
+   [
+    "-wod",
+    ""
+   ],
+   [
+    "(team of 2)",
+    ""
+   ],
+   [
+    "10rounds for time of:",
+    ""
+   ],
+   [
+    "21 GHD sit-ups",
+    ""
+   ],
+   [
+    "15 thrusters, 95/65lb",
+    ""
+   ],
+   [
+    "9 box jump over, 30/24inch",
+    ""
+   ],
+   [
+    "*1round rotate",
+    ""
+   ]
+  ],
+  "src": "note",
+  "post": "2021-12-17 03:23",
+  "board": "ig-boards/board-211217.jpg"
+ },
+ {
+  "id": "211216",
+  "label": "211216 (목)",
+  "format": "",
+  "cap": "*time cap : 20min",
+  "items": [
+   [
+    "-wod",
+    ""
+   ],
+   [
+    "3 rounds for time of:",
+    ""
+   ],
+   [
+    "50 single-leg squats, alternating",
+    ""
+   ],
+   [
+    "7 muscle-ups",
+    ""
+   ],
+   [
+    "10 hang power cleans, 185/125lb",
+    ""
+   ],
+   [
+    "*scaled",
+    ""
+   ],
+   [
+    "pistol -> step lunge",
+    ""
+   ],
+   [
+    "muscle up -> A: bar muscle up",
+    ""
+   ],
+   [
+    "B: strict C2B pull up",
+    ""
+   ],
+   [
+    "C: strict pull up",
+    ""
+   ]
+  ],
+  "src": "note",
+  "post": "2021-12-16 13:10",
+  "board": "ig-boards/board-211216.jpg"
+ },
+ {
+  "id": "211215",
+  "label": "211215 (수)",
+  "format": "",
+  "cap": "",
+  "items": [
+   [
+    "-wod",
+    ""
+   ],
+   [
+    "emom 28min",
+    ""
+   ],
+   [
+    "1. cal bike",
+    ""
+   ],
+   [
+    "2. cal row",
+    ""
+   ],
+   [
+    "3. burpee",
+    ""
+   ],
+   [
+    "4. rest",
+    ""
+   ],
+   [
+    "*50sec on / 10sec rotate",
+    ""
+   ],
+   [
+    "A: 15/12, 15/12, max",
+    ""
+   ],
+   [
+    "B: 13/10, 13/10, max",
+    ""
+   ],
+   [
+    "C: 11/8 , 11/8, max",
+    ""
+   ],
+   [
+    "*score : total burpee reps",
+    ""
+   ]
+  ],
+  "src": "note",
+  "post": "2021-12-15 04:33",
+  "board": "ig-boards/board-211215.jpg"
+ },
+ {
+  "id": "211214",
+  "label": "211214 (화)",
+  "format": "",
+  "cap": "*time cap : 13min",
+  "items": [
+   [
+    "-wod",
+    ""
+   ],
+   [
+    "5rounds for time of:",
+    ""
+   ],
+   [
+    "15 toes to bar",
+    ""
+   ],
+   [
+    "15 power snatch, 75/55lb",
+    ""
+   ]
+  ],
+  "src": "note",
+  "post": "2021-12-14 03:42",
+  "board": "ig-boards/board-211214.jpg"
+ },
+ {
+  "id": "211213",
+  "label": "211213 (월)",
+  "format": "",
+  "cap": "*time cap : 15min",
+  "items": [
+   [
+    "-wod",
+    ""
+   ],
+   [
+    "For time:",
+    ""
+   ],
+   [
+    "3-minute handstand hold",
+    ""
+   ],
+   [
+    "100 squats",
+    ""
+   ],
+   [
+    "50-meter handstand walk",
+    ""
+   ],
+   [
+    "100 squats",
+    ""
+   ],
+   [
+    "30 handstand push-ups",
+    ""
+   ]
+  ],
+  "src": "note",
+  "post": "2021-12-13 04:12",
+  "board": "ig-boards/board-211213.jpg"
+ },
+ {
+  "id": "211210",
+  "label": "211210 (금)",
+  "format": "",
+  "cap": "*time cap : 17min",
+  "items": [
+   [
+    "-wod",
+    ""
+   ],
+   [
+    "3rounds for time of;",
+    ""
+   ],
+   [
+    "1000/800m bike",
+    ""
+   ],
+   [
+    "25 c2b pull up",
+    ""
+   ],
+   [
+    "25 push press, 135/95lb",
+    ""
+   ]
+  ],
+  "src": "note",
+  "post": "2021-12-10 03:10",
+  "board": "ig-boards/board-211210.jpg"
+ },
+ {
+  "id": "211209",
+  "label": "211209 (목)",
+  "format": "",
+  "cap": "*time cap : 15min",
+  "items": [
+   [
+    "-wod",
+    ""
+   ],
+   [
+    "5rounds for time of:",
+    ""
+   ],
+   [
+    "250/200m row",
+    ""
+   ],
+   [
+    "25/20 push-ups",
+    ""
+   ],
+   [
+    "25 squat",
+    ""
+   ]
+  ],
+  "src": "note",
+  "post": "2021-12-09 04:02",
+  "board": "ig-boards/board-211209.jpg"
+ },
+ {
+  "id": "211208",
+  "label": "211208 (수)",
+  "format": "",
+  "cap": "*time cap : 20min",
+  "items": [
+   [
+    "-wod",
+    ""
+   ],
+   [
+    "10rounds for time of;",
+    ""
+   ],
+   [
+    "15 ghd sit-ups",
+    ""
+   ],
+   [
+    "3 squat clean, 225/155lb",
+    ""
+   ]
+  ],
+  "src": "note",
+  "post": "2021-12-08 04:04",
+  "board": "ig-boards/board-211208.jpg"
+ },
+ {
+  "id": "211207",
+  "label": "211207 (화)",
+  "format": "",
+  "cap": "",
+  "items": [
+   [
+    "-wod",
+    ""
+   ],
+   [
+    "amrap 10min",
+    ""
+   ],
+   [
+    "5 burpees",
+    ""
+   ],
+   [
+    "5 bar muscle ups",
+    ""
+   ],
+   [
+    "30 double unders",
+    ""
+   ]
+  ],
+  "src": "note",
+  "post": "2021-12-07 03:17",
+  "board": "ig-boards/board-211207.jpg"
+ },
+ {
+  "id": "211206",
+  "label": "211206 (월)",
+  "format": "",
+  "cap": "",
+  "items": [
+   [
+    "-wod",
+    ""
+   ],
+   [
+    "amrap 12min",
+    ""
+   ],
+   [
+    "10 box jumps, 24/20inch",
+    ""
+   ],
+   [
+    "10 DB snatch, 70/50lb",
+    ""
+   ],
+   [
+    "10/8 cal row",
+    ""
+   ]
+  ],
+  "src": "note",
+  "post": "2021-12-05 19:49",
+  "board": "ig-boards/board-211206.jpg"
+ },
+ {
+  "id": "211203",
+  "label": "211203 (금)",
+  "format": "",
+  "cap": "*time cap : 30min",
+  "items": [
+   [
+    "2.",
+    ""
+   ],
+   [
+    "(team of 2)",
+    ""
+   ],
+   [
+    "3rounds for time of:",
+    ""
+   ],
+   [
+    "strict pull up",
+    ""
+   ],
+   [
+    "strict handstand push up",
+    ""
+   ],
+   [
+    "double unders",
+    ""
+   ],
+   [
+    "A: 70/70/210",
+    ""
+   ],
+   [
+    "B: 50/50/150",
+    ""
+   ],
+   [
+    "C: 30/30/90",
+    ""
+   ]
+  ],
+  "src": "note",
+  "post": "2021-12-03 03:14",
+  "board": "ig-boards/board-211203.jpg"
+ },
+ {
+  "id": "211202",
+  "label": "211202 (목)",
+  "format": "",
+  "cap": "",
+  "items": [
+   [
+    "1.",
+    ""
+   ],
+   [
+    "20rounds",
+    ""
+   ],
+   [
+    "1 deadlift",
+    ""
+   ],
+   [
+    "1 low hang squat clean",
+    ""
+   ],
+   [
+    "1 squat clean",
+    ""
+   ],
+   [
+    "1 front squat",
+    ""
+   ],
+   [
+    "*just bar",
+    ""
+   ],
+   [
+    "2.",
+    ""
+   ],
+   [
+    "in 20min",
+    ""
+   ],
+   [
+    "1RM squat clean",
+    ""
+   ]
+  ],
+  "src": "note",
+  "post": "2021-12-02 03:15",
+  "board": "ig-boards/board-211202.jpg"
+ },
+ {
+  "id": "211201",
+  "label": "211201 (수)",
+  "format": "",
+  "cap": "*time cap : 25min",
+  "items": [
+   [
+    "-wod",
+    ""
+   ],
+   [
+    "5rounds for time of:",
+    ""
+   ],
+   [
+    "30-sec L-sit hold from the floor",
+    ""
+   ],
+   [
+    "1min hanging hold",
+    ""
+   ],
+   [
+    "500/400m row",
+    ""
+   ],
+   [
+    "1min rest",
+    ""
+   ]
+  ],
+  "src": "note",
+  "post": "2021-12-01 03:15",
+  "board": "ig-boards/board-211201.jpg"
+ },
+ {
+  "id": "211130",
+  "label": "211130 (금)",
+  "format": "",
+  "cap": "*time cap : 12min",
+  "items": [
+   [
+    "-wod",
+    ""
+   ],
+   [
+    "for time of:",
+    ""
+   ],
+   [
+    "21-15-9 reps",
+    ""
+   ],
+   [
+    "deadlifts, 275/185lb",
+    ""
+   ],
+   [
+    "strict ring dips",
+    ""
+   ]
+  ],
+  "src": "note",
+  "post": "2021-11-30 04:36",
+  "board": "ig-boards/board-211130.jpg"
+ },
+ {
+  "id": "211129",
+  "label": "211129 (월)",
+  "format": "",
+  "cap": "*time cap : 10min",
+  "items": [
+   [
+    "-wod",
+    ""
+   ],
+   [
+    "1.",
+    ""
+   ],
+   [
+    "in 20min",
+    ""
+   ],
+   [
+    "overhead squat 1RM",
+    ""
+   ],
+   [
+    "2.",
+    ""
+   ],
+   [
+    "5 rounds for time of:",
+    ""
+   ],
+   [
+    "15 overhead squats, 95/65lb",
+    ""
+   ],
+   [
+    "15 chest to bar pull up",
+    ""
+   ]
+  ],
+  "src": "note",
+  "post": "2021-11-29 01:05",
+  "board": "ig-boards/board-211129.jpg"
+ },
+ {
+  "id": "211126",
+  "label": "211126 (금)",
+  "format": "",
+  "cap": "",
+  "items": [
+   [
+    "-wod",
+    ""
+   ],
+   [
+    "(team of 2)",
+    ""
+   ],
+   [
+    "amrap 20min",
+    ""
+   ],
+   [
+    "2min on / 2min off",
+    ""
+   ],
+   [
+    "cal row",
+    ""
+   ]
+  ],
+  "src": "note",
+  "post": "2021-11-26 04:17",
+  "board": "ig-boards/board-211126.jpg"
+ },
+ {
+  "id": "211125",
+  "label": "211125 (목)",
+  "format": "",
+  "cap": "*time cap : 20min",
+  "items": [
+   [
+    "-wod",
+    ""
+   ],
+   [
+    "Rx'd",
+    ""
+   ],
+   [
+    "2 rounds for time of:",
+    ""
+   ],
+   [
+    "50 toes to bars",
+    ""
+   ],
+   [
+    "100ft handstand walk",
+    ""
+   ],
+   [
+    "50 ghd sit ups",
+    ""
+   ],
+   [
+    "100ft handstand walk",
+    ""
+   ],
+   [
+    "A: 35/75/35/75",
+    ""
+   ],
+   [
+    "B: 25/50/25/50",
+    ""
+   ],
+   [
+    "*scaled",
+    ""
+   ],
+   [
+    "5ft handstand walk -> 2 shoulder tap or 4sec handstand hold",
+    ""
+   ]
+  ],
+  "src": "note",
+  "post": "2021-11-25 03:24",
+  "board": "ig-boards/board-211125.jpg"
+ },
+ {
+  "id": "211124",
+  "label": "211124 (수)",
+  "format": "",
+  "cap": "",
+  "items": [
+   [
+    "-wod",
+    ""
+   ],
+   [
+    "1.",
+    ""
+   ],
+   [
+    "in 15min",
+    ""
+   ],
+   [
+    "shoulder press",
+    ""
+   ],
+   [
+    "heavy single",
+    ""
+   ],
+   [
+    "2.",
+    ""
+   ],
+   [
+    "amrap 7min",
+    ""
+   ],
+   [
+    "7 box jumps, (30/24inch)",
+    ""
+   ],
+   [
+    "7 chest-to-bar pull-ups",
+    ""
+   ]
+  ],
+  "src": "note",
+  "post": "2021-11-24 03:50",
+  "board": "ig-boards/board-211124.jpg"
+ },
+ {
+  "id": "211123",
+  "label": "211123 (화)",
+  "format": "",
+  "cap": "* time cap 20min",
+  "items": [
+   [
+    "\"Hollyman\"",
+    ""
+   ],
+   [
+    "20rounds for time of",
+    ""
+   ],
+   [
+    "5 wall-ball shots",
+    ""
+   ],
+   [
+    "3 handstand push-ups",
+    ""
+   ],
+   [
+    "1 power clean",
+    ""
+   ],
+   [
+    "A: 20/14lb , 225/155lb",
+    ""
+   ],
+   [
+    "B: 20/14lb , 185/125lb",
+    ""
+   ],
+   [
+    "C: 14/10lb , 135/95lb",
+    ""
+   ],
+   [
+    "D: 14/10lb , 95/65lb",
+    ""
+   ],
+   [
+    "E: 10/6lb , 65/45lb",
+    ""
+   ],
+   [
+    "F: 10/6lb , -/-lb",
+    ""
+   ]
+  ],
+  "src": "board",
+  "post": "2021-11-23 03:08",
+  "board": "ig-boards/board-211123.jpg"
+ },
+ {
+  "id": "211122",
+  "label": "211122 (월)",
+  "format": "",
+  "cap": "*time cap : 15min",
+  "items": [
+   [
+    "-wod",
+    ""
+   ],
+   [
+    "1.",
+    ""
+   ],
+   [
+    "In 20min",
+    ""
+   ],
+   [
+    "snatch grip deadlift",
+    ""
+   ],
+   [
+    "1RM",
+    ""
+   ],
+   [
+    "2.",
+    ""
+   ],
+   [
+    "10 rounds for time of:",
+    ""
+   ],
+   [
+    "1 power snatch",
+    ""
+   ],
+   [
+    "3 overhead squats",
+    ""
+   ],
+   [
+    "*185/125lb",
+    ""
+   ]
+  ],
+  "src": "note",
+  "post": "2021-11-21 13:16",
+  "board": "ig-boards/board-211122.jpg"
+ },
+ {
+  "id": "211119",
+  "label": "211119 (금)",
+  "format": "",
+  "cap": "*time cap : 50min",
+  "items": [
+   [
+    "-wod",
+    ""
+   ],
+   [
+    "Maxton",
+    ""
+   ],
+   [
+    "With a weight vest, 13 rounds for time of:",
+    ""
+   ],
+   [
+    "8 strict pull-ups",
+    ""
+   ],
+   [
+    "26 box step-ups",
+    ""
+   ],
+   [
+    "21 burpees",
+    ""
+   ],
+   [
+    "♀ 14-lb. vest, 20-in. box",
+    ""
+   ],
+   [
+    "♂ 20-lb. vest, 24-in. box",
+    ""
+   ],
+   [
+    "Scaling:",
+    ""
+   ],
+   [
+    "This is a high volume Hero workout. Newer athletes should reduce the rounds. Intermediate athletes can choose to not wear a vest while preserving the reps and movements.",
+    ""
+   ],
+   [
+    "Intermediate Option:",
+    ""
+   ],
+   [
+    "13 rounds for time of:",
+    ""
+   ],
+   [
+    "8 strict pull-ups",
+    ""
+   ],
+   [
+    "26 box step-ups",
+    ""
+   ],
+   [
+    "21 burpees",
+    ""
+   ],
+   [
+    "♀ 20-in. box",
+    ""
+   ],
+   [
+    "♂ 24-in. box",
+    ""
+   ],
+   [
+    "Beginner Option:",
+    ""
+   ],
+   [
+    "(5 ~ 13) rounds for time of:",
+    ""
+   ],
+   [
+    "4 assisted pull-ups",
+    ""
+   ],
+   [
+    "13 box step-ups",
+    ""
+   ],
+   [
+    "11 burpees",
+    ""
+   ]
+  ],
+  "src": "note",
+  "post": "2021-11-19 02:08",
+  "board": "ig-boards/board-211119.jpg"
+ },
+ {
+  "id": "211118",
+  "label": "211118 (목)",
+  "format": "",
+  "cap": "",
+  "items": [
+   [
+    "-wod",
+    ""
+   ],
+   [
+    "emom 10min",
+    ""
+   ],
+   [
+    "10 wall ball shots, 20/14lb",
+    ""
+   ],
+   [
+    "max clean & jerks, 225/155lb",
+    ""
+   ]
+  ],
+  "src": "note",
+  "post": "2021-11-18 00:29",
+  "board": "ig-boards/board-211118.jpg"
+ },
+ {
+  "id": "211117",
+  "label": "211117 (수)",
+  "format": "",
+  "cap": "",
+  "items": [
+   [
+    "-wod",
+    ""
+   ],
+   [
+    "amrap 15min",
+    ""
+   ],
+   [
+    "25/20cal row",
+    ""
+   ],
+   [
+    "25 GHD sit-ups",
+    ""
+   ],
+   [
+    "15 box jumps, (30/24inch)",
+    ""
+   ]
+  ],
+  "src": "note",
+  "post": "2021-11-17 02:15",
+  "board": "ig-boards/board-211117.jpg"
+ },
+ {
+  "id": "211116",
+  "label": "211116 (화)",
+  "format": "",
+  "cap": "",
+  "items": [
+   [
+    "-wod",
+    ""
+   ],
+   [
+    "amrap 20min",
+    ""
+   ],
+   [
+    "2 muscle-ups",
+    ""
+   ],
+   [
+    "4 handstand push-ups",
+    ""
+   ],
+   [
+    "8 KB swings, (32/24kg)",
+    ""
+   ]
+  ],
+  "src": "note",
+  "post": "2021-11-16 01:17",
+  "board": "ig-boards/board-211116.jpg"
+ },
+ {
+  "id": "211115",
+  "label": "211115 (월)",
+  "format": "",
+  "cap": "",
+  "items": [
+   [
+    "-wod",
+    ""
+   ],
+   [
+    "amrap 12min",
+    ""
+   ],
+   [
+    "5 front squats, (185/125lb)",
+    ""
+   ],
+   [
+    "10 chest to bar pull-ups",
+    ""
+   ],
+   [
+    "20 double unders",
+    ""
+   ]
+  ],
+  "src": "note",
+  "post": "2021-11-14 19:34",
+  "board": "ig-boards/board-211115.jpg"
+ },
+ {
+  "id": "211112",
+  "label": "211112 (금)",
+  "format": "",
+  "cap": "",
+  "items": [
+   [
+    "-wod",
+    ""
+   ],
+   [
+    "\"practice\"",
+    ""
+   ],
+   [
+    "20min",
+    ""
+   ],
+   [
+    "snatch balance",
+    ""
+   ],
+   [
+    "20min",
+    ""
+   ],
+   [
+    "hip snatch",
+    ""
+   ]
+  ],
+  "src": "note",
+  "post": "2021-11-12 03:05",
+  "board": "ig-boards/board-211112.jpg"
+ },
+ {
+  "id": "211111",
+  "label": "211111 (목)",
+  "format": "",
+  "cap": "*time cap : 15min",
+  "items": [
+   [
+    "-wod",
+    ""
+   ],
+   [
+    "1.",
+    ""
+   ],
+   [
+    "in 20min",
+    ""
+   ],
+   [
+    "5RM weighted pull up",
+    ""
+   ],
+   [
+    "2.",
+    ""
+   ],
+   [
+    "5rounds for time of:",
+    ""
+   ],
+   [
+    "55 double unders",
+    ""
+   ],
+   [
+    "55 mountain climber",
+    ""
+   ],
+   [
+    "5 sandbag clean(over the shoulder)(150/100lb)",
+    ""
+   ],
+   [
+    "*scaled -> 5 sandbag clean -> 5 deadlifts",
+    ""
+   ]
+  ],
+  "src": "note",
+  "post": "2021-11-10 20:50",
+  "board": "ig-boards/board-211111.jpg"
+ },
+ {
+  "id": "211110",
+  "label": "211110 (수)",
+  "format": "",
+  "cap": "",
+  "items": [
+   [
+    "-wod",
+    ""
+   ],
+   [
+    "amrap 6min",
+    ""
+   ],
+   [
+    "4 devil press(snatch only)(50/35lb DBs)",
+    ""
+   ],
+   [
+    "4 wall walk",
+    ""
+   ],
+   [
+    "rest 2min",
+    ""
+   ],
+   [
+    "amrap 6min",
+    ""
+   ],
+   [
+    "4 devil press",
+    ""
+   ],
+   [
+    "8 strict handstand push up",
+    ""
+   ]
+  ],
+  "src": "note",
+  "post": "2021-11-10 01:35",
+  "board": "ig-boards/board-211110.jpg"
+ },
+ {
+  "id": "211109",
+  "label": "211109 (화)",
+  "format": "",
+  "cap": "*time cap : 10min",
+  "items": [
+   [
+    "-wod",
+    ""
+   ],
+   [
+    "for time of:",
+    ""
+   ],
+   [
+    "30 toes to bar",
+    ""
+   ],
+   [
+    "90ft KB walking lunge",
+    ""
+   ],
+   [
+    "20 toes to bar",
+    ""
+   ],
+   [
+    "60ft KB walking lunge",
+    ""
+   ],
+   [
+    "10 toes to bar",
+    ""
+   ],
+   [
+    "30ft KB walking lunge",
+    ""
+   ],
+   [
+    "*with 32/24kg KBs in the rack position",
+    ""
+   ]
+  ],
+  "src": "note",
+  "post": "2021-11-09 02:00",
+  "board": "ig-boards/board-211109.jpg"
+ },
+ {
+  "id": "211108",
+  "label": "211108 (월)",
+  "format": "",
+  "cap": "",
+  "items": [
+   [
+    "-wod",
+    ""
+   ],
+   [
+    "amrap 15min",
+    ""
+   ],
+   [
+    "19 wall ball shots, 20/14lb",
+    ""
+   ],
+   [
+    "19/15 cal row",
+    ""
+   ]
+  ],
+  "src": "note",
+  "post": "2021-11-07 21:51",
+  "board": "ig-boards/board-211108.jpg"
+ },
+ {
+  "id": "211105",
+  "label": "211105 (금)",
+  "format": "",
+  "cap": "*time cap : 20min",
+  "items": [
+   [
+    "-wod",
+    ""
+   ],
+   [
+    "for time of:",
+    ""
+   ],
+   [
+    "35/30 cal row",
+    ""
+   ],
+   [
+    "25 box step ups, (24/20inch, 70/50lb DB)",
+    ""
+   ],
+   [
+    "20 strict handstand push ups",
+    ""
+   ],
+   [
+    "10 muscle ups",
+    ""
+   ],
+   [
+    "100ft farmers carry, (100/70lb DBs)",
+    ""
+   ],
+   [
+    "10 muscle ups",
+    ""
+   ],
+   [
+    "20 strict handstand push up",
+    ""
+   ],
+   [
+    "25 box step ups",
+    ""
+   ],
+   [
+    "35/30 cal row",
+    ""
+   ]
+  ],
+  "src": "note",
+  "post": "2021-11-05 02:21",
+  "board": "ig-boards/board-211105.jpg"
+ },
+ {
+  "id": "211104",
+  "label": "211104 (목)",
+  "format": "",
+  "cap": "*time cap : 10min",
+  "items": [
+   [
+    "-wod",
+    ""
+   ],
+   [
+    "for time of:",
+    ""
+   ],
+   [
+    "20 thrusters, (115/75lb)",
+    ""
+   ],
+   [
+    "40/32 cal bike",
+    ""
+   ],
+   [
+    "20 thrusters",
+    ""
+   ]
+  ],
+  "src": "note",
+  "post": "2021-11-04 03:54",
+  "board": "ig-boards/board-211104.jpg"
+ },
+ {
+  "id": "211103",
+  "label": "211103 (수)",
+  "format": "",
+  "cap": "",
+  "items": [
+   [
+    "-wod",
+    ""
+   ],
+   [
+    "for load: (in 20min)",
+    ""
+   ],
+   [
+    "1 snatch pull",
+    ""
+   ],
+   [
+    "+ 1 power snatch",
+    ""
+   ],
+   [
+    "+ 1 hang squat snatch",
+    ""
+   ],
+   [
+    "+ 2 overhead squat",
+    ""
+   ]
+  ],
+  "src": "note",
+  "post": "2021-11-03 02:36",
+  "board": "ig-boards/board-211103.jpg"
+ },
+ {
+  "id": "211102",
+  "label": "211102 (화)",
+  "format": "",
+  "cap": "",
+  "items": [
+   [
+    "-wod",
+    ""
+   ],
+   [
+    "3rounds",
+    ""
+   ],
+   [
+    "amrap 4min",
+    ""
+   ],
+   [
+    "12/10 cal row",
+    ""
+   ],
+   [
+    "16 toes to bar",
+    ""
+   ],
+   [
+    "20 push-ups",
+    ""
+   ],
+   [
+    "-rest 5min between rounds",
+    ""
+   ],
+   [
+    "*score : each round(amrap 4min) reps",
+    ""
+   ]
+  ],
+  "src": "note",
+  "post": "2021-11-02 03:01",
+  "board": "ig-boards/board-211102.jpg"
+ },
+ {
+  "id": "211101",
+  "label": "211101 (월)",
+  "format": "",
+  "cap": "*time cap : 20min",
+  "items": [
+   [
+    "-wod",
+    ""
+   ],
+   [
+    "for time of:",
+    ""
+   ],
+   [
+    "20 strict pull ups",
+    ""
+   ],
+   [
+    "40 single-leg squats, alternating",
+    ""
+   ],
+   [
+    "40 dumbbell snatches, alternating",
+    ""
+   ],
+   [
+    "15 strict pull ups",
+    ""
+   ],
+   [
+    "30 single-leg squats, alternating",
+    ""
+   ],
+   [
+    "30 dumbbell snatches, alternating",
+    ""
+   ],
+   [
+    "10 strict pull ups",
+    ""
+   ],
+   [
+    "20 single-leg squats, alternating",
+    ""
+   ],
+   [
+    "20 dumbbell snatches, alternating",
+    ""
+   ],
+   [
+    "5 strict pull ups",
+    ""
+   ],
+   [
+    "10 single-leg squats, alternating",
+    ""
+   ],
+   [
+    "10 dumbbell snatches, alternating",
+    ""
+   ],
+   [
+    "* DB 50/35lb",
+    ""
+   ]
+  ],
+  "src": "note",
+  "post": "2021-11-01 02:29",
+  "board": "ig-boards/board-211101.jpg"
+ },
+ {
+  "id": "211029",
+  "label": "211029 (금)",
+  "format": "",
+  "cap": "",
+  "items": [
+   [
+    "-wod",
+    ""
+   ],
+   [
+    "every 4min x 5sets",
+    ""
+   ],
+   [
+    "cal bike",
+    ""
+   ],
+   [
+    "burpee box jump over(24/20inch)",
+    ""
+   ],
+   [
+    "A:20/20",
+    ""
+   ],
+   [
+    "B:15/15",
+    ""
+   ],
+   [
+    "C:10/10",
+    ""
+   ]
+  ],
+  "src": "note",
+  "post": "2021-10-29 05:45",
+  "board": "ig-boards/board-211029.jpg"
+ },
+ {
+  "id": "211028",
+  "label": "211028 (목)",
+  "format": "",
+  "cap": "",
+  "items": [
+   [
+    "-wod",
+    ""
+   ],
+   [
+    "emom 20min",
+    ""
+   ],
+   [
+    "odd 15 GHD sit-ups",
+    ""
+   ],
+   [
+    "even 5 deadlifts",
+    ""
+   ],
+   [
+    "*score : deadlift weight & completed rounds",
+    ""
+   ]
+  ],
+  "src": "note",
+  "post": "2021-10-28 01:26",
+  "board": "ig-boards/board-211028.jpg"
+ },
+ {
+  "id": "211027",
+  "label": "211027 (수)",
+  "format": "",
+  "cap": "*time cap: 15 min",
+  "items": [
+   [
+    "-wod",
+    ""
+   ],
+   [
+    "for time of:",
+    ""
+   ],
+   [
+    "1 wall walk",
+    ""
+   ],
+   [
+    "10 double-unders",
+    ""
+   ],
+   [
+    "3 wall walks",
+    ""
+   ],
+   [
+    "30 double-unders",
+    ""
+   ],
+   [
+    "6 wall walks",
+    ""
+   ],
+   [
+    "60 double-unders",
+    ""
+   ],
+   [
+    "9 wall walks",
+    ""
+   ],
+   [
+    "90 double-unders",
+    ""
+   ],
+   [
+    "15 wall walks",
+    ""
+   ],
+   [
+    "150 double-unders",
+    ""
+   ],
+   [
+    "21 wall walks",
+    ""
+   ],
+   [
+    "210 double-unders",
+    ""
+   ]
+  ],
+  "src": "note",
+  "post": "2021-10-27 04:46",
+  "board": "ig-boards/board-211027.jpg"
+ },
+ {
+  "id": "211026",
+  "label": "211026 (화)",
+  "format": "",
+  "cap": "",
+  "items": [
+   [
+    "-wod",
+    ""
+   ],
+   [
+    "amrap 20min",
+    ""
+   ],
+   [
+    "30/24cal row",
+    ""
+   ],
+   [
+    "30 one leg squats(alternating)",
+    ""
+   ],
+   [
+    "30 one leg v-sit ups(alternating)",
+    ""
+   ]
+  ],
+  "src": "note",
+  "post": "2021-10-26 02:31",
+  "board": "ig-boards/board-211026.jpg"
+ },
+ {
+  "id": "211025",
+  "label": "211025 (월)",
+  "format": "",
+  "cap": "*time cap : 15min",
+  "items": [
+   [
+    "-wod",
+    ""
+   ],
+   [
+    "5 rounds for time of;",
+    ""
+   ],
+   [
+    "10 strict handstand push up",
+    ""
+   ],
+   [
+    "10 shoulder press",
+    ""
+   ],
+   [
+    "10 sumo deadlift high pull",
+    ""
+   ],
+   [
+    "10 overhead squat",
+    ""
+   ],
+   [
+    "*95/65lb",
+    ""
+   ]
+  ],
+  "src": "note",
+  "post": "2021-10-25 20:57",
+  "board": "ig-boards/board-211025.jpg"
+ },
+ {
+  "id": "211022",
+  "label": "211022 (금)",
+  "format": "",
+  "cap": "",
+  "items": [
+   [
+    "-wod",
+    ""
+   ],
+   [
+    "0:00~10:00",
+    ""
+   ],
+   [
+    "60 toes to bars for time",
+    ""
+   ],
+   [
+    "*perform 12 burpees at the start of each minute",
+    ""
+   ],
+   [
+    "10:00~20:00",
+    ""
+   ],
+   [
+    "rest",
+    ""
+   ],
+   [
+    "20:00~30:00",
+    ""
+   ],
+   [
+    "30 bar muscle ups for time",
+    ""
+   ],
+   [
+    "*perform 12 burpees at the start of each minute",
+    ""
+   ],
+   [
+    ".",
+    ""
+   ],
+   [
+    "-scaled option",
+    ""
+   ],
+   [
+    "60 toes to bars -> 60 hanging knee raises",
+    ""
+   ],
+   [
+    "30 bar muscle ups -> 45 pull ups",
+    ""
+   ],
+   [
+    "12 burpees -> 9 or 6 burpees",
+    ""
+   ]
+  ],
+  "src": "note",
+  "post": "2021-10-22 02:03",
+  "board": "ig-boards/board-211022.jpg"
+ },
+ {
+  "id": "211021",
+  "label": "211021 (목)",
+  "format": "",
+  "cap": "*time cap : 15min",
+  "items": [
+   [
+    "-wod",
+    ""
+   ],
+   [
+    "5rounds for time of;",
+    ""
+   ],
+   [
+    "15 KB swings, (24/16kg)",
+    ""
+   ],
+   [
+    "15 squat cleans, (95/65lb)",
+    ""
+   ],
+   [
+    "15 push presses",
+    ""
+   ]
+  ],
+  "src": "note",
+  "post": "2021-10-21 02:27",
+  "board": "ig-boards/board-211021.jpg"
+ },
+ {
+  "id": "211020",
+  "label": "211020 (수)",
+  "format": "",
+  "cap": "*time cap : 30min",
+  "items": [
+   [
+    "-wod",
+    ""
+   ],
+   [
+    "for time of:",
+    ""
+   ],
+   [
+    "1000m row",
+    ""
+   ],
+   [
+    "450 single unders",
+    ""
+   ],
+   [
+    "50 ghd sit-ups",
+    ""
+   ],
+   [
+    "750m row",
+    ""
+   ],
+   [
+    "150 double unders",
+    ""
+   ],
+   [
+    "35 ghd sit-ups",
+    ""
+   ],
+   [
+    "500m row",
+    ""
+   ],
+   [
+    "50 triple unders",
+    ""
+   ],
+   [
+    "20 ghd sit-ups",
+    ""
+   ]
+  ],
+  "src": "note",
+  "post": "2021-10-20 00:23",
+  "board": "ig-boards/board-211020.jpg"
+ },
+ {
+  "id": "211019",
+  "label": "211019 (화)",
+  "format": "",
+  "cap": "",
+  "items": [
+   [
+    "-wod",
+    ""
+   ],
+   [
+    "amrap 20min",
+    ""
+   ],
+   [
+    "5 strict chest to bar pull ups",
+    ""
+   ],
+   [
+    "10 strict dips",
+    ""
+   ],
+   [
+    "50ft overhead walking lunges",
+    ""
+   ],
+   [
+    "(55/35lb plate)",
+    ""
+   ]
+  ],
+  "src": "note",
+  "post": "2021-10-19 02:35",
+  "board": "ig-boards/board-211019.jpg"
+ },
+ {
+  "id": "211018",
+  "label": "211018 (월)",
+  "format": "",
+  "cap": "",
+  "items": [
+   [
+    "-wod",
+    ""
+   ],
+   [
+    "amrap 10min",
+    ""
+   ],
+   [
+    "10 DB snatch, alternating, (50/35lb)",
+    ""
+   ],
+   [
+    "10 burpees",
+    ""
+   ]
+  ],
+  "src": "note",
+  "post": "2021-10-18 05:09",
+  "board": "ig-boards/board-211018.jpg"
+ },
+ {
+  "id": "211015",
+  "label": "211015 (금)",
+  "format": "",
+  "cap": "*time cap : 20min",
+  "items": [
+   [
+    "-wod",
+    ""
+   ],
+   [
+    "for time of;",
+    ""
+   ],
+   [
+    "10 muscle up",
+    ""
+   ],
+   [
+    "100 squat",
+    ""
+   ],
+   [
+    "10 muscle up",
+    ""
+   ],
+   [
+    "100cal row",
+    ""
+   ],
+   [
+    "*muscle up scaled",
+    ""
+   ],
+   [
+    "A : bmu",
+    ""
+   ],
+   [
+    "B : 20 c2b pull up",
+    ""
+   ],
+   [
+    "C : 30 pull up",
+    ""
+   ]
+  ],
+  "src": "note",
+  "post": "2021-10-15 00:40",
+  "board": "ig-boards/board-211015.jpg"
+ },
+ {
+  "id": "211014",
+  "label": "211014 (목)",
+  "format": "",
+  "cap": "",
+  "items": [
+   [
+    "-wod",
+    ""
+   ],
+   [
+    "amrap 12min",
+    ""
+   ],
+   [
+    "4 cleans, (225/155lb)",
+    ""
+   ],
+   [
+    "8 burpees",
+    ""
+   ],
+   [
+    "12 handstand push-ups",
+    ""
+   ]
+  ],
+  "src": "note",
+  "post": "2021-10-14 01:47",
+  "board": "ig-boards/board-211014.jpg"
+ },
+ {
+  "id": "211013",
+  "label": "211013 (수)",
+  "format": "",
+  "cap": "",
+  "items": [
+   [
+    "-wod",
+    ""
+   ],
+   [
+    "every 4min(3min on/ 1min off) x 5sets",
+    ""
+   ],
+   [
+    "30/24cal row",
+    ""
+   ],
+   [
+    "max toes to bar",
+    ""
+   ]
+  ],
+  "src": "note",
+  "post": "2021-10-13 02:38",
+  "board": "ig-boards/board-211013.jpg"
+ },
+ {
+  "id": "211012",
+  "label": "211012 (화)",
+  "format": "",
+  "cap": "*time cap : 13min",
+  "items": [
+   [
+    "-wod",
+    ""
+   ],
+   [
+    "5 rounds for time of;",
+    ""
+   ],
+   [
+    "10 deadlifts",
+    ""
+   ],
+   [
+    "10 hang power snatches",
+    ""
+   ],
+   [
+    "10 overhead squats",
+    ""
+   ],
+   [
+    "*(135/95lb)",
+    ""
+   ]
+  ],
+  "src": "note",
+  "post": "2021-10-11 23:39",
+  "board": "ig-boards/board-211012.jpg"
+ },
+ {
+  "id": "211008",
+  "label": "211008 (금)",
+  "format": "",
+  "cap": "",
+  "items": [
+   [
+    "-wod",
+    ""
+   ],
+   [
+    "amrap 16min",
+    ""
+   ],
+   [
+    "16m handstand walk",
+    ""
+   ],
+   [
+    "16 toes to bar",
+    ""
+   ],
+   [
+    "8 wall walk",
+    ""
+   ],
+   [
+    "8 bar muscle up",
+    ""
+   ],
+   [
+    "*scaled",
+    ""
+   ],
+   [
+    "16m hsw -> 16 hspu",
+    ""
+   ],
+   [
+    "8 wall walk -> 8 walking push up",
+    ""
+   ],
+   [
+    "8 bmu -> 8 c2b or 8 pu",
+    ""
+   ]
+  ],
+  "src": "note",
+  "post": "2021-10-08 02:53",
+  "board": "ig-boards/board-211008.jpg"
+ },
+ {
+  "id": "211007",
+  "label": "211007 (목)",
+  "format": "",
+  "cap": "*time cap : 24min",
+  "items": [
+   [
+    "-wod",
+    ""
+   ],
+   [
+    "4rounds for time of;",
+    ""
+   ],
+   [
+    "500m row",
+    ""
+   ],
+   [
+    "30 box jumps, (24/20inch)",
+    ""
+   ],
+   [
+    "30 push-ups",
+    ""
+   ]
+  ],
+  "src": "note",
+  "post": "2021-10-07 03:05",
+  "board": "ig-boards/board-211007.jpg"
+ },
+ {
+  "id": "211006",
+  "label": "211006 (수)",
+  "format": "",
+  "cap": "",
+  "items": [
+   [
+    "-wod",
+    ""
+   ],
+   [
+    "amrap 12min",
+    ""
+   ],
+   [
+    "9 DB deadlift",
+    ""
+   ],
+   [
+    "6 burpees",
+    ""
+   ],
+   [
+    "3 DB power clean",
+    ""
+   ],
+   [
+    "*(50/35lb DBs)",
+    ""
+   ]
+  ],
+  "src": "note",
+  "post": "2021-10-06 02:32",
+  "board": "ig-boards/board-211006.jpg"
+ },
+ {
+  "id": "211005",
+  "label": "211005 (화)",
+  "format": "",
+  "cap": "*time cap : 12min",
+  "items": [
+   [
+    "1.",
+    ""
+   ],
+   [
+    "every 4min x 5sets",
+    ""
+   ],
+   [
+    "3 front squat",
+    ""
+   ],
+   [
+    "2.",
+    ""
+   ],
+   [
+    "for time of;",
+    ""
+   ],
+   [
+    "30-25-20 reps",
+    ""
+   ],
+   [
+    "thrusters, (75/55lb)",
+    ""
+   ],
+   [
+    "pull-ups",
+    ""
+   ]
+  ],
+  "src": "note",
+  "post": "2021-10-04 21:53",
+  "board": "ig-boards/board-211005.jpg"
+ },
+ {
+  "id": "211001",
+  "label": "211001 (금)",
+  "format": "",
+  "cap": "*time cap : 15min",
+  "items": [
+   [
+    "-wod",
+    ""
+   ],
+   [
+    "2rounds for time of;",
+    ""
+   ],
+   [
+    "50 cal row",
+    ""
+   ],
+   [
+    "25 handstand push up",
+    ""
+   ]
+  ],
+  "src": "note",
+  "post": "2021-10-01 05:52",
+  "board": "ig-boards/board-211001.jpg"
+ },
+ {
+  "id": "210930",
+  "label": "210930 (목)",
+  "format": "",
+  "cap": "*time cap : 12min",
+  "items": [
+   [
+    "-wod",
+    ""
+   ],
+   [
+    "3rounds for time of:",
+    ""
+   ],
+   [
+    "20/16 cal bike",
+    ""
+   ],
+   [
+    "15 toes to bar",
+    ""
+   ],
+   [
+    "10 hang squat clean, (185/125lb)",
+    ""
+   ]
+  ],
+  "src": "note",
+  "post": "2021-09-29 23:46",
+  "board": "ig-boards/board-210930.jpg"
+ },
+ {
+  "id": "210929",
+  "label": "210929 (수)",
+  "format": "3 rounds for time of:",
+  "cap": "*time cap : 15min",
+  "items": [
+   [
+    "25 DB push jerk",
+    ""
+   ],
+   [
+    "50 double unders",
+    ""
+   ],
+   [
+    "25 weighted step ups",
+    ""
+   ],
+   [
+    "50 double unders",
+    ""
+   ],
+   [
+    "*50/35lb DBs / 24/20inch box",
+    ""
+   ]
+  ],
+  "src": "note",
+  "post": "2021-09-28 23:52",
+  "board": "ig-boards/board-210929.jpg"
+ },
+ {
+  "id": "210928",
+  "label": "210928 (화)",
+  "format": "",
+  "cap": "*time cap : 15min",
+  "items": [
+   [
+    "-wod",
+    ""
+   ],
+   [
+    "for time of;",
+    ""
+   ],
+   [
+    "30 strict muscle up",
+    ""
+   ],
+   [
+    "*scaled option",
+    ""
+   ],
+   [
+    "10 rounds",
+    ""
+   ],
+   [
+    "A: 8 ring row(false grip) + 8 ring dip",
+    ""
+   ],
+   [
+    "B: 8 strict c2b pull up + 8 dips",
+    ""
+   ],
+   [
+    "C: 8 strict pull up + 8 push up",
+    ""
+   ],
+   [
+    "D: 8 leg assist pull up + 8 knee push up",
+    ""
+   ]
+  ],
+  "src": "note",
+  "post": "2021-09-28 02:13",
+  "board": "ig-boards/board-210928.jpg"
+ },
+ {
+  "id": "210927",
+  "label": "210927 (월)",
+  "format": "",
+  "cap": "*time cap : 12min",
+  "items": [
+   [
+    "-wod",
+    ""
+   ],
+   [
+    "3rounds for time of;",
+    ""
+   ],
+   [
+    "15 cal row",
+    ""
+   ],
+   [
+    "12 power snatch, (95/65lb)",
+    ""
+   ],
+   [
+    "9 bar facing burpee",
+    ""
+   ]
+  ],
+  "src": "note",
+  "post": "2021-09-26 17:36",
+  "board": "ig-boards/board-210927.jpg"
+ },
+ {
+  "id": "210924",
+  "label": "210924 (금)",
+  "format": "",
+  "cap": "",
+  "items": [
+   [
+    "-wod",
+    ""
+   ],
+   [
+    "amrap 15min",
+    ""
+   ],
+   [
+    "5/5 O/A shoulder to overhead (70/50 DB)",
+    ""
+   ],
+   [
+    "1-2-3-4-5-6-7-8-9-10•••••",
+    ""
+   ],
+   [
+    "muscle up",
+    ""
+   ],
+   [
+    "*scaled : 1mu -> 2 pull up + 2 push up",
+    ""
+   ],
+   [
+    "ex) 8 reps mu -> 16 pull up + 16 push up",
+    ""
+   ],
+   [
+    "( partitioned anyway)",
+    ""
+   ]
+  ],
+  "src": "note",
+  "post": "2021-09-24 01:33",
+  "board": "ig-boards/board-210924.jpg"
+ },
+ {
+  "id": "210923",
+  "label": "210923 (목)",
+  "format": "",
+  "cap": "",
+  "items": [
+   [
+    "-wod",
+    ""
+   ],
+   [
+    "amrap 10min",
+    ""
+   ],
+   [
+    "5 power clean, (205/135lb)",
+    ""
+   ],
+   [
+    "10 toes to bar",
+    ""
+   ]
+  ],
+  "src": "note",
+  "post": "2021-09-23 04:47",
+  "board": "ig-boards/board-210923.jpg"
+ },
+ {
+  "id": "210917",
+  "label": "210917 (금)",
+  "format": "",
+  "cap": "*time cap : 15min",
+  "items": [
+   [
+    "-wod",
+    ""
+   ],
+   [
+    "5 rounds for time of;",
+    ""
+   ],
+   [
+    "50ft DB front rack lunge (50/35lb DBs)",
+    ""
+   ],
+   [
+    "25 chest to bar pull up",
+    ""
+   ]
+  ],
+  "src": "note",
+  "post": "2021-09-17 03:24",
+  "board": "ig-boards/board-210917.jpg"
+ },
+ {
+  "id": "210916",
+  "label": "210916 (목)",
+  "format": "",
+  "cap": "*time cap : 30min",
+  "items": [
+   [
+    "-wod",
+    ""
+   ],
+   [
+    "(t of 2)",
+    ""
+   ],
+   [
+    "30 rounds for time of;",
+    ""
+   ],
+   [
+    "2 snatch, (225/155lb)",
+    ""
+   ],
+   [
+    "4 strict handstand push up",
+    ""
+   ],
+   [
+    "6 wall ball shot, (20/14lb)",
+    ""
+   ],
+   [
+    "*1round rotate",
+    ""
+   ]
+  ],
+  "src": "note",
+  "post": "2021-09-16 00:44",
+  "board": "ig-boards/board-210916.jpg"
+ },
+ {
+  "id": "210915",
+  "label": "210915 (수)",
+  "format": "",
+  "cap": "",
+  "items": [
+   [
+    "-wod",
+    ""
+   ],
+   [
+    "every 3min x 7sets",
+    ""
+   ],
+   [
+    "10 burpee box jump (24/20inch)",
+    ""
+   ],
+   [
+    "20 hanging leg raise (focus on abs)",
+    ""
+   ]
+  ],
+  "src": "note",
+  "post": "2021-09-15 00:18",
+  "board": "ig-boards/board-210915.jpg"
+ },
+ {
+  "id": "210914",
+  "label": "210914 (화)",
+  "format": "",
+  "cap": "",
+  "items": [
+   [
+    "-wod",
+    ""
+   ],
+   [
+    "emom 10min",
+    ""
+   ],
+   [
+    "odd 10 deadlift (unbroken)",
+    ""
+   ],
+   [
+    "even rest",
+    ""
+   ],
+   [
+    "rest 10min",
+    ""
+   ],
+   [
+    "emom 10min",
+    ""
+   ],
+   [
+    "odd 10 shoulder press (unbroken)",
+    ""
+   ],
+   [
+    "even rest",
+    ""
+   ],
+   [
+    "*score : weight & reps(each set)",
+    ""
+   ],
+   [
+    "*ex)135lb, 10-10-10-10-10 / 65lb, 10-10-10-9-9",
+    ""
+   ]
+  ],
+  "src": "note",
+  "post": "2021-09-14 01:09",
+  "board": "ig-boards/board-210914.jpg"
+ },
+ {
+  "id": "210913",
+  "label": "210913 (월)",
+  "format": "for time of;",
+  "cap": "*time cap : 15min",
+  "items": [
+   [
+    "1500m row",
+    ""
+   ],
+   [
+    "75 thruster (45/35lb)",
+    ""
+   ],
+   [
+    "45 pull up",
+    ""
+   ]
+  ],
+  "src": "note",
+  "post": "2021-09-13 03:03",
+  "board": "ig-boards/board-210913.jpg"
+ },
+ {
+  "id": "210910",
+  "label": "210910 (금)",
+  "format": "",
+  "cap": "*time cap : 22min",
+  "items": [
+   [
+    "-wod",
+    ""
+   ],
+   [
+    "for time of;",
+    ""
+   ],
+   [
+    "2000/1600m bike erg",
+    ""
+   ],
+   [
+    "100 squat",
+    ""
+   ],
+   [
+    "200 double under",
+    ""
+   ],
+   [
+    "100 squat",
+    ""
+   ],
+   [
+    "2000/1600m bike erg",
+    ""
+   ]
+  ],
+  "src": "note",
+  "post": "2021-09-09 22:08",
+  "board": "ig-boards/board-210910.jpg"
+ },
+ {
+  "id": "210909",
+  "label": "210909 (목)",
+  "format": "",
+  "cap": "",
+  "items": [
+   [
+    "-wod",
+    ""
+   ],
+   [
+    "10rounds (not for time)",
+    ""
+   ],
+   [
+    "10 shoulder press",
+    ""
+   ],
+   [
+    "10 ring row",
+    ""
+   ],
+   [
+    "w/negative",
+    ""
+   ],
+   [
+    "*in 25min",
+    ""
+   ]
+  ],
+  "src": "note",
+  "post": "2021-09-09 03:37",
+  "board": "ig-boards/board-210909.jpg"
+ },
+ {
+  "id": "210908",
+  "label": "210908 (수)",
+  "format": "",
+  "cap": "",
+  "items": [
+   [
+    "-wod",
+    ""
+   ],
+   [
+    "for time of;",
+    ""
+   ],
+   [
+    "2km row",
+    ""
+   ],
+   [
+    "and",
+    ""
+   ],
+   [
+    "4km bike erg",
+    ""
+   ],
+   [
+    "rest as needed between exercises.",
+    ""
+   ],
+   [
+    "score : each time",
+    ""
+   ]
+  ],
+  "src": "note",
+  "post": "2021-09-08 03:48",
+  "board": "ig-boards/board-210908.jpg"
+ },
+ {
+  "id": "210907",
+  "label": "210907 (화)",
+  "format": "",
+  "cap": "",
+  "items": [
+   [
+    "-wod",
+    ""
+   ],
+   [
+    "1.",
+    ""
+   ],
+   [
+    "in 20min",
+    ""
+   ],
+   [
+    "front squat 3rm",
+    ""
+   ],
+   [
+    "2.",
+    ""
+   ],
+   [
+    "amrap 12min",
+    ""
+   ],
+   [
+    "4 muscle up",
+    ""
+   ],
+   [
+    "8 toes to bar",
+    ""
+   ],
+   [
+    "12 front squat (135/95lb)",
+    ""
+   ]
+  ],
+  "src": "note",
+  "post": "2021-09-07 01:15",
+  "board": "ig-boards/board-210907.jpg"
+ },
+ {
+  "id": "210906",
+  "label": "210906 (월)",
+  "format": "",
+  "cap": "*time cap : 10min",
+  "items": [
+   [
+    "-wod",
+    ""
+   ],
+   [
+    "for time of;",
+    ""
+   ],
+   [
+    "21-15-9 reps",
+    ""
+   ],
+   [
+    "deadlift (225/155lb)",
+    ""
+   ],
+   [
+    "handstand push up",
+    ""
+   ]
+  ],
+  "src": "note",
+  "post": "2021-09-06 03:24",
+  "board": "ig-boards/board-210906.jpg"
+ },
+ {
+  "id": "210903",
+  "label": "210903 (금)",
+  "format": "",
+  "cap": "*time cap : 10min",
+  "items": [
+   [
+    "-wod",
+    ""
+   ],
+   [
+    "for time of;",
+    ""
+   ],
+   [
+    "21-15-9 reps",
+    ""
+   ],
+   [
+    "cal bike",
+    ""
+   ],
+   [
+    "squat snatch (115/75lb)",
+    ""
+   ]
+  ],
+  "src": "note",
+  "post": "2021-09-03 00:05",
+  "board": "ig-boards/board-210903.jpg"
+ },
+ {
+  "id": "210902",
+  "label": "210902 (목)",
+  "format": "",
+  "cap": "",
+  "items": [
+   [
+    "-wod",
+    ""
+   ],
+   [
+    "every 3min x 5sets",
+    ""
+   ],
+   [
+    "500/400m row",
+    ""
+   ],
+   [
+    "max chest to bar pull up",
+    ""
+   ]
+  ],
+  "src": "note",
+  "post": "2021-09-01 23:51",
+  "board": "ig-boards/board-210902.jpg"
+ },
+ {
+  "id": "210901",
+  "label": "210901 (수)",
+  "format": "",
+  "cap": "",
+  "items": [
+   [
+    "-wod",
+    ""
+   ],
+   [
+    "amrap 20min",
+    ""
+   ],
+   [
+    "25 toes to bar",
+    ""
+   ],
+   [
+    "50ft walking lunge",
+    ""
+   ],
+   [
+    "5 deadlift (405/275lb)",
+    ""
+   ]
+  ],
+  "src": "note",
+  "post": "2021-09-01 00:12",
+  "board": "ig-boards/board-210901.jpg"
+ },
+ {
+  "id": "210831",
+  "label": "210831 (화)",
+  "format": "",
+  "cap": "*time cap : 15min",
+  "items": [
+   [
+    "-wod",
+    ""
+   ],
+   [
+    "for time of;",
+    ""
+   ],
+   [
+    "21-15-9 reps",
+    ""
+   ],
+   [
+    "strict handstand push up",
+    ""
+   ],
+   [
+    "strict ring dip",
+    ""
+   ],
+   [
+    "strict push up",
+    ""
+   ]
+  ],
+  "src": "note",
+  "post": "2021-08-31 02:14",
+  "board": "ig-boards/board-210831.jpg"
+ },
+ {
+  "id": "210830",
+  "label": "210830 (월)",
+  "format": "",
+  "cap": "",
+  "items": [
+   [
+    "-wod",
+    ""
+   ],
+   [
+    "amrap 20min",
+    ""
+   ],
+   [
+    "4 DB thruster (50/35lb)",
+    ""
+   ],
+   [
+    "6 toes to bar",
+    ""
+   ],
+   [
+    "24 double under",
+    ""
+   ]
+  ],
+  "src": "note",
+  "post": "2021-08-29 22:20",
+  "board": "ig-boards/board-210830.jpg"
+ },
+ {
+  "id": "210827",
+  "label": "210827 (금)",
+  "format": "",
+  "cap": "*time cap : 18min",
+  "items": [
+   [
+    "-wod",
+    ""
+   ],
+   [
+    "(t of 2)",
+    ""
+   ],
+   [
+    "3rounds for time of;",
+    ""
+   ],
+   [
+    "50 overhead squats (135/95lb)",
+    ""
+   ],
+   [
+    "50 dips",
+    ""
+   ]
+  ],
+  "src": "note",
+  "post": "2021-08-27 00:30",
+  "board": "ig-boards/board-210827.jpg"
+ },
+ {
+  "id": "210826",
+  "label": "210826 (목)",
+  "format": "",
+  "cap": "",
+  "items": [
+   [
+    "-wod",
+    ""
+   ],
+   [
+    "amrap 10min",
+    ""
+   ],
+   [
+    "5 shoulder to overhead (185/125lb)",
+    ""
+   ],
+   [
+    "5 bar muscle up",
+    ""
+   ]
+  ],
+  "src": "note",
+  "post": "2021-08-26 00:46",
+  "board": "ig-boards/board-210826.jpg"
+ },
+ {
+  "id": "210825",
+  "label": "210825 (수)",
+  "format": "",
+  "cap": "*time cap : 20min",
+  "items": [
+   [
+    "-wod",
+    ""
+   ],
+   [
+    "for time of;",
+    ""
+   ],
+   [
+    "50-40-30-20-10 reps",
+    ""
+   ],
+   [
+    "cal bike (female 40-32-24-16-8 cal)",
+    ""
+   ],
+   [
+    "GHD sit up",
+    ""
+   ]
+  ],
+  "src": "note",
+  "post": "2021-08-24 23:07",
+  "board": "ig-boards/board-210825.jpg"
+ },
+ {
+  "id": "210824",
+  "label": "210824 (화)",
+  "format": "",
+  "cap": "*time cap : 13min",
+  "items": [
+   [
+    "-wod",
+    ""
+   ],
+   [
+    "for Time of;",
+    ""
+   ],
+   [
+    "100 Hang power clean (155/105)",
+    ""
+   ],
+   [
+    "*10 push-up every time you drop the bar",
+    ""
+   ]
+  ],
+  "src": "note",
+  "post": "2021-08-24 01:21",
+  "board": "ig-boards/board-210824.jpg"
+ },
+ {
+  "id": "210823",
+  "label": "210823 (월)",
+  "format": "",
+  "cap": "",
+  "items": [
+   [
+    "-wod",
+    ""
+   ],
+   [
+    "amrap 10min",
+    ""
+   ],
+   [
+    "3-6-9-12-15~~~",
+    ""
+   ],
+   [
+    "burpee box jump over(24/20inch)",
+    ""
+   ],
+   [
+    "deadlift(225/155lb)",
+    ""
+   ]
+  ],
+  "src": "note",
+  "post": "2021-08-22 19:38",
+  "board": "ig-boards/board-210823.jpg"
+ },
+ {
+  "id": "210820",
+  "label": "210820 (금)",
+  "format": "",
+  "cap": "*time cap : 15min",
+  "items": [
+   [
+    "-wod",
+    ""
+   ],
+   [
+    "for time of:",
+    ""
+   ],
+   [
+    "21-18-15-12-9reps",
+    ""
+   ],
+   [
+    "hang DB snatch, alternating (50/35lb)",
+    ""
+   ],
+   [
+    "toes to bar",
+    ""
+   ],
+   [
+    "handstand push up",
+    ""
+   ]
+  ],
+  "src": "note",
+  "post": "2021-08-20 01:01",
+  "board": "ig-boards/board-210820.jpg"
+ },
+ {
+  "id": "210819",
+  "label": "210819 (목)",
+  "format": "",
+  "cap": "",
+  "items": [
+   [
+    "-wod",
+    ""
+   ],
+   [
+    "every 5min x 4sets",
+    ""
+   ],
+   [
+    "cal row",
+    ""
+   ],
+   [
+    "burpee over the row",
+    ""
+   ],
+   [
+    "*score : time (each set)",
+    ""
+   ],
+   [
+    "A: 25/20, 25",
+    ""
+   ],
+   [
+    "B: 20/16, 20",
+    ""
+   ],
+   [
+    "C: 15/12, 15",
+    ""
+   ]
+  ],
+  "src": "note",
+  "post": "2021-08-19 00:28",
+  "board": "ig-boards/board-210819.jpg"
+ },
+ {
+  "id": "210818",
+  "label": "210818 (수)",
+  "format": "",
+  "cap": "",
+  "items": [
+   [
+    "-wod",
+    ""
+   ],
+   [
+    "emom",
+    ""
+   ],
+   [
+    "10 c2b pull up",
+    ""
+   ],
+   [
+    "10 push up",
+    ""
+   ],
+   [
+    "10 air squat",
+    ""
+   ],
+   [
+    "*until failure (total 30reps in 1min)",
+    ""
+   ],
+   [
+    "*score : total reps",
+    ""
+   ],
+   [
+    "*beginner option",
+    ""
+   ],
+   [
+    "amrap 12min",
+    ""
+   ],
+   [
+    "10 pull up",
+    ""
+   ],
+   [
+    "10 push up",
+    ""
+   ],
+   [
+    "10 air squat",
+    ""
+   ]
+  ],
+  "src": "note",
+  "post": "2021-08-18 01:06",
+  "board": "ig-boards/board-210818.jpg"
+ },
+ {
+  "id": "210817",
+  "label": "210817 (화)",
+  "format": "",
+  "cap": "*time cap : 15min",
+  "items": [
+   [
+    "-wod",
+    ""
+   ],
+   [
+    "for time of;",
+    ""
+   ],
+   [
+    "13-11-9-7-5 reps",
+    ""
+   ],
+   [
+    "muscle up",
+    ""
+   ],
+   [
+    "squat snatch (135/95lb)",
+    ""
+   ]
+  ],
+  "src": "note",
+  "post": "2021-08-17 04:11",
+  "board": "ig-boards/board-210817.jpg"
+ },
+ {
+  "id": "210813",
+  "label": "210813 (금)",
+  "format": "",
+  "cap": "*time cap : 32min",
+  "items": [
+   [
+    "-wod",
+    ""
+   ],
+   [
+    "4rounds for time of;",
+    ""
+   ],
+   [
+    "50/40 cal row",
+    ""
+   ],
+   [
+    "150 double under",
+    ""
+   ],
+   [
+    "50ft farmers walking lunge",
+    ""
+   ],
+   [
+    "*(KBs 32/24kg)",
+    ""
+   ],
+   [
+    "1min unbroken sandbag hold",
+    ""
+   ],
+   [
+    "*(sandbag 150/100lb)",
+    ""
+   ],
+   [
+    "*(broken -> 25ft farmers walking lunge)",
+    ""
+   ],
+   [
+    "*(scaled -> GHD hip extension 20reps)",
+    ""
+   ]
+  ],
+  "src": "note",
+  "post": "2021-08-13 00:48",
+  "board": "ig-boards/board-210813.jpg"
+ },
+ {
+  "id": "210812",
+  "label": "210812 (목)",
+  "format": "",
+  "cap": "",
+  "items": [
+   [
+    "-wod",
+    ""
+   ],
+   [
+    "1.",
+    ""
+   ],
+   [
+    "In 20min",
+    ""
+   ],
+   [
+    "3RM push press",
+    ""
+   ],
+   [
+    "2.",
+    ""
+   ],
+   [
+    "amrap 10min",
+    ""
+   ],
+   [
+    "10 chest to bar pull up",
+    ""
+   ],
+   [
+    "10 shoulder to overhead(135/95lb)",
+    ""
+   ]
+  ],
+  "src": "note",
+  "post": "2021-08-12 00:48",
+  "board": "ig-boards/board-210812.jpg"
+ },
+ {
+  "id": "210811",
+  "label": "210811 (수)",
+  "format": "",
+  "cap": "*time cap : 24min",
+  "items": [
+   [
+    "-wod",
+    ""
+   ],
+   [
+    "for time of:",
+    ""
+   ],
+   [
+    "40 toes to bar",
+    ""
+   ],
+   [
+    "40 snatch (95/65lb)",
+    ""
+   ],
+   [
+    "40 box jump over (24/20inch)",
+    ""
+   ],
+   [
+    "30 toes to bar",
+    ""
+   ],
+   [
+    "30 snatch",
+    ""
+   ],
+   [
+    "30 box jump over",
+    ""
+   ],
+   [
+    "20 toes to bar",
+    ""
+   ],
+   [
+    "20 snatch",
+    ""
+   ],
+   [
+    "20 box jump over",
+    ""
+   ]
+  ],
+  "src": "note",
+  "post": "2021-08-11 01:26",
+  "board": "ig-boards/board-210811.jpg"
+ },
+ {
+  "id": "210810",
+  "label": "210810 (화)",
+  "format": "",
+  "cap": "*time cap : 15min",
+  "items": [
+   [
+    "-wod",
+    ""
+   ],
+   [
+    "for time of;",
+    ""
+   ],
+   [
+    "12 DB clean (50/35 DBs)",
+    ""
+   ],
+   [
+    "12 ring muscle up",
+    ""
+   ],
+   [
+    "12 bar muscle up",
+    ""
+   ],
+   [
+    "12 DB clean",
+    ""
+   ],
+   [
+    "12 bar muscle up",
+    ""
+   ],
+   [
+    "12 ring muscle up",
+    ""
+   ],
+   [
+    "12 DB clean",
+    ""
+   ],
+   [
+    "*scaled -> 1 mu(bmu) = 1 burpee & pull up",
+    ""
+   ]
+  ],
+  "src": "note",
+  "post": "2021-08-10 00:20",
+  "board": "ig-boards/board-210810.jpg"
+ },
+ {
+  "id": "210809",
+  "label": "210809 (월)",
+  "format": "",
+  "cap": "",
+  "items": [
+   [
+    "-wod",
+    ""
+   ],
+   [
+    "amrap 15min",
+    ""
+   ],
+   [
+    "max wall ball shot(20/14lb)",
+    ""
+   ],
+   [
+    "*every 90sec, 10 hspu",
+    ""
+   ]
+  ],
+  "src": "note",
+  "post": "2021-08-08 22:23",
+  "board": "ig-boards/board-210809.jpg"
+ },
+ {
+  "id": "210806",
+  "label": "210806 (금)",
+  "format": "",
+  "cap": "",
+  "items": [
+   [
+    "-wod",
+    ""
+   ],
+   [
+    "emom 15min",
+    ""
+   ],
+   [
+    "1. ghd sit up",
+    ""
+   ],
+   [
+    "2. burpee",
+    ""
+   ],
+   [
+    "3. deadlift",
+    ""
+   ],
+   [
+    "* A : 20/15/10",
+    ""
+   ],
+   [
+    "B : 18/13/10",
+    ""
+   ],
+   [
+    "C : 16/11/10",
+    ""
+   ],
+   [
+    "D: 10/10/10 (5rounds for time of:)",
+    ""
+   ],
+   [
+    "*score : lowest level & dl weight",
+    ""
+   ],
+   [
+    "D: time & dl weight",
+    ""
+   ]
+  ],
+  "src": "note",
+  "post": "2021-08-06 00:58",
+  "board": "ig-boards/board-210806.jpg"
+ },
+ {
+  "id": "210805",
+  "label": "210805 (목)",
+  "format": "5rounds for time of:",
+  "cap": "*time cap : 15min",
+  "items": [
+   [
+    "4 squat clean",
+    ""
+   ],
+   [
+    "4 push jerk",
+    ""
+   ],
+   [
+    "rest 1min between sets",
+    ""
+   ],
+   [
+    "*205/145lb",
+    ""
+   ]
+  ],
+  "src": "note",
+  "post": "2021-08-05 05:58",
+  "board": "ig-boards/board-210805.jpg"
+ },
+ {
+  "id": "210804",
+  "label": "210804 (수)",
+  "format": "amrap 20min",
+  "cap": "",
+  "items": [
+   [
+    "max double unders",
+    ""
+   ],
+   [
+    "*every 100reps du,",
+    ""
+   ],
+   [
+    "10reps 20inch box step up with 100lb/70lb DB",
+    ""
+   ]
+  ],
+  "src": "note",
+  "post": "2021-08-04 01:40",
+  "board": "ig-boards/board-210804.jpg"
+ },
+ {
+  "id": "210803",
+  "label": "210803 (화)",
+  "format": "",
+  "cap": "*time cap : 15min",
+  "items": [
+   [
+    "-wod",
+    ""
+   ],
+   [
+    "3rounds for time of:",
+    ""
+   ],
+   [
+    "30 chest to bar pull up",
+    ""
+   ],
+   [
+    "30 overhead squat (135/95lb)",
+    ""
+   ]
+  ],
+  "src": "note",
+  "post": "2021-08-03 03:50",
+  "board": "ig-boards/board-210803.jpg"
+ },
+ {
+  "id": "210802",
+  "label": "210802 (월)",
+  "format": "",
+  "cap": "*time cap : 18min",
+  "items": [
+   [
+    "-wod",
+    ""
+   ],
+   [
+    "for time of:",
+    ""
+   ],
+   [
+    "50 toes to bar",
+    ""
+   ],
+   [
+    "1000/800m row",
+    ""
+   ],
+   [
+    "50 toes to bar",
+    ""
+   ],
+   [
+    "1000/800m row",
+    ""
+   ],
+   [
+    "50 toes to bar",
+    ""
+   ]
+  ],
+  "src": "note",
+  "post": "2021-08-02 05:37",
+  "board": "ig-boards/board-210802.jpg"
+ },
+ {
+  "id": "210730",
+  "label": "210730 (금)",
+  "format": "",
+  "cap": "*time cap : 15min",
+  "items": [
+   [
+    "-wod",
+    ""
+   ],
+   [
+    "4rounds for time of:",
+    ""
+   ],
+   [
+    "50 double under",
+    ""
+   ],
+   [
+    "10 squat snatch (95/65lb)",
+    ""
+   ],
+   [
+    "then",
+    ""
+   ],
+   [
+    "1RM squat snatch",
+    ""
+   ]
+  ],
+  "src": "note",
+  "post": "2021-07-30 04:57",
+  "board": "ig-boards/board-210730.jpg"
+ },
+ {
+  "id": "210729",
+  "label": "210729 (목)",
+  "format": "",
+  "cap": "*time cap : 7min",
+  "items": [
+   [
+    "-wod",
+    ""
+   ],
+   [
+    "for time of:",
+    ""
+   ],
+   [
+    "30/24 cal bike",
+    ""
+   ],
+   [
+    "20 KB farmers box step over",
+    ""
+   ],
+   [
+    "(24/20inch-height / 30inch-width)",
+    ""
+   ],
+   [
+    "10 double KB snatch",
+    ""
+   ],
+   [
+    "*(KBs 24/16kg)",
+    ""
+   ]
+  ],
+  "src": "note",
+  "post": "2021-07-29 04:53",
+  "board": "ig-boards/board-210729.jpg"
+ },
+ {
+  "id": "210728",
+  "label": "210728 (수)",
+  "format": "",
+  "cap": "*time cap : 30min",
+  "items": [
+   [
+    "-wod",
+    ""
+   ],
+   [
+    "for time of:",
+    ""
+   ],
+   [
+    "200 cal row",
+    ""
+   ],
+   [
+    "200 chest to bar pull up",
+    ""
+   ],
+   [
+    "200 handstand push up",
+    ""
+   ],
+   [
+    "*team of 2",
+    ""
+   ]
+  ],
+  "src": "note",
+  "post": "2021-07-28 01:31",
+  "board": "ig-boards/board-210728.jpg"
+ },
+ {
+  "id": "210727",
+  "label": "210727 (화)",
+  "format": "",
+  "cap": "",
+  "items": [
+   [
+    "-wod",
+    ""
+   ],
+   [
+    "emom 20min (or amrap 20min)",
+    ""
+   ],
+   [
+    "1min 1round of 'DT'",
+    ""
+   ],
+   [
+    "1min 15 toes to bar",
+    ""
+   ],
+   [
+    "1min rest",
+    ""
+   ],
+   [
+    "*DT = 12 deadlift/ 9 hang power clean/ 6 push jerk",
+    ""
+   ],
+   [
+    "*155/105lb",
+    ""
+   ]
+  ],
+  "src": "note",
+  "post": "2021-07-27 01:48",
+  "board": "ig-boards/board-210727.jpg"
+ },
+ {
+  "id": "210726",
+  "label": "210726 (월)",
+  "format": "",
+  "cap": "*time cap : 12min",
+  "items": [
+   [
+    "-wod",
+    ""
+   ],
+   [
+    "for time of;",
+    ""
+   ],
+   [
+    "150 wall ball shot (20/14lb)",
+    ""
+   ],
+   [
+    "*start & every 1min, 3 muscle up(or 6 pull up)",
+    ""
+   ]
+  ],
+  "src": "note",
+  "post": "2021-07-26 01:33",
+  "board": "ig-boards/board-210726.jpg"
+ },
+ {
+  "id": "210723",
+  "label": "210723 (금)",
+  "format": "",
+  "cap": "",
+  "items": [
+   [
+    "-wod",
+    ""
+   ],
+   [
+    "amrap 12min",
+    ""
+   ],
+   [
+    "15/12cal bike",
+    ""
+   ],
+   [
+    "12 deadlift (315/205lb)",
+    ""
+   ]
+  ],
+  "src": "note",
+  "post": "2021-07-23 00:55",
+  "board": "ig-boards/board-210723.jpg"
+ },
+ {
+  "id": "210722",
+  "label": "210722 (목)",
+  "format": "",
+  "cap": "*time cap : 20min",
+  "items": [
+   [
+    "-wod",
+    ""
+   ],
+   [
+    "4rounds for time of;",
+    ""
+   ],
+   [
+    "100 double unders",
+    ""
+   ],
+   [
+    "15 burpee box jump, 20inch",
+    ""
+   ],
+   [
+    "10 shoulder to overhead (205/135lb)",
+    ""
+   ]
+  ],
+  "src": "note",
+  "post": "2021-07-22 02:45",
+  "board": "ig-boards/board-210722.jpg"
+ },
+ {
+  "id": "210721",
+  "label": "210721 (수)",
+  "format": "",
+  "cap": "no time cap",
+  "items": [
+   [
+    "-wod",
+    ""
+   ],
+   [
+    "5km row",
+    ""
+   ]
+  ],
+  "src": "note",
+  "post": "2021-07-21 03:23",
+  "board": "ig-boards/board-210721.jpg"
+ },
+ {
+  "id": "210720",
+  "label": "210720 (화)",
+  "format": "",
+  "cap": "",
+  "items": [
+   [
+    "-wod",
+    ""
+   ],
+   [
+    "amrap 20min",
+    ""
+   ],
+   [
+    "5 handstand push up",
+    ""
+   ],
+   [
+    "10 pistol (alternating)",
+    ""
+   ],
+   [
+    "15 pull up",
+    ""
+   ]
+  ],
+  "src": "note",
+  "post": "2021-07-19 23:25",
+  "board": "ig-boards/board-210720.jpg"
+ },
+ {
+  "id": "210719",
+  "label": "210719 (월)",
+  "format": "",
+  "cap": "*time cap : 18min",
+  "items": [
+   [
+    "-wod",
+    ""
+   ],
+   [
+    "for time of;",
+    ""
+   ],
+   [
+    "50 wall ball shot (20/14lb)",
+    ""
+   ],
+   [
+    "50 toes to bar",
+    ""
+   ],
+   [
+    "50 hang power snatch (95/65lb)",
+    ""
+   ],
+   [
+    "30 wall ball shot",
+    ""
+   ],
+   [
+    "30 toes to bar",
+    ""
+   ],
+   [
+    "30 hang power snatch",
+    ""
+   ]
+  ],
+  "src": "note",
+  "post": "2021-07-18 20:09",
+  "board": "ig-boards/board-210719.jpg"
+ },
+ {
+  "id": "210716",
+  "label": "210716 (금)",
+  "format": "",
+  "cap": "",
+  "items": [
+   [
+    "-wod",
+    ""
+   ],
+   [
+    "5sets",
+    ""
+   ],
+   [
+    "5 shoulder press",
+    ""
+   ],
+   [
+    "*each weight",
+    ""
+   ],
+   [
+    ".",
+    ""
+   ],
+   [
+    "5sets",
+    ""
+   ],
+   [
+    "20cal bike sprint",
+    ""
+   ],
+   [
+    "*each time",
+    ""
+   ],
+   [
+    ".",
+    ""
+   ],
+   [
+    "5sets",
+    ""
+   ],
+   [
+    "20 GHD hip extension",
+    ""
+   ],
+   [
+    "(with weight(DB or Plate))",
+    ""
+   ],
+   [
+    "*each weight",
+    ""
+   ],
+   [
+    ".",
+    ""
+   ],
+   [
+    "*rest 2min between sets",
+    ""
+   ]
+  ],
+  "src": "note",
+  "post": "2021-07-15 23:21",
+  "board": "ig-boards/board-210716.jpg"
+ },
+ {
+  "id": "210715",
+  "label": "210715 (목)",
+  "format": "",
+  "cap": "*time cap : 11min",
+  "items": [
+   [
+    "-wod",
+    ""
+   ],
+   [
+    "for time of;",
+    ""
+   ],
+   [
+    "10-9-8-7-6-5-4-3-2-1 reps",
+    ""
+   ],
+   [
+    "hang power clean",
+    ""
+   ],
+   [
+    "front squat",
+    ""
+   ],
+   [
+    "*155/105lb",
+    ""
+   ]
+  ],
+  "src": "note",
+  "post": "2021-07-14 23:04",
+  "board": "ig-boards/board-210715.jpg"
+ },
+ {
+  "id": "210714",
+  "label": "210714 (수)",
+  "format": "",
+  "cap": "",
+  "items": [
+   [
+    "-wod",
+    ""
+   ],
+   [
+    "every 5min x 3sets",
+    ""
+   ],
+   [
+    "cal row",
+    ""
+   ],
+   [
+    "double under",
+    ""
+   ],
+   [
+    "A : 40/32 cal / 200 du",
+    ""
+   ],
+   [
+    "B : 40/32 cal / 150 du",
+    ""
+   ],
+   [
+    "C : 30/24 cal / 150 du",
+    ""
+   ],
+   [
+    "D : 30/24 cal / 100 du",
+    ""
+   ],
+   [
+    "*single = du x 2",
+    ""
+   ]
+  ],
+  "src": "note",
+  "post": "2021-07-14 03:09",
+  "board": "ig-boards/board-210714.jpg"
+ },
+ {
+  "id": "210713",
+  "label": "210713 (화)",
+  "format": "",
+  "cap": "",
+  "items": [
+   [
+    "-wod",
+    ""
+   ],
+   [
+    "amrap 20min",
+    ""
+   ],
+   [
+    "20 ring dip",
+    ""
+   ],
+   [
+    "20 toes to bar",
+    ""
+   ],
+   [
+    "20 pistol (alternating)",
+    ""
+   ]
+  ],
+  "src": "note",
+  "post": "2021-07-13 01:37",
+  "board": "ig-boards/board-210713.jpg"
+ },
+ {
+  "id": "210712",
+  "label": "210712 (월)",
+  "format": "",
+  "cap": "*time cap : 10min",
+  "items": [
+   [
+    "-wod",
+    ""
+   ],
+   [
+    "for time of;",
+    ""
+   ],
+   [
+    "21-15-9 reps",
+    ""
+   ],
+   [
+    "deadlift (315/205lb)",
+    ""
+   ],
+   [
+    "chest to bar pull up",
+    ""
+   ]
+  ],
+  "src": "note",
+  "post": "2021-07-11 18:47",
+  "board": "ig-boards/board-210712.jpg"
+ },
+ {
+  "id": "210709",
+  "label": "210709 (금)",
+  "format": "",
+  "cap": "time cap : 20min",
+  "items": [
+   [
+    "-wod",
+    ""
+   ],
+   [
+    "for time of;",
+    ""
+   ],
+   [
+    "50 burpee",
+    ""
+   ],
+   [
+    "100 double under",
+    ""
+   ],
+   [
+    "50 squat",
+    ""
+   ],
+   [
+    "40 burpee",
+    ""
+   ],
+   [
+    "80 double under",
+    ""
+   ],
+   [
+    "40 squat",
+    ""
+   ],
+   [
+    "30 burpee",
+    ""
+   ],
+   [
+    "60 double under",
+    ""
+   ],
+   [
+    "30 squat",
+    ""
+   ]
+  ],
+  "src": "note",
+  "post": "2021-07-09 04:07",
+  "board": "ig-boards/board-210709.jpg"
+ },
+ {
+  "id": "210708",
+  "label": "210708 (목)",
+  "format": "",
+  "cap": "",
+  "items": [
+   [
+    "-wod",
+    ""
+   ],
+   [
+    "amrap 10min",
+    ""
+   ],
+   [
+    "6 power clean (185/125lb)",
+    ""
+   ],
+   [
+    "9 box jump (30/24inch)",
+    ""
+   ]
+  ],
+  "src": "note",
+  "post": "2021-07-08 04:53",
+  "board": "ig-boards/board-210708.jpg"
+ },
+ {
+  "id": "210707",
+  "label": "210707 (수)",
+  "format": "",
+  "cap": "",
+  "items": [
+   [
+    "-wod",
+    ""
+   ],
+   [
+    "every 4min x 5sets",
+    ""
+   ],
+   [
+    "40sec on 20sec rest",
+    ""
+   ],
+   [
+    "cal bike (erg or assault)",
+    ""
+   ],
+   [
+    "40sec on 20sec rest",
+    ""
+   ],
+   [
+    "cal row",
+    ""
+   ],
+   [
+    "40sec on 20sec rest",
+    ""
+   ],
+   [
+    "GHD sit up",
+    ""
+   ],
+   [
+    "1min rest",
+    ""
+   ],
+   [
+    "score : total calories and reps",
+    ""
+   ]
+  ],
+  "src": "note",
+  "post": "2021-07-06 22:43",
+  "board": "ig-boards/board-210707.jpg"
+ },
+ {
+  "id": "210706",
+  "label": "210706 (화)",
+  "format": "",
+  "cap": "",
+  "items": [
+   [
+    "-wod",
+    ""
+   ],
+   [
+    "amrap 7min",
+    ""
+   ],
+   [
+    "10 power snatch (75/55lb)",
+    ""
+   ],
+   [
+    "3 bar muscle up",
+    ""
+   ]
+  ],
+  "src": "note",
+  "post": "2021-07-06 04:47",
+  "board": "ig-boards/board-210706.jpg"
+ },
+ {
+  "id": "210705",
+  "label": "210705 (월)",
+  "format": "",
+  "cap": "",
+  "items": [
+   [
+    "-wod",
+    ""
+   ],
+   [
+    "amrap 15min (t of 2)",
+    ""
+   ],
+   [
+    "55 deadlift (225/155lb)",
+    ""
+   ],
+   [
+    "55 wall ball shot (20/14lb)",
+    ""
+   ],
+   [
+    "55 cal row",
+    ""
+   ],
+   [
+    "55 handstand push up",
+    ""
+   ]
+  ],
+  "src": "note",
+  "post": "2021-07-05 03:33",
+  "board": "ig-boards/board-210705.jpg"
+ },
+ {
+  "id": "210702",
+  "label": "210702 (금)",
+  "format": "",
+  "cap": "*time cap : 15min",
+  "items": [
+   [
+    "-wod",
+    ""
+   ],
+   [
+    "for time of;",
+    ""
+   ],
+   [
+    "50 toes to bar",
+    ""
+   ],
+   [
+    "then",
+    ""
+   ],
+   [
+    "3rounds",
+    ""
+   ],
+   [
+    "20 O/A alternating DB snatch (50/35lb)",
+    ""
+   ],
+   [
+    "20 O/A overhead step lunge (10reps rotate)",
+    ""
+   ],
+   [
+    "then",
+    ""
+   ],
+   [
+    "50 toes to bar",
+    ""
+   ]
+  ],
+  "src": "note",
+  "post": "2021-07-01 22:27",
+  "board": "ig-boards/board-210702.jpg"
  },
  {
   "id": "210701",
