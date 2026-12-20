@@ -1,5 +1,5 @@
 // CFGN TRAINING 과거 와드 아카이브 — 인스타그램 @cfgnsl 게시물(노트/포스터/화이트보드)에서 옮긴 텍스트
-// 생성: 2026-12-19 · 범위: 2018-08-06 ~ 2026-10-30 (1959일) · 화이트보드 기록 사진 1957장 연결
+// 생성: 2026-12-20 · 범위: 2017-12-04 ~ 2026-10-30 (2089일) · 화이트보드 기록 사진 2087장 연결
 window.WOD_ARCHIVE = [
  {
   "id": "261030",
@@ -57748,5 +57748,3502 @@ window.WOD_ARCHIVE = [
   "src": "board",
   "post": "2019-09-27 16:08",
   "board": "ig-boards/board-180806.jpg"
+ },
+ {
+  "id": "180614",
+  "label": "180614 (목)",
+  "format": "Complete as many rep as possible in",
+  "cap": "",
+  "items": [
+   [
+    "3-6-9-12-15-18-21-24 ...",
+    ""
+   ],
+   [
+    "Clean & Jerk (115/80lb)",
+    ""
+   ],
+   [
+    "Strict Ring Dips",
+    ""
+   ]
+  ],
+  "src": "board",
+  "post": "2018-06-14 23:07",
+  "note": "시간(분)은 조명 반사로 판독 불가. 래더 아래 붉은 잔글씨(6·18·36·60·90·126·168·216)는 참고표라 제외.",
+  "board": "ig-boards/board-180614.jpg"
+ },
+ {
+  "id": "180612",
+  "label": "180612 (화)",
+  "format": "For Time (Time cap 25min)",
+  "cap": "",
+  "items": [
+   [
+    "2 Round",
+    ""
+   ],
+   [
+    "20 Pull-Ups",
+    ""
+   ],
+   [
+    "40 Push-Ups",
+    ""
+   ],
+   [
+    "60 Squats",
+    ""
+   ],
+   [
+    "Then.",
+    ""
+   ],
+   [
+    "2 Rounds",
+    ""
+   ],
+   [
+    "20 HandStand Push-Ups",
+    ""
+   ],
+   [
+    "40 Pull-Ups",
+    ""
+   ],
+   [
+    "60 Pistols, alt",
+    ""
+   ]
+  ],
+  "src": "board",
+  "post": "2018-06-13 11:15",
+  "note": "왼쪽 작은 숫자(1R=120 2R=240 3R=360 4R=480)는 참고표라 제외.",
+  "board": "ig-boards/board-180612.jpg"
+ },
+ {
+  "id": "180611",
+  "label": "180611 (월)",
+  "format": "10 1min Rounds Of.",
+  "cap": "",
+  "items": [
+   [
+    "10 Burpee Over the Bar",
+    ""
+   ],
+   [
+    "Max reps of Power Snatches (155/105lb)",
+    ""
+   ],
+   [
+    "Rest 2min between Rounds",
+    ""
+   ]
+  ],
+  "src": "board",
+  "post": "2018-06-12 15:02",
+  "board": "ig-boards/board-180611.jpg"
+ },
+ {
+  "id": "180608",
+  "label": "180608 (금)",
+  "format": "AMRAP 20min",
+  "cap": "",
+  "items": [
+   [
+    "10 Chest-to-bar pull-ups",
+    ""
+   ],
+   [
+    "10 Wall-ball shots (20lb/14lb)",
+    ""
+   ],
+   [
+    "10 kettlebell swings (24kg/16kg)",
+    ""
+   ],
+   [
+    "10 cal Row",
+    ""
+   ]
+  ],
+  "src": "board",
+  "post": "2018-06-12 15:01",
+  "board": "ig-boards/board-180608.jpg"
+ },
+ {
+  "id": "180607",
+  "label": "180607 (목)",
+  "format": "For time of",
+  "cap": "",
+  "items": [
+   [
+    "10-8-6-4-2",
+    ""
+   ],
+   [
+    "Thruster (135lb/95lb)",
+    ""
+   ],
+   [
+    "50-40-30-20-10",
+    ""
+   ],
+   [
+    "Double under",
+    ""
+   ]
+  ],
+  "src": "board",
+  "post": "2018-06-08 03:53",
+  "board": "ig-boards/board-180607.jpg"
+ },
+ {
+  "id": "180605",
+  "label": "180605 (화)",
+  "format": "AMRAP 15min",
+  "cap": "",
+  "items": [
+   [
+    "15 Deadlifts (225lb/155lb)",
+    ""
+   ],
+   [
+    "10 Toes-to-bar",
+    ""
+   ],
+   [
+    "15 Box Jumps",
+    ""
+   ]
+  ],
+  "src": "board",
+  "post": "2018-06-07 16:28",
+  "board": "ig-boards/board-180605.jpg"
+ },
+ {
+  "id": "180604",
+  "label": "180604 (월)",
+  "format": "AMRAP 12min",
+  "cap": "",
+  "items": [
+   [
+    "10 Ring push-ups",
+    ""
+   ],
+   [
+    "10 Squat cleans (115lb/75lb)",
+    ""
+   ]
+  ],
+  "src": "board",
+  "post": "2018-06-07 16:28",
+  "board": "ig-boards/board-180604.jpg"
+ },
+ {
+  "id": "180601",
+  "label": "180601 (금)",
+  "format": "4Round for time of",
+  "cap": "",
+  "items": [
+   [
+    "400m Run",
+    ""
+   ],
+   [
+    "12 DB burpees & hang squat cleans & thrusters (45lb/30lb)",
+    ""
+   ]
+  ],
+  "src": "board",
+  "post": "2018-06-07 16:27",
+  "board": "ig-boards/board-180601.jpg"
+ },
+ {
+  "id": "180531",
+  "label": "180531 (목)",
+  "format": "AMRAP 14min",
+  "cap": "",
+  "items": [
+   [
+    "2 Shoulder presses (135lb/95lb)",
+    ""
+   ],
+   [
+    "4 Push-presses",
+    ""
+   ],
+   [
+    "6 Push-jerks",
+    ""
+   ],
+   [
+    "- unbroken press -",
+    ""
+   ],
+   [
+    "every rounds 40 double unders",
+    ""
+   ]
+  ],
+  "src": "board",
+  "post": "2018-06-07 16:26",
+  "board": "ig-boards/board-180531.jpg"
+ },
+ {
+  "id": "180530",
+  "label": "180530 (수)",
+  "format": "\"Fight gone bad\" / 3Rounds Max reps of;",
+  "cap": "",
+  "items": [
+   [
+    "1 min Wall ball shots",
+    ""
+   ],
+   [
+    "1 min Sumo deadlift high pulls",
+    ""
+   ],
+   [
+    "1 min Box jumps",
+    ""
+   ],
+   [
+    "1 min Push presses",
+    ""
+   ],
+   [
+    "1 min Cal row",
+    ""
+   ],
+   [
+    "1 min Rest",
+    ""
+   ],
+   [
+    "(wall-ball 20lb/14lb)",
+    ""
+   ]
+  ],
+  "src": "board",
+  "post": "2018-05-30 22:31",
+  "note": "보드에는 날짜가 20180630(수)로 적혀 있으나 캡션(20180530수)·요일에 맞춰 180530으로 반영.",
+  "board": "ig-boards/board-180530.jpg"
+ },
+ {
+  "id": "180529",
+  "label": "180529 (화)",
+  "format": "\"Mary\" / AMRAP 20min",
+  "cap": "",
+  "items": [
+   [
+    "5 Handstand push-ups",
+    ""
+   ],
+   [
+    "10 One leg squats",
+    ""
+   ],
+   [
+    "15 Pull-ups",
+    ""
+   ]
+  ],
+  "src": "board",
+  "post": "2018-05-30 22:31",
+  "board": "ig-boards/board-180529.jpg"
+ },
+ {
+  "id": "180528",
+  "label": "180528 (월)",
+  "format": "For time (Time cap 16min)",
+  "cap": "",
+  "items": [
+   [
+    "21-18-15-12-9-6-3",
+    ""
+   ],
+   [
+    "Overhead squats (95lb/65lb)",
+    ""
+   ],
+   [
+    "Toes-to-bar",
+    ""
+   ]
+  ],
+  "src": "board",
+  "post": "2018-05-29 05:17",
+  "note": "래더 아래 작은 숫자(42·88·108 …)는 참고표라 제외.",
+  "board": "ig-boards/board-180528.jpg"
+ },
+ {
+  "id": "180525",
+  "label": "180525 (금)",
+  "format": "3ROUNDS for time of;",
+  "cap": "",
+  "items": [
+   [
+    "500m ROW",
+    ""
+   ],
+   [
+    "12 reps REVERSE BURPEE &BOX JUMP",
+    ""
+   ],
+   [
+    "400m RUN",
+    ""
+   ]
+  ],
+  "src": "board",
+  "post": "2018-05-28 14:43",
+  "board": "ig-boards/board-180525.jpg"
+ },
+ {
+  "id": "180524",
+  "label": "180524 (목)",
+  "format": "10 ROUNDS",
+  "cap": "",
+  "items": [
+   [
+    "3 SQUAT CLEAN (225/155lb)",
+    ""
+   ],
+   [
+    "5 DEFICIT HAND STAND PUSH-UP (6\"/4\")",
+    ""
+   ]
+  ],
+  "src": "board",
+  "post": "2018-05-28 14:42",
+  "board": "ig-boards/board-180524.jpg"
+ },
+ {
+  "id": "180523",
+  "label": "180523 (수)",
+  "format": "Complete as many rounds as possible in 15 min of:",
+  "cap": "",
+  "items": [
+   [
+    "20 Kettlebell Swing (24/16kg)",
+    ""
+   ],
+   [
+    "20 Wall Ball Shot (20/14lb)",
+    ""
+   ],
+   [
+    "15/12 cal Row",
+    ""
+   ]
+  ],
+  "src": "board",
+  "post": "2018-05-28 14:42",
+  "board": "ig-boards/board-180523.jpg"
+ },
+ {
+  "id": "180521",
+  "label": "180521 (월)",
+  "format": "4ROUND FOR TIME",
+  "cap": "",
+  "items": [
+   [
+    "400m RUN",
+    ""
+   ],
+   [
+    "15 SQUAT SNATCHES (95/65lb)",
+    ""
+   ]
+  ],
+  "src": "board",
+  "post": "2018-05-28 14:41",
+  "board": "ig-boards/board-180521.jpg"
+ },
+ {
+  "id": "180518",
+  "label": "180518 (금)",
+  "format": "3Round for time of",
+  "cap": "",
+  "items": [
+   [
+    "50m walking lunge",
+    ""
+   ],
+   [
+    "50 Squats",
+    ""
+   ],
+   [
+    "50 Sit-ups",
+    ""
+   ],
+   [
+    "50 Double unders",
+    ""
+   ]
+  ],
+  "src": "board",
+  "post": "2018-05-28 14:41",
+  "board": "ig-boards/board-180518.jpg"
+ },
+ {
+  "id": "180517",
+  "label": "180517 (목)",
+  "format": "Amrap 10min",
+  "cap": "",
+  "items": [
+   [
+    "10 Deadlifts (A: 275lb/185lb · B: 225lb/155lb · C: 185lb/125lb · D: 135lb/95lb)",
+    ""
+   ],
+   [
+    "10 Burpees jumping over the barbell",
+    ""
+   ]
+  ],
+  "src": "board",
+  "post": "2018-05-28 14:40",
+  "note": "A·B·C·D 열 구분 무게를 원문 순서대로 한 줄에 기록.",
+  "board": "ig-boards/board-180517.jpg"
+ },
+ {
+  "id": "180516",
+  "label": "180516 (수)",
+  "format": "5Rounds for time of; (Time cap: 20min)",
+  "cap": "",
+  "items": [
+   [
+    "200m farmers carry (50/35lb dumbbells)",
+    ""
+   ],
+   [
+    "20 deficit push-ups (6/4inch)",
+    ""
+   ],
+   [
+    "15 deficit handstand push-ups (6/4inch)",
+    ""
+   ]
+  ],
+  "src": "board",
+  "post": "2018-05-28 14:40",
+  "note": "보드 왼쪽 작은 메모(35 25 / 45 25 / 6 4)는 참고표라 제외.",
+  "board": "ig-boards/board-180516.jpg"
+ },
+ {
+  "id": "180515",
+  "label": "180515 (화)",
+  "format": "For time of",
+  "cap": "",
+  "items": [
+   [
+    "1500m Row",
+    ""
+   ],
+   [
+    "60 Muscle cleans (75lb/55lb)",
+    ""
+   ],
+   [
+    "30 Toes-to-bars",
+    ""
+   ]
+  ],
+  "src": "board",
+  "post": "2018-05-28 14:39",
+  "note": "무게 괄호에서 첫 숫자가 흐려 75lb/55lb로 판독(불확실).",
+  "board": "ig-boards/board-180515.jpg"
+ },
+ {
+  "id": "180514",
+  "label": "180514 (월)",
+  "format": "For time, using a single dumbbell",
+  "cap": "",
+  "items": [
+   [
+    "10 Weighted pull-ups",
+    ""
+   ],
+   [
+    "50 Overhead lunges",
+    ""
+   ],
+   [
+    "10 Weighted pull-ups",
+    ""
+   ],
+   [
+    "40 Snatches, alternate",
+    ""
+   ],
+   [
+    "10 Weighted pull-ups",
+    ""
+   ],
+   [
+    "30 Overhead squats",
+    ""
+   ],
+   [
+    "10 Weighted pull-ups",
+    ""
+   ],
+   [
+    "(Dumbbell 60lb/35lb)",
+    ""
+   ]
+  ],
+  "src": "board",
+  "post": "2018-05-28 14:39",
+  "board": "ig-boards/board-180514.jpg"
+ },
+ {
+  "id": "180511",
+  "label": "180511 (금)",
+  "format": "Team of 2 / 4Round for time of",
+  "cap": "",
+  "items": [
+   [
+    "1000m row (500m/500m)",
+    ""
+   ],
+   [
+    "40 Burpee & Box Jumps (24/20inch) (20reps/20reps)",
+    ""
+   ]
+  ],
+  "src": "board",
+  "post": "2018-05-28 14:37",
+  "board": "ig-boards/board-180511.jpg"
+ },
+ {
+  "id": "180510",
+  "label": "180510 (목)",
+  "format": "For time of",
+  "cap": "",
+  "items": [
+   [
+    "15 Turkish get-ups Right arm",
+    ""
+   ],
+   [
+    "50 Swings",
+    ""
+   ],
+   [
+    "15 Push-presses Left arm",
+    ""
+   ],
+   [
+    "50 Swings",
+    ""
+   ],
+   [
+    "15 Push-presses Right arm",
+    ""
+   ],
+   [
+    "50 Swings",
+    ""
+   ]
+  ],
+  "src": "board",
+  "post": "2018-05-28 14:35",
+  "board": "ig-boards/board-180510.jpg"
+ },
+ {
+  "id": "180509",
+  "label": "180509 (수)",
+  "format": "7Rounds for time of",
+  "cap": "",
+  "items": [
+   [
+    "5 Power snatches (135/95lb)",
+    ""
+   ],
+   [
+    "200m sprint",
+    ""
+   ]
+  ],
+  "src": "board",
+  "post": "2018-05-28 14:34",
+  "board": "ig-boards/board-180509.jpg"
+ },
+ {
+  "id": "180508",
+  "label": "180508 (화)",
+  "format": "3Round for time of",
+  "cap": "",
+  "items": [
+   [
+    "500m Row",
+    ""
+   ],
+   [
+    "21 DB Thrusters (45/30lb)",
+    ""
+   ],
+   [
+    "12 Chest-to-bar pull-ups",
+    ""
+   ]
+  ],
+  "src": "board",
+  "post": "2018-05-28 14:34",
+  "board": "ig-boards/board-180508.jpg"
+ },
+ {
+  "id": "180504",
+  "label": "180504 (금)",
+  "format": "3ROUNDS FOR TIME",
+  "cap": "",
+  "items": [
+   [
+    "400m RUN",
+    ""
+   ],
+   [
+    "30 JUMPING PULL UP",
+    ""
+   ],
+   [
+    "40m BROAD JUMP",
+    ""
+   ],
+   [
+    "30 step JUMPING LUNGE",
+    ""
+   ]
+  ],
+  "src": "board",
+  "post": "2018-05-28 14:33",
+  "board": "ig-boards/board-180504.jpg"
+ },
+ {
+  "id": "180503",
+  "label": "180503 (목)",
+  "format": "For Time of",
+  "cap": "",
+  "items": [
+   [
+    "21-18-15-12-9-6-3",
+    ""
+   ],
+   [
+    "DB DEADLIFT (50/35lb)",
+    ""
+   ],
+   [
+    "DB HANG POWER CLEAN",
+    ""
+   ],
+   [
+    "TOES TO BAR",
+    ""
+   ]
+  ],
+  "src": "board",
+  "post": "2018-05-28 14:33",
+  "board": "ig-boards/board-180503.jpg"
+ },
+ {
+  "id": "180502",
+  "label": "180502 (수)",
+  "format": "For Time of",
+  "cap": "",
+  "items": [
+   [
+    "20 Ring Dips",
+    ""
+   ],
+   [
+    "15 reps Back Squat (185/135lb)",
+    ""
+   ],
+   [
+    "20 Burpees",
+    ""
+   ],
+   [
+    "20 Ring Dips",
+    ""
+   ],
+   [
+    "18 reps Front Squat (155/115lb)",
+    ""
+   ],
+   [
+    "20 Burpees",
+    ""
+   ],
+   [
+    "20 Ring Dips",
+    ""
+   ],
+   [
+    "21 Overhead Squat (135/95lb)",
+    ""
+   ],
+   [
+    "20 Burpees",
+    ""
+   ]
+  ],
+  "src": "board",
+  "post": "2018-05-28 14:32",
+  "board": "ig-boards/board-180502.jpg"
+ },
+ {
+  "id": "180501",
+  "label": "180501 (화)",
+  "format": "Complete as many rounds as possible in 20min of:",
+  "cap": "",
+  "items": [
+   [
+    "10 Push Press (115lb/80lb)",
+    ""
+   ],
+   [
+    "10 Kettlebell Swings (24kg/16kg)",
+    ""
+   ],
+   [
+    "10 Box Jump (24\"/20\")",
+    ""
+   ]
+  ],
+  "src": "board",
+  "post": "2018-05-28 14:32",
+  "board": "ig-boards/board-180501.jpg"
+ },
+ {
+  "id": "180430",
+  "label": "180430 (월)",
+  "format": "Jackie / For Time",
+  "cap": "",
+  "items": [
+   [
+    "1000 m Row",
+    ""
+   ],
+   [
+    "Thruster 50reps 45lb",
+    ""
+   ],
+   [
+    "30 Pull-Ups",
+    ""
+   ]
+  ],
+  "src": "board",
+  "post": "2018-05-28 14:31",
+  "board": "ig-boards/board-180430.jpg"
+ },
+ {
+  "id": "180427",
+  "label": "180427 (금)",
+  "format": "3Round For time of",
+  "cap": "",
+  "items": [
+   [
+    "400m Run",
+    ""
+   ],
+   [
+    "140 Double unders",
+    ""
+   ],
+   [
+    "50 Step walking lunges",
+    ""
+   ]
+  ],
+  "src": "board",
+  "post": "2018-05-28 14:31",
+  "board": "ig-boards/board-180427.jpg"
+ },
+ {
+  "id": "180426",
+  "label": "180426 (목)",
+  "format": "Amrap 15min",
+  "cap": "",
+  "items": [
+   [
+    "1·2·3·4·5·6·7·8·9·10·11·12····",
+    ""
+   ],
+   [
+    "Shoulder presses (135/95lb)",
+    ""
+   ],
+   [
+    "Back squats (185/135lb)",
+    ""
+   ],
+   [
+    "Deadlift (225/155lb)",
+    ""
+   ]
+  ],
+  "src": "board",
+  "post": "2018-05-28 14:30",
+  "note": "래더 아래 붉은 잔글씨(3·9·18·30 … 234)는 누적 반복 참고표라 제외.",
+  "board": "ig-boards/board-180426.jpg"
+ },
+ {
+  "id": "180425",
+  "label": "180425 (수)",
+  "format": "1min - 2min - 3min",
+  "cap": "",
+  "items": [
+   [
+    "DB Hang squat cleans (45/30lb)",
+    ""
+   ],
+   [
+    "Burpees",
+    ""
+   ],
+   [
+    "Toes-to-bars",
+    ""
+   ]
+  ],
+  "src": "board",
+  "post": "2018-05-28 14:29",
+  "board": "ig-boards/board-180425.jpg"
+ },
+ {
+  "id": "180424",
+  "label": "180424 (화)",
+  "format": "Amrap 20min",
+  "cap": "",
+  "items": [
+   [
+    "10 Pull-ups",
+    ""
+   ],
+   [
+    "20 Push-ups",
+    ""
+   ],
+   [
+    "30 Sit-ups",
+    ""
+   ],
+   [
+    "40-cal Row",
+    ""
+   ]
+  ],
+  "src": "board",
+  "post": "2018-05-28 14:29",
+  "board": "ig-boards/board-180424.jpg"
+ },
+ {
+  "id": "180423",
+  "label": "180423 (월)",
+  "format": "Amrap 12min",
+  "cap": "",
+  "items": [
+   [
+    "9 Handstand push-ups",
+    ""
+   ],
+   [
+    "6 Burpees",
+    ""
+   ],
+   [
+    "3 Squat snatches (135/95lb)",
+    ""
+   ]
+  ],
+  "src": "board",
+  "post": "2018-05-28 14:28",
+  "board": "ig-boards/board-180423.jpg"
+ },
+ {
+  "id": "180420",
+  "label": "180420 (금)",
+  "format": "4 Round For time of",
+  "cap": "",
+  "items": [
+   [
+    "25 Sit-ups",
+    ""
+   ],
+   [
+    "25 Push-ups",
+    ""
+   ],
+   [
+    "25 Walking-lunge steps",
+    ""
+   ],
+   [
+    "400m run",
+    ""
+   ]
+  ],
+  "src": "board",
+  "post": "2018-05-28 14:28",
+  "board": "ig-boards/board-180420.jpg"
+ },
+ {
+  "id": "180419",
+  "label": "180419 (목)",
+  "format": "Amrap 7min",
+  "cap": "",
+  "items": [
+   [
+    "3 Hang power cleans (225/155lb)",
+    ""
+   ],
+   [
+    "3 Front squats",
+    ""
+   ],
+   [
+    "3 Push-jerks",
+    ""
+   ]
+  ],
+  "src": "board",
+  "post": "2018-05-28 14:27",
+  "board": "ig-boards/board-180419.jpg"
+ },
+ {
+  "id": "180418",
+  "label": "180418 (수)",
+  "format": "For time",
+  "cap": "",
+  "items": [
+   [
+    "42-30-18",
+    ""
+   ],
+   [
+    "Wall-ball shots (20/14lb)",
+    ""
+   ],
+   [
+    "Sumo deadlift high pulls (75/55lb)",
+    ""
+   ],
+   [
+    "Box jumps (20inch)",
+    ""
+   ],
+   [
+    "Row (calories)",
+    ""
+   ]
+  ],
+  "src": "board",
+  "post": "2018-05-28 14:27",
+  "board": "ig-boards/board-180418.jpg"
+ },
+ {
+  "id": "180417",
+  "label": "180417 (화)",
+  "format": "For time of;",
+  "cap": "",
+  "items": [
+   [
+    "1R",
+    ""
+   ],
+   [
+    "100 D.U",
+    ""
+   ],
+   [
+    "50 Squats",
+    ""
+   ],
+   [
+    "25 P.P",
+    ""
+   ],
+   [
+    "2Rds",
+    ""
+   ],
+   [
+    "60 D.U",
+    ""
+   ],
+   [
+    "30 Squats",
+    ""
+   ],
+   [
+    "15 P.P",
+    ""
+   ],
+   [
+    "3Rds",
+    ""
+   ],
+   [
+    "40 D.U",
+    ""
+   ],
+   [
+    "20 Squats",
+    ""
+   ],
+   [
+    "10 P.P",
+    ""
+   ],
+   [
+    "(DB 45/30lb)",
+    ""
+   ]
+  ],
+  "src": "board",
+  "post": "2018-05-28 14:26",
+  "note": "보드 왼쪽 맨 아래 붉은 글씨 (DB 45/30lb)까지 포함.",
+  "board": "ig-boards/board-180417.jpg"
+ },
+ {
+  "id": "180416",
+  "label": "180416 (월)",
+  "format": "For time of",
+  "cap": "",
+  "items": [
+   [
+    "21-15-9",
+    ""
+   ],
+   [
+    "Overhead Squats (115/80lb)",
+    ""
+   ],
+   [
+    "Toes-to-bar",
+    ""
+   ]
+  ],
+  "src": "board",
+  "post": "2018-05-28 14:26",
+  "board": "ig-boards/board-180416.jpg"
+ },
+ {
+  "id": "180413",
+  "label": "180413 (금)",
+  "format": "\"NICOLE\" / Complete as many rounds in 20min as you can of:",
+  "cap": "",
+  "items": [
+   [
+    "Run 400m",
+    ""
+   ],
+   [
+    "Max Rep Pull-Ups",
+    ""
+   ]
+  ],
+  "src": "board",
+  "post": "2018-04-14 00:03",
+  "board": "ig-boards/board-180413.jpg"
+ },
+ {
+  "id": "180412",
+  "label": "180412 (목)",
+  "format": "Elizabeth / For Time of",
+  "cap": "",
+  "items": [
+   [
+    "21-15-9",
+    ""
+   ],
+   [
+    "Cleans (135/95lb)",
+    ""
+   ],
+   [
+    "Ring Dips",
+    ""
+   ]
+  ],
+  "src": "board",
+  "post": "2018-04-14 00:02",
+  "board": "ig-boards/board-180412.jpg"
+ },
+ {
+  "id": "180411",
+  "label": "180411 (수)",
+  "format": "Complete as many rounds possible in 20min of:",
+  "cap": "",
+  "items": [
+   [
+    "10 Cal Row",
+    ""
+   ],
+   [
+    "5 reps left arm DB Squat snatches (50/35lb)",
+    ""
+   ],
+   [
+    "5 reps right arm DB Squat snatches",
+    ""
+   ],
+   [
+    "10 Box Jump (24\"/20\")",
+    ""
+   ]
+  ],
+  "src": "board",
+  "post": "2018-04-12 00:23",
+  "board": "ig-boards/board-180411.jpg"
+ },
+ {
+  "id": "180410",
+  "label": "180410 (화)",
+  "format": "Complete as many possible in 20min of",
+  "cap": "",
+  "items": [
+   [
+    "10 Burpee & Pull-Ups",
+    ""
+   ],
+   [
+    "30 Squats",
+    ""
+   ],
+   [
+    "HandStand Hold (A 60 / B 40 / C 20sec) 10sec",
+    ""
+   ]
+  ],
+  "src": "board",
+  "post": "2018-04-11 00:28",
+  "board": "ig-boards/board-180410.jpg"
+ },
+ {
+  "id": "180409",
+  "label": "180409 (월)",
+  "format": "For Time of",
+  "cap": "",
+  "items": [
+   [
+    "30-20-10",
+    ""
+   ],
+   [
+    "Dumbbell Thrusters (50/35lb)",
+    ""
+   ],
+   [
+    "Toes to Bars",
+    ""
+   ],
+   [
+    "Every Rounds 50 Double Unders",
+    ""
+   ]
+  ],
+  "src": "board",
+  "post": "2018-04-10 13:08",
+  "board": "ig-boards/board-180409.jpg"
+ },
+ {
+  "id": "180406",
+  "label": "180406 (금)",
+  "format": "Amrap 20min",
+  "cap": "",
+  "items": [
+   [
+    "50 ft Handstand walk",
+    ""
+   ],
+   [
+    "50 ft Broad jump",
+    ""
+   ],
+   [
+    "50 ft Lunge",
+    ""
+   ]
+  ],
+  "src": "board",
+  "post": "2018-04-07 01:23",
+  "board": "ig-boards/board-180406.jpg"
+ },
+ {
+  "id": "180405",
+  "label": "180405 (목)",
+  "format": "2Rounds for max reps of",
+  "cap": "",
+  "items": [
+   [
+    "2min of Shoulder presses (Rx'd 135/95lb · A 115/95lb · B 65/45lb · C 20)",
+    ""
+   ],
+   [
+    "-Rest 1min -",
+    ""
+   ],
+   [
+    "2min of Front squats (225/145lb · A 155/105lb · B 95/55lb · C 30)",
+    ""
+   ],
+   [
+    "-Rest 1min -",
+    ""
+   ],
+   [
+    "2min of Deadlifts (315/215lb · A 225/155lb · B 115/75lb · C 40)",
+    ""
+   ],
+   [
+    "-Rest 1min -",
+    ""
+   ]
+  ],
+  "src": "board",
+  "post": "2018-04-06 14:55",
+  "note": "열 제목 Rx'd·A·B·C별 무게를 원문 순서대로 한 줄에 기록.",
+  "board": "ig-boards/board-180405.jpg"
+ },
+ {
+  "id": "180404",
+  "label": "180404 (수)",
+  "format": "5Rounds for max reps of;",
+  "cap": "",
+  "items": [
+   [
+    "1min of Box Jumps (24/20inch)",
+    ""
+   ],
+   [
+    "1min of Wall-ball shots (20/14lb)",
+    ""
+   ],
+   [
+    "1min of Cal row",
+    ""
+   ],
+   [
+    "-Rest 1min -",
+    ""
+   ]
+  ],
+  "src": "board",
+  "post": "2018-04-06 14:54",
+  "board": "ig-boards/board-180404.jpg"
+ },
+ {
+  "id": "180403",
+  "label": "180403 (화)",
+  "format": "Amrap 20min",
+  "cap": "",
+  "items": [
+   [
+    "3 Muscle-ups",
+    ""
+   ],
+   [
+    "6 Strict handstand push-ups",
+    ""
+   ],
+   [
+    "9 Kettlebell Swings (32/20kg)",
+    ""
+   ]
+  ],
+  "src": "board",
+  "post": "2018-04-03 22:53",
+  "board": "ig-boards/board-180403.jpg"
+ },
+ {
+  "id": "180402",
+  "label": "180402 (월)",
+  "format": "7Round For time of",
+  "cap": "",
+  "items": [
+   [
+    "7 Power cleans (95/65lb)",
+    ""
+   ],
+   [
+    "7 Thrusters (95/65lb)",
+    ""
+   ],
+   [
+    "7 Bar facing burpees",
+    ""
+   ]
+  ],
+  "src": "board",
+  "post": "2018-04-02 22:59",
+  "board": "ig-boards/board-180402.jpg"
+ },
+ {
+  "id": "180330",
+  "label": "180330 (금)",
+  "format": "3Round For time of",
+  "cap": "",
+  "items": [
+   [
+    "400m run",
+    ""
+   ],
+   [
+    "21 Hang power snatches (115/75lb)",
+    ""
+   ],
+   [
+    "21 Ring Dips",
+    ""
+   ]
+  ],
+  "src": "board",
+  "post": "2018-03-30 23:07",
+  "note": "무게 괄호 오른쪽 끝이 사진 밖으로 잘려 115/75lb로 판독.",
+  "board": "ig-boards/board-180330.jpg"
+ },
+ {
+  "id": "180329",
+  "label": "180329 (목)",
+  "format": "3Round for time of",
+  "cap": "",
+  "items": [
+   [
+    "500m row",
+    ""
+   ],
+   [
+    "25 Toes-to-bars",
+    ""
+   ],
+   [
+    "25 Hang power cleans (135/95lb)",
+    ""
+   ]
+  ],
+  "src": "board",
+  "post": "2018-03-30 02:40",
+  "board": "ig-boards/board-180329.jpg"
+ },
+ {
+  "id": "180328",
+  "label": "180328 (수)",
+  "format": "For time of",
+  "cap": "",
+  "items": [
+   [
+    "100 Wall-ball shots (20/14lb)",
+    ""
+   ],
+   [
+    "(every 20reps 60 double unders)",
+    ""
+   ]
+  ],
+  "src": "board",
+  "post": "2018-03-30 02:39",
+  "board": "ig-boards/board-180328.jpg"
+ },
+ {
+  "id": "180327",
+  "label": "180327 (화)",
+  "format": "5Round for time of (in 20min)",
+  "cap": "",
+  "items": [
+   [
+    "20 Pull-ups",
+    ""
+   ],
+   [
+    "20 Push-ups",
+    ""
+   ],
+   [
+    "20 Sit-ups",
+    ""
+   ],
+   [
+    "20 Squats",
+    ""
+   ]
+  ],
+  "src": "board",
+  "post": "2018-03-30 02:39",
+  "board": "ig-boards/board-180327.jpg"
+ },
+ {
+  "id": "180326",
+  "label": "180326 (월)",
+  "format": "Amrap 9min",
+  "cap": "",
+  "items": [
+   [
+    "3·6·9·12·15·18·21·24····",
+    ""
+   ],
+   [
+    "Thruster (Rx'd 100/65lb / Scaled 65/45lb)",
+    ""
+   ],
+   [
+    "Chest-to-bar pull-up (Scaled Jumping pull-up)",
+    ""
+   ]
+  ],
+  "src": "board",
+  "post": "2018-03-30 02:39",
+  "note": "래더 위 파란 숫자(48 75 108 147 192)·아래 붉은 숫자(36 60 90 126 168 216)는 누적 반복 참고표라 제외.",
+  "board": "ig-boards/board-180326.jpg"
+ },
+ {
+  "id": "180323",
+  "label": "180323 (금)",
+  "format": "Complete as many as possible in 12min of",
+  "cap": "",
+  "items": [
+   [
+    "10 GHD Sit-Up",
+    ""
+   ],
+   [
+    "10 Left-arm Overhead Walking Lunge (50/35lb)",
+    ""
+   ],
+   [
+    "10 Right-arm Overhead Walking Lunge",
+    ""
+   ]
+  ],
+  "src": "board",
+  "post": "2018-03-30 02:38",
+  "board": "ig-boards/board-180323.jpg"
+ },
+ {
+  "id": "180322",
+  "label": "180322 (목)",
+  "format": "4ROUND FOR TIME",
+  "cap": "",
+  "items": [
+   [
+    "400m RUN",
+    ""
+   ],
+   [
+    "18 THRUSTER (95/65lb)",
+    ""
+   ]
+  ],
+  "src": "board",
+  "post": "2018-03-30 02:38",
+  "board": "ig-boards/board-180322.jpg"
+ },
+ {
+  "id": "180321",
+  "label": "180321 (수)",
+  "format": "AMRAP 15min",
+  "cap": "",
+  "items": [
+   [
+    "15 cal Row",
+    ""
+   ],
+   [
+    "15 Push-Up",
+    ""
+   ],
+   [
+    "15 Box Jump",
+    ""
+   ]
+  ],
+  "src": "board",
+  "post": "2018-03-30 02:37",
+  "board": "ig-boards/board-180321.jpg"
+ },
+ {
+  "id": "180320",
+  "label": "180320 (화)",
+  "format": "For Time",
+  "cap": "",
+  "items": [
+   [
+    "18-15-12-9-6-3",
+    ""
+   ],
+   [
+    "Dumbbell Hang Clean & Jerks (45/30lb)",
+    ""
+   ],
+   [
+    "Chest to Bar Pull-ups",
+    ""
+   ]
+  ],
+  "src": "board",
+  "post": "2018-03-30 02:37",
+  "board": "ig-boards/board-180320.jpg"
+ },
+ {
+  "id": "180319",
+  "label": "180319 (월)",
+  "format": "Workout 18.4 / Diane (Time Cap 9min) / 21-15-9 For time of",
+  "cap": "",
+  "items": [
+   [
+    "Rx'd: DEADLIFT (225/155lb)",
+    ""
+   ],
+   [
+    "HANDSTAND PUSH UP",
+    ""
+   ],
+   [
+    "Then: 21-15-9 DEADLIFT (315/205lb)",
+    ""
+   ],
+   [
+    "HANDSTAND WALK 50ft",
+    ""
+   ],
+   [
+    "Scaled: DEADLIFT (135/95lb)",
+    ""
+   ],
+   [
+    "HAND RELEASE PUSH UP",
+    ""
+   ],
+   [
+    "Then: 21-15-9 DEADLIFT (185/135lb)",
+    ""
+   ],
+   [
+    "BEAR CRAWL",
+    ""
+   ]
+  ],
+  "src": "board",
+  "post": "2018-03-30 02:37",
+  "note": "왼쪽 붉은 잔글씨(1R=90 2R21=132 2R15=162 2R=180 +5lb M 3.5lb W)는 참고표라 제외. Scaled 오른쪽 열 원문 그대로 옮김.",
+  "board": "ig-boards/board-180319.jpg"
+ },
+ {
+  "id": "180316",
+  "label": "180316 (금)",
+  "format": "3Round for time of",
+  "cap": "",
+  "items": [
+   [
+    "50 Air squat",
+    ""
+   ],
+   [
+    "40 Jumping pull-ups",
+    ""
+   ],
+   [
+    "30 Ring push-ups",
+    ""
+   ],
+   [
+    "20 Knee-to-elbows",
+    ""
+   ]
+  ],
+  "src": "board",
+  "post": "2018-03-30 02:36",
+  "board": "ig-boards/board-180316.jpg"
+ },
+ {
+  "id": "180315",
+  "label": "180315 (목)",
+  "format": "5Round for time of",
+  "cap": "",
+  "items": [
+   [
+    "50 Double unders",
+    ""
+   ],
+   [
+    "25 Overhead squats (75/55)",
+    ""
+   ],
+   [
+    "25 Sumo deadlift high pulls (75/55lb)",
+    ""
+   ]
+  ],
+  "src": "board",
+  "post": "2018-03-30 02:35",
+  "board": "ig-boards/board-180315.jpg"
+ },
+ {
+  "id": "180314",
+  "label": "180314 (수)",
+  "format": "3Round for time of",
+  "cap": "",
+  "items": [
+   [
+    "30 Cal row",
+    ""
+   ],
+   [
+    "30 Box Jumps (24/20inch)",
+    ""
+   ],
+   [
+    "30 Wall-ball shots (20/14lb)",
+    ""
+   ]
+  ],
+  "src": "board",
+  "post": "2018-03-30 02:35",
+  "board": "ig-boards/board-180314.jpg"
+ },
+ {
+  "id": "180313",
+  "label": "180313 (화)",
+  "format": "3Round for time of",
+  "cap": "",
+  "items": [
+   [
+    "25 ab mat sit-ups",
+    ""
+   ],
+   [
+    "25 Strict handstand push-ups",
+    ""
+   ],
+   [
+    "25 ab mat hip extentions",
+    ""
+   ]
+  ],
+  "src": "board",
+  "post": "2018-03-30 02:34",
+  "board": "ig-boards/board-180313.jpg"
+ },
+ {
+  "id": "180312",
+  "label": "180312 (월)",
+  "format": "Workout 18.3 / 2Round for time of (Time Cap 14min)",
+  "cap": "",
+  "items": [
+   [
+    "100 Double unders",
+    ""
+   ],
+   [
+    "20 Overhead squats (115/80lb)",
+    ""
+   ],
+   [
+    "100 Double unders",
+    ""
+   ],
+   [
+    "12 Ring muscle-ups",
+    ""
+   ],
+   [
+    "100 Double unders",
+    ""
+   ],
+   [
+    "20 Dumbbell snatches (50/35lb)",
+    ""
+   ],
+   [
+    "100 Double unders",
+    ""
+   ],
+   [
+    "12 Bar muscle-ups",
+    ""
+   ],
+   [
+    "Scaled: single-unders / bar 45/35lb / dumbbell 35/20lb / muscleup set → pullup",
+    ""
+   ]
+  ],
+  "src": "board",
+  "post": "2018-03-30 02:34",
+  "note": "왼쪽 붉은 박스 Scaled 안내와 줄 옆 파란 표시(-1R2 · -1R4)는 보드에 적힌 그대로 참고로 기록.",
+  "board": "ig-boards/board-180312.jpg"
+ },
+ {
+  "id": "180309",
+  "label": "180309 (금)",
+  "format": "",
+  "cap": "",
+  "items": [
+   [
+    "Row 250m",
+    ""
+   ],
+   [
+    "-1min rest",
+    ""
+   ],
+   [
+    "Row 500m",
+    ""
+   ],
+   [
+    "-1min rest",
+    ""
+   ],
+   [
+    "Row 1000m",
+    ""
+   ],
+   [
+    "-1min rest",
+    ""
+   ],
+   [
+    "Row 500m",
+    ""
+   ],
+   [
+    "-1min rest",
+    ""
+   ],
+   [
+    "Row 250m",
+    ""
+   ],
+   [
+    "-1min rest",
+    ""
+   ]
+  ],
+  "src": "board",
+  "post": "2018-03-30 02:30",
+  "board": "ig-boards/board-180309.jpg"
+ },
+ {
+  "id": "180308",
+  "label": "180308 (목)",
+  "format": "Double Helen / 3Round for time of",
+  "cap": "",
+  "items": [
+   [
+    "800m Run",
+    ""
+   ],
+   [
+    "42 Kettlebell Swings (24/16kg)",
+    ""
+   ],
+   [
+    "24 Pull-ups",
+    ""
+   ]
+  ],
+  "src": "board",
+  "post": "2018-03-30 02:29",
+  "board": "ig-boards/board-180308.jpg"
+ },
+ {
+  "id": "180307",
+  "label": "180307 (수)",
+  "format": "10 Round for time of",
+  "cap": "",
+  "items": [
+   [
+    "1 Power snatch (185/125lb)",
+    ""
+   ],
+   [
+    "3 Overhead squats",
+    ""
+   ]
+  ],
+  "src": "board",
+  "post": "2018-03-30 02:29",
+  "board": "ig-boards/board-180307.jpg"
+ },
+ {
+  "id": "180306",
+  "label": "180306 (화)",
+  "format": "Amrap 9min",
+  "cap": "",
+  "items": [
+   [
+    "10 Sumo deadlift high pulls (95/65lb)",
+    ""
+   ],
+   [
+    "10 Push presses",
+    ""
+   ],
+   [
+    "10 Box Jumps (24/20inch)",
+    ""
+   ]
+  ],
+  "src": "board",
+  "post": "2018-03-30 02:28",
+  "board": "ig-boards/board-180306.jpg"
+ },
+ {
+  "id": "180305",
+  "label": "180305 (월)",
+  "format": "Workout 18.2 / For time of",
+  "cap": "",
+  "items": [
+   [
+    "1·2·3·4·5·6·7·8·9·10",
+    ""
+   ],
+   [
+    "Dumbbell squats (50/35lb)",
+    ""
+   ],
+   [
+    "Bar facing burpees",
+    ""
+   ],
+   [
+    "Workout 18.2a: 1rep max clean",
+    ""
+   ]
+  ],
+  "src": "board",
+  "post": "2018-03-30 02:25",
+  "note": "보드 오른쪽에 Workout 18.2a 1rep max clean 기록란(1R=2 … 10R=110)이 함께 있음 — 참고표 제외.",
+  "board": "ig-boards/board-180305.jpg"
+ },
+ {
+  "id": "180302",
+  "label": "180302 (금)",
+  "format": "For Time",
+  "cap": "",
+  "items": [
+   [
+    "400m Run",
+    ""
+   ],
+   [
+    "50 Air Squat",
+    ""
+   ],
+   [
+    "400m Run",
+    ""
+   ],
+   [
+    "50 Push-Up",
+    ""
+   ],
+   [
+    "400m Run",
+    ""
+   ],
+   [
+    "50 Sit-Up",
+    ""
+   ],
+   [
+    "400m Run",
+    ""
+   ],
+   [
+    "50 Back Extentions",
+    ""
+   ]
+  ],
+  "src": "board",
+  "post": "2018-03-30 02:23",
+  "board": "ig-boards/board-180302.jpg"
+ },
+ {
+  "id": "180228",
+  "label": "180228 (수)",
+  "format": "For Time Of",
+  "cap": "",
+  "items": [
+   [
+    "Row 3000m",
+    ""
+   ],
+   [
+    "150 Wall Ball Shot (20/14lb)",
+    ""
+   ],
+   [
+    "30 Muscle Up",
+    ""
+   ],
+   [
+    "(Free Rotate)",
+    ""
+   ]
+  ],
+  "src": "board",
+  "post": "2018-03-01 00:08",
+  "note": "괄호 안 제목(18.?)은 조명 반사로 판독 불가.",
+  "board": "ig-boards/board-180228.jpg"
+ },
+ {
+  "id": "180227",
+  "label": "180227 (화)",
+  "format": "For Time",
+  "cap": "",
+  "items": [
+   [
+    "21-15-9",
+    ""
+   ],
+   [
+    "Hand Stand Push Up",
+    ""
+   ],
+   [
+    "Ring Dips",
+    ""
+   ],
+   [
+    "Push-Ups",
+    ""
+   ],
+   [
+    "(Every Round 10 D.U)",
+    ""
+   ]
+  ],
+  "src": "board",
+  "post": "2018-03-01 00:06",
+  "board": "ig-boards/board-180227.jpg"
+ },
+ {
+  "id": "180226",
+  "label": "180226 (월)",
+  "format": "Complete as many as possible in 20min of",
+  "cap": "",
+  "items": [
+   [
+    "8 Toes to Bar",
+    ""
+   ],
+   [
+    "10 DB Hang Clean & Jerk (50/35lb)",
+    ""
+   ],
+   [
+    "14/12 Cal Row",
+    ""
+   ]
+  ],
+  "src": "board",
+  "post": "2018-03-01 00:06",
+  "note": "왼쪽 붉은 잔글씨 표(1R=32/30 … 13R=416/390)는 참고표라 제외.",
+  "board": "ig-boards/board-180226.jpg"
+ },
+ {
+  "id": "180223",
+  "label": "180223 (금)",
+  "format": "3Rounds for time of",
+  "cap": "",
+  "items": [
+   [
+    "500m Row",
+    ""
+   ],
+   [
+    "21 Burpees",
+    ""
+   ],
+   [
+    "400m Run",
+    ""
+   ]
+  ],
+  "src": "board",
+  "post": "2018-02-28 03:04",
+  "board": "ig-boards/board-180223.jpg"
+ },
+ {
+  "id": "180222",
+  "label": "180222 (목)",
+  "format": "Workout 17.5 / 10Rounds for time of",
+  "cap": "",
+  "items": [
+   [
+    "9 Thrusters (Rx'd 95/65lb / Scaled 65/45lb)",
+    ""
+   ],
+   [
+    "35 Double-unders (Scaled Single-unders)",
+    ""
+   ],
+   [
+    "Masters Rx'd 65/45lb / Scaled 45/35lb (Single-unders)",
+    ""
+   ]
+  ],
+  "src": "board",
+  "post": "2018-02-28 03:03",
+  "board": "ig-boards/board-180222.jpg"
+ },
+ {
+  "id": "180221",
+  "label": "180221 (수)",
+  "format": "Workout 17.3 / 8min (~12min 3R ~16min 3R ~20min 3R ~24min 3R)",
+  "cap": "",
+  "items": [
+   [
+    "Rx'd 95/65lb(2R) 135/95lb(3R) 155/105lb 175/115lb 195/125lb 215/135lb",
+    ""
+   ],
+   [
+    "Chest-to-bar 6 7 8 9 10 11",
+    ""
+   ],
+   [
+    "Squat snatch 6 5 4 3 2 1",
+    ""
+   ],
+   [
+    "Scaled 45/35(2R) 75/55(3R) 95/65 115/75 135/95 155/105",
+    ""
+   ],
+   [
+    "Jumping pull-up 6 7 8 9 10 11",
+    ""
+   ],
+   [
+    "Squat snatch 6 5 4 3 2 1",
+    ""
+   ]
+  ],
+  "src": "board",
+  "post": "2018-02-22 14:09",
+  "note": "표 사이 붉은 잔글씨(30reps 48 60 … 216reps)는 참고표라 제외.",
+  "board": "ig-boards/board-180221.jpg"
+ },
+ {
+  "id": "180220",
+  "label": "180220 (화)",
+  "format": "Workout 17.2 / Amrap 12min",
+  "cap": "",
+  "items": [
+   [
+    "Rx'd: 16 Step lunges (50/35lb) 2Round",
+    ""
+   ],
+   [
+    "16 Toes-to-bars",
+    ""
+   ],
+   [
+    "8 Power cleans",
+    ""
+   ],
+   [
+    "Then: 16 Step lunges (50/35lb) 2Round",
+    ""
+   ],
+   [
+    "16 Bar muscle-ups",
+    ""
+   ],
+   [
+    "8 Power cleans",
+    ""
+   ],
+   [
+    "Scaled: 16 Step lunges (35/20lb) 2Round",
+    ""
+   ],
+   [
+    "16 Hanging knee raises",
+    ""
+   ],
+   [
+    "8 Power cleans",
+    ""
+   ],
+   [
+    "Then: 16 Step lunges (35/20lb) 2Round",
+    ""
+   ],
+   [
+    "16 Chin-over-bar pull-ups",
+    ""
+   ],
+   [
+    "8 Power cleans",
+    ""
+   ]
+  ],
+  "src": "board",
+  "post": "2018-02-21 13:42",
+  "note": "위쪽 붉은/파란 잔글씨 표(1R=40 2R=80 …)는 참고표라 제외.",
+  "board": "ig-boards/board-180220.jpg"
+ },
+ {
+  "id": "180219",
+  "label": "180219 (월)",
+  "format": "Workout 17.1 Variations / For time of (time cap 20min)",
+  "cap": "",
+  "items": [
+   [
+    "10-20-30-40-50",
+    ""
+   ],
+   [
+    "Dumbbell Snatch (Rx'd 50/35lb / Scaled 35/20lb)",
+    ""
+   ],
+   [
+    "15-15-15-15-15",
+    ""
+   ],
+   [
+    "Burpee box jump-over (Rx'd 24/20inch / Scaled 20inch box step ups)",
+    ""
+   ],
+   [
+    "Masters: 35/20lb · 20/10lb / 24/20inch box step ups ok · 20inch",
+    ""
+   ]
+  ],
+  "src": "board",
+  "post": "2018-02-21 13:41",
+  "note": "Masters 열 원문 그대로 참고로 함께 기록.",
+  "board": "ig-boards/board-180219.jpg"
+ },
+ {
+  "id": "180214",
+  "label": "180214 (수)",
+  "format": "Workout 16.4 Variations / Amrap 13min",
+  "cap": "",
+  "items": [
+   [
+    "55 Deadlifts (Rx'd 225/155lb / Scaled 135/95lb)",
+    ""
+   ],
+   [
+    "55 Wall-ball shots (Rx'd 20/14lb 10ft 9ft / Scaled 20/10lb 9ft 9ft)",
+    ""
+   ],
+   [
+    "55 Cal row",
+    ""
+   ],
+   [
+    "55 Handstand push-ups (Scaled Hand release push-ups)",
+    ""
+   ],
+   [
+    "Masters: Deadlifts 185/125 · 125/95 / Wall-ball 20/10 9ft / push-press 95/65 · 65/45",
+    ""
+   ]
+  ],
+  "src": "board",
+  "post": "2018-02-15 15:42",
+  "note": "줄 옆 작은 숫자(110·165·220·)와 Masters 열은 원문 그대로 참고로 annotate.",
+  "board": "ig-boards/board-180214.jpg"
+ },
+ {
+  "id": "180213",
+  "label": "180213 (화)",
+  "format": "Workout 16.3 Variations / Amrap 7min",
+  "cap": "",
+  "items": [
+   [
+    "Rx'd (95/55lb) 10 Power snatches",
+    ""
+   ],
+   [
+    "3 Bar muscle-ups",
+    ""
+   ],
+   [
+    "Scaled (45/35lb) 10 Power snatches",
+    ""
+   ],
+   [
+    "6 Jumping chest-to-bar pull-ups",
+    ""
+   ]
+  ],
+  "src": "board",
+  "post": "2018-02-15 15:42",
+  "note": "왼쪽 붉은 잔글씨 표(1R=13/15 … 10R=130/150)는 참고표라 제외.",
+  "board": "ig-boards/board-180213.jpg"
+ },
+ {
+  "id": "180212",
+  "label": "180212 (월)",
+  "format": "Workout 16.1 Variations / Amrap 20min",
+  "cap": "",
+  "items": [
+   [
+    "Rx'd (95/65lb): 25ft. Overhead Walking lunge",
+    ""
+   ],
+   [
+    "8 Burpees",
+    ""
+   ],
+   [
+    "25ft. Overhead Walking lunge",
+    ""
+   ],
+   [
+    "8 Chest-to-bar pull-ups",
+    ""
+   ],
+   [
+    "Scaled (45/35lb): 25ft. Front rack Walking lunge",
+    ""
+   ],
+   [
+    "8 Burpees",
+    ""
+   ],
+   [
+    "25ft. Front rack Walking lunge",
+    ""
+   ],
+   [
+    "8 Jumping chin-over-bar pullups",
+    ""
+   ]
+  ],
+  "src": "board",
+  "post": "2018-02-13 01:17",
+  "note": "왼쪽 붉은 잔글씨 표(1R=30 … 19R=416)는 참고표라 제외.",
+  "board": "ig-boards/board-180212.jpg"
+ },
+ {
+  "id": "180209",
+  "label": "180209 (금)",
+  "format": "Workout 15.5 Variation / 27-21-15-9 For Time Of",
+  "cap": "",
+  "items": [
+   [
+    "Row (Calories)",
+    ""
+   ],
+   [
+    "Thruster (95/65lb)",
+    ""
+   ],
+   [
+    "Scaled: 27-21-15-9 Row (Calories)",
+    ""
+   ],
+   [
+    "Thruster (65/45lb)",
+    ""
+   ]
+  ],
+  "src": "board",
+  "post": "2018-02-09 23:16",
+  "note": "Scaled 열 원문 그대로 옮김.",
+  "board": "ig-boards/board-180209.jpg"
+ },
+ {
+  "id": "180208",
+  "label": "180208 (목)",
+  "format": "Workout 15.4 Verio / AMRAP in 8min",
+  "cap": "",
+  "items": [
+   [
+    "HSPU 3·6·9·12·15·18....",
+    ""
+   ],
+   [
+    "Clean 3·3·3·6·6·6·9... (185/125lb)",
+    ""
+   ],
+   [
+    "Scaled: AMRAP 8min 10 Push-Press (95/65lb)",
+    ""
+   ],
+   [
+    "10 Cleans (115/75lb)",
+    ""
+   ]
+  ],
+  "src": "board",
+  "post": "2018-02-09 23:15",
+  "note": "왼쪽 붉은 잔글씨 표(1R 3/3/… 등)는 참고표라 제외. Scaled 열 원문 그대로 옮김.",
+  "board": "ig-boards/board-180208.jpg"
+ },
+ {
+  "id": "180207",
+  "label": "180207 (수)",
+  "format": "CROSSFIT GAME OPEN 18.3 / AMRAP 14min",
+  "cap": "",
+  "items": [
+   [
+    "7 Muscle-Up",
+    ""
+   ],
+   [
+    "50 Wall Ball Shot (20/14lb)",
+    ""
+   ],
+   [
+    "100 Double Under",
+    ""
+   ],
+   [
+    "(Men 9ft, Women 9ft)",
+    ""
+   ],
+   [
+    "Scaled: AMRAP 14min 50 Wall Ball Shot (20/10lb)",
+    ""
+   ],
+   [
+    "200 Single Under",
+    ""
+   ],
+   [
+    "(Men 9ft, Women 9ft)",
+    ""
+   ]
+  ],
+  "src": "board",
+  "post": "2018-02-09 23:15",
+  "note": "왼쪽 붉은 잔글씨(1R=157/290 … 4R=628/1000)는 참고표라 제외. Scaled 열 원문 그대로 옮김.",
+  "board": "ig-boards/board-180207.jpg"
+ },
+ {
+  "id": "180206",
+  "label": "180206 (화)",
+  "format": "Crossfit Game Open / From 0:00-3:00 (2 Round)",
+  "cap": "",
+  "items": [
+   [
+    "10 Overhead Squat (95/65lb)",
+    ""
+   ],
+   [
+    "10 Chest to Bar",
+    ""
+   ],
+   [
+    "From 3:00-6:00 (2 Round)",
+    ""
+   ],
+   [
+    "12 Overhead Squat",
+    ""
+   ],
+   [
+    "12 Chest to Bar",
+    ""
+   ],
+   [
+    "Scaled: From 0:00-3:00 (2 Round) 10 Overhead Squat (65/45lb)",
+    ""
+   ],
+   [
+    "10 Chin-Over-bar pull-Ups",
+    ""
+   ],
+   [
+    "Scaled: From 3:00-6:00 (2 Round) 12 Overhead Squat",
+    ""
+   ],
+   [
+    "12 Chin-Over-bar pull-Ups",
+    ""
+   ]
+  ],
+  "src": "board",
+  "post": "2018-02-07 16:43",
+  "note": "왼쪽 붉은 잔글씨(1R=40/24 … 5R=280/208)는 참고표라 제외. Scaled 오른쪽 열은 원문 그대로 옮김.",
+  "board": "ig-boards/board-180206.jpg"
+ },
+ {
+  "id": "180205",
+  "label": "180205 (월)",
+  "format": "\"Crossfit Open Game\" / Complete as many rounds & reps as possible in 9 min of.",
+  "cap": "",
+  "items": [
+   [
+    "15 Toes to Bars",
+    ""
+   ],
+   [
+    "10 Deadlifts (115/75lb)",
+    ""
+   ],
+   [
+    "5 Snatches (115/75lb)",
+    ""
+   ],
+   [
+    "Scaled (hanging knee raises (85/55lb) (85/55lb))",
+    ""
+   ]
+  ],
+  "src": "board",
+  "post": "2018-02-07 16:43",
+  "note": "파란 글씨 Scaled 열(행잉 니레이즈·85/55lb)도 원문 그대로 옮김.",
+  "board": "ig-boards/board-180205.jpg"
+ },
+ {
+  "id": "180202",
+  "label": "180202 (금)",
+  "format": "4Round For time of",
+  "cap": "",
+  "items": [
+   [
+    "400m Run",
+    ""
+   ],
+   [
+    "30 Kettlebell Swings (32/24kg)",
+    ""
+   ],
+   [
+    "20 Box Jumps (30/24inch)",
+    ""
+   ]
+  ],
+  "src": "board",
+  "post": "2018-02-02 22:30",
+  "board": "ig-boards/board-180202.jpg"
+ },
+ {
+  "id": "180201",
+  "label": "180201 (목)",
+  "format": "Marston / Amrap 20min",
+  "cap": "",
+  "items": [
+   [
+    "1 Deadlift (405/275lb)",
+    ""
+   ],
+   [
+    "10 Toes-to-bars",
+    ""
+   ],
+   [
+    "15 Bar-facing burpees",
+    ""
+   ]
+  ],
+  "src": "board",
+  "post": "2018-02-02 15:45",
+  "board": "ig-boards/board-180201.jpg"
+ },
+ {
+  "id": "180131",
+  "label": "180131 (수)",
+  "format": "For time of",
+  "cap": "",
+  "items": [
+   [
+    "21-15-9 reps",
+    ""
+   ],
+   [
+    "Cal row",
+    ""
+   ],
+   [
+    "Strict handstand push-ups",
+    ""
+   ],
+   [
+    "Strict ring dips",
+    ""
+   ]
+  ],
+  "src": "board",
+  "post": "2018-02-01 05:38",
+  "note": "래더 옆 파란 잔글씨 15-12-9reps(+9)는 스케일 표기.",
+  "board": "ig-boards/board-180131.jpg"
+ },
+ {
+  "id": "180130",
+  "label": "180130 (화)",
+  "format": "Amrap",
+  "cap": "",
+  "items": [
+   [
+    "10 Chest-to-bar pull-ups",
+    ""
+   ],
+   [
+    "15 Push-ups",
+    ""
+   ],
+   [
+    "20 Single-leg squats. alternating",
+    ""
+   ],
+   [
+    "*every 3rounds, 30 double unders",
+    ""
+   ]
+  ],
+  "src": "board",
+  "post": "2018-01-30 22:59",
+  "note": "Amrap 시간(분)은 조명 반사로 판독 불가.",
+  "board": "ig-boards/board-180130.jpg"
+ },
+ {
+  "id": "180129",
+  "label": "180129 (월)",
+  "format": "For time of",
+  "cap": "",
+  "items": [
+   [
+    "21-15-9 reps",
+    ""
+   ],
+   [
+    "Snatches (115/75lb)",
+    ""
+   ],
+   [
+    "Box jumps (24/20inch)",
+    ""
+   ]
+  ],
+  "src": "board",
+  "post": "2018-01-30 12:05",
+  "board": "ig-boards/board-180129.jpg"
+ },
+ {
+  "id": "180126",
+  "label": "180126 (금)",
+  "format": "4Round for time of",
+  "cap": "",
+  "items": [
+   [
+    "400m run",
+    ""
+   ],
+   [
+    "30 push-presses (65/45lb)",
+    ""
+   ],
+   [
+    "20 Jumping chest-to-bar pull-ups",
+    ""
+   ]
+  ],
+  "src": "board",
+  "post": "2018-01-30 12:04",
+  "board": "ig-boards/board-180126.jpg"
+ },
+ {
+  "id": "180125",
+  "label": "180125 (목)",
+  "format": "Amrap 10min",
+  "cap": "",
+  "items": [
+   [
+    "5 Power snatches (95/65lb)",
+    ""
+   ],
+   [
+    "10 Overhead step lunges",
+    ""
+   ],
+   [
+    "1 Rope climb",
+    ""
+   ]
+  ],
+  "src": "board",
+  "post": "2018-01-30 12:04",
+  "board": "ig-boards/board-180125.jpg"
+ },
+ {
+  "id": "180124",
+  "label": "180124 (수)",
+  "format": "For time / 3 Rounds",
+  "cap": "",
+  "items": [
+   [
+    "9 Hang squat cleans (165/115lb)",
+    ""
+   ],
+   [
+    "27 Ring dips",
+    ""
+   ],
+   [
+    "27 Pull-ups",
+    ""
+   ]
+  ],
+  "src": "board",
+  "post": "2018-01-30 12:04",
+  "board": "ig-boards/board-180124.jpg"
+ },
+ {
+  "id": "180123",
+  "label": "180123 (화)",
+  "format": "For time of",
+  "cap": "",
+  "items": [
+   [
+    "21-15-9",
+    ""
+   ],
+   [
+    "Toes-to-bars",
+    ""
+   ],
+   [
+    "Wall-ball shots (20/14lb)",
+    ""
+   ],
+   [
+    "Thrusters (75/55lb)",
+    ""
+   ]
+  ],
+  "src": "board",
+  "post": "2018-01-30 12:03",
+  "board": "ig-boards/board-180123.jpg"
+ },
+ {
+  "id": "180122",
+  "label": "180122 (월)",
+  "format": "\"18. Zero\" / For time of",
+  "cap": "",
+  "items": [
+   [
+    "21-15-9",
+    ""
+   ],
+   [
+    "DB snatch (50/35lb)",
+    ""
+   ],
+   [
+    "Burpee. Jumping over the DB",
+    ""
+   ]
+  ],
+  "src": "board",
+  "post": "2018-01-30 12:03",
+  "board": "ig-boards/board-180122.jpg"
+ },
+ {
+  "id": "180119",
+  "label": "180119 (금)",
+  "format": "4Rounds",
+  "cap": "",
+  "items": [
+   [
+    "500m Row",
+    ""
+   ],
+   [
+    "25reps Sumodeadlift High Pull (75/55lb)",
+    ""
+   ],
+   [
+    "25reps Push Press",
+    ""
+   ]
+  ],
+  "src": "board",
+  "post": "2018-01-20 00:40",
+  "board": "ig-boards/board-180119.jpg"
+ },
+ {
+  "id": "180118",
+  "label": "180118 (목)",
+  "format": "AMRAP 12min",
+  "cap": "",
+  "items": [
+   [
+    "9 DB Deadlift (50/35lb)",
+    ""
+   ],
+   [
+    "6 Burpees",
+    ""
+   ],
+   [
+    "3 DB Power Clean (50/35lb)",
+    ""
+   ]
+  ],
+  "src": "board",
+  "post": "2018-01-19 13:33",
+  "board": "ig-boards/board-180118.jpg"
+ },
+ {
+  "id": "180117",
+  "label": "180117 (수)",
+  "format": "21-15-9 reps For Time Of",
+  "cap": "",
+  "items": [
+   [
+    "Dumbbell Snatches (50/35lb)",
+    ""
+   ],
+   [
+    "Ring Dips",
+    ""
+   ]
+  ],
+  "src": "board",
+  "post": "2018-01-19 13:32",
+  "board": "ig-boards/board-180117.jpg"
+ },
+ {
+  "id": "180116",
+  "label": "180116 (화)",
+  "format": "For Time",
+  "cap": "",
+  "items": [
+   [
+    "60 Sit-Up",
+    ""
+   ],
+   [
+    "50 Toes to Bars",
+    ""
+   ],
+   [
+    "40 GHD Sit-Ups",
+    ""
+   ],
+   [
+    "30 Pull-Ups",
+    ""
+   ],
+   [
+    "20 Strict Pull-Ups",
+    ""
+   ],
+   [
+    "10 Bar Muscle-Ups",
+    ""
+   ]
+  ],
+  "src": "board",
+  "post": "2018-01-19 13:32",
+  "board": "ig-boards/board-180116.jpg"
+ },
+ {
+  "id": "180115",
+  "label": "180115 (월)",
+  "format": "27-21-15 reps For Time Of",
+  "cap": "",
+  "items": [
+   [
+    "Back Squat (165/115lb)",
+    ""
+   ],
+   [
+    "Hand Stand Push Up",
+    ""
+   ]
+  ],
+  "src": "board",
+  "post": "2018-01-19 13:31",
+  "board": "ig-boards/board-180115.jpg"
+ },
+ {
+  "id": "180112",
+  "label": "180112 (금)",
+  "format": "Amrap 20min",
+  "cap": "",
+  "items": [
+   [
+    "30 step Walking lunges",
+    ""
+   ],
+   [
+    "20 cal row",
+    ""
+   ],
+   [
+    "10 GHD sit-ups",
+    ""
+   ]
+  ],
+  "src": "board",
+  "post": "2018-01-19 13:31",
+  "board": "ig-boards/board-180112.jpg"
+ },
+ {
+  "id": "180111",
+  "label": "180111 (목)",
+  "format": "Amrap 15min",
+  "cap": "",
+  "items": [
+   [
+    "12 Deadlift (115/75lb)",
+    ""
+   ],
+   [
+    "10 Box Jumps (24/20inch)",
+    ""
+   ],
+   [
+    "8 Push presses (115/75lb)",
+    ""
+   ]
+  ],
+  "src": "board",
+  "post": "2018-01-19 13:31",
+  "board": "ig-boards/board-180111.jpg"
+ },
+ {
+  "id": "180110",
+  "label": "180110 (수)",
+  "format": "Amrap 15min",
+  "cap": "",
+  "items": [
+   [
+    "55 Double-unders",
+    ""
+   ],
+   [
+    "15 Ring dips",
+    ""
+   ],
+   [
+    "5 Hang squat cleans (155/105lb)",
+    ""
+   ]
+  ],
+  "src": "board",
+  "post": "2018-01-19 13:30",
+  "board": "ig-boards/board-180110.jpg"
+ },
+ {
+  "id": "180109",
+  "label": "180109 (화)",
+  "format": "Mary / Amrap 20min",
+  "cap": "",
+  "items": [
+   [
+    "5 Handstand push-ups",
+    ""
+   ],
+   [
+    "10 One legged squats. alternating",
+    ""
+   ],
+   [
+    "15 Pull-ups",
+    ""
+   ]
+  ],
+  "src": "board",
+  "post": "2018-01-19 13:30",
+  "board": "ig-boards/board-180109.jpg"
+ },
+ {
+  "id": "180108",
+  "label": "180108 (월)",
+  "format": "Amrap 15min",
+  "cap": "",
+  "items": [
+   [
+    "10 Power snatch (95/65lb)",
+    ""
+   ],
+   [
+    "10 Overhead squat (95/65lb)",
+    ""
+   ],
+   [
+    "5 Burpees. Jumping over the barbell",
+    ""
+   ]
+  ],
+  "src": "board",
+  "post": "2018-01-19 13:29",
+  "board": "ig-boards/board-180108.jpg"
+ },
+ {
+  "id": "180105",
+  "label": "180105 (금)",
+  "format": "Kelly / 5Round For time of",
+  "cap": "",
+  "items": [
+   [
+    "400m run",
+    ""
+   ],
+   [
+    "30 box jumps (24/20inch)",
+    ""
+   ],
+   [
+    "30 wall ball shots (20/14lb)",
+    ""
+   ]
+  ],
+  "src": "board",
+  "post": "2018-01-19 13:28",
+  "board": "ig-boards/board-180105.jpg"
+ },
+ {
+  "id": "180104",
+  "label": "180104 (목)",
+  "format": "Grace / For time of",
+  "cap": "",
+  "items": [
+   [
+    "30 Clean & Jerks (135/95lb)",
+    ""
+   ]
+  ],
+  "src": "board",
+  "post": "2018-01-19 13:28",
+  "board": "ig-boards/board-180104.jpg"
+ },
+ {
+  "id": "180103",
+  "label": "180103 (수)",
+  "format": "Cindy / Amrap 20min",
+  "cap": "",
+  "items": [
+   [
+    "5 Pull ups",
+    ""
+   ],
+   [
+    "10 Push ups",
+    ""
+   ],
+   [
+    "15 Squats",
+    ""
+   ]
+  ],
+  "src": "board",
+  "post": "2018-01-19 13:27",
+  "board": "ig-boards/board-180103.jpg"
+ },
+ {
+  "id": "180102",
+  "label": "180102 (화)",
+  "format": "Fran / For time of",
+  "cap": "",
+  "items": [
+   [
+    "21-15-9",
+    ""
+   ],
+   [
+    "Thruster (95/65lb)",
+    ""
+   ],
+   [
+    "pull-ups",
+    ""
+   ]
+  ],
+  "src": "board",
+  "post": "2018-01-19 13:26",
+  "board": "ig-boards/board-180102.jpg"
+ },
+ {
+  "id": "171229",
+  "label": "171229 (금)",
+  "format": "4round for time of",
+  "cap": "",
+  "items": [
+   [
+    "400m run",
+    ""
+   ],
+   [
+    "21 kettlebell swings (24/16kg)",
+    ""
+   ],
+   [
+    "12 pull-ups",
+    ""
+   ]
+  ],
+  "src": "board",
+  "post": "2018-01-19 13:25",
+  "board": "ig-boards/board-171229.jpg"
+ },
+ {
+  "id": "171228",
+  "label": "171228 (목)",
+  "format": "For time of",
+  "cap": "",
+  "items": [
+   [
+    "10 Shoulder press (105/70lb)",
+    ""
+   ],
+   [
+    "15 Overhead squat",
+    ""
+   ],
+   [
+    "20 Push press",
+    ""
+   ],
+   [
+    "25 Front squat",
+    ""
+   ],
+   [
+    "30 Push Jerk",
+    ""
+   ],
+   [
+    "35 Back Squat",
+    ""
+   ],
+   [
+    "(bar drop, box jump (7reps))",
+    ""
+   ]
+  ],
+  "src": "board",
+  "post": "2018-01-19 13:25",
+  "board": "ig-boards/board-171228.jpg"
+ },
+ {
+  "id": "171227",
+  "label": "171227 (수)",
+  "format": "For time of",
+  "cap": "",
+  "items": [
+   [
+    "27-21-15-9",
+    ""
+   ],
+   [
+    "Cal row",
+    ""
+   ],
+   [
+    "Power clean (95/65lb)",
+    ""
+   ]
+  ],
+  "src": "board",
+  "post": "2018-01-19 13:24",
+  "board": "ig-boards/board-171227.jpg"
+ },
+ {
+  "id": "171226",
+  "label": "171226 (화)",
+  "format": "Team Of 2 For time",
+  "cap": "",
+  "items": [
+   [
+    "200 Double Unders (50 rotate)",
+    ""
+   ],
+   [
+    "80 toes to Bar (10 rotate)",
+    ""
+   ],
+   [
+    "80 Hang Power Snatches (10 rotate) (95/65lb)",
+    ""
+   ],
+   [
+    "200 Double Unders",
+    ""
+   ]
+  ],
+  "src": "board",
+  "post": "2018-01-19 13:23",
+  "board": "ig-boards/board-171226.jpg"
+ },
+ {
+  "id": "171222",
+  "label": "171222 (금)",
+  "format": "3round for time of",
+  "cap": "",
+  "items": [
+   [
+    "400m run",
+    ""
+   ],
+   [
+    "25 DB box step (20inch / 45/30lb)",
+    ""
+   ],
+   [
+    "40 double unders",
+    ""
+   ]
+  ],
+  "src": "board",
+  "post": "2018-01-19 13:23",
+  "board": "ig-boards/board-171222.jpg"
+ },
+ {
+  "id": "171221",
+  "label": "171221 (목)",
+  "format": "Amrap 15min",
+  "cap": "",
+  "items": [
+   [
+    "8 step overhead lunge (135/95lb)",
+    ""
+   ],
+   [
+    "8 burpees",
+    ""
+   ],
+   [
+    "8 step overhead lunge",
+    ""
+   ],
+   [
+    "8 toes-to-bar",
+    ""
+   ]
+  ],
+  "src": "board",
+  "post": "2018-01-19 13:22",
+  "board": "ig-boards/board-171221.jpg"
+ },
+ {
+  "id": "171220",
+  "label": "171220 (수)",
+  "format": "4Round for time of",
+  "cap": "",
+  "items": [
+   [
+    "12 Hang power cleans (155/105lb)",
+    ""
+   ],
+   [
+    "15 Strict handstand push-ups",
+    ""
+   ]
+  ],
+  "src": "board",
+  "post": "2018-01-19 13:22",
+  "board": "ig-boards/board-171220.jpg"
+ },
+ {
+  "id": "171219",
+  "label": "171219 (화)",
+  "format": "5Round for time of",
+  "cap": "",
+  "items": [
+   [
+    "20 Pull-ups",
+    ""
+   ],
+   [
+    "20 Push-ups",
+    ""
+   ],
+   [
+    "20 Sit-ups",
+    ""
+   ],
+   [
+    "20 squats",
+    ""
+   ]
+  ],
+  "src": "board",
+  "post": "2018-01-19 13:22",
+  "board": "ig-boards/board-171219.jpg"
+ },
+ {
+  "id": "171218",
+  "label": "171218 (월)",
+  "format": "4Round for time of",
+  "cap": "",
+  "items": [
+   [
+    "500m row",
+    ""
+   ],
+   [
+    "10 Overhead squats (155/105lb)",
+    ""
+   ]
+  ],
+  "src": "board",
+  "post": "2018-01-19 13:21",
+  "board": "ig-boards/board-171218.jpg"
+ },
+ {
+  "id": "171215",
+  "label": "171215 (금)",
+  "format": "",
+  "cap": "",
+  "items": [
+   [
+    "5km row",
+    ""
+   ]
+  ],
+  "src": "board",
+  "post": "2018-01-19 13:21",
+  "note": "시트에는 날짜와 동작만 적혀 있음.",
+  "board": "ig-boards/board-171215.jpg"
+ },
+ {
+  "id": "171214",
+  "label": "171214 (목)",
+  "format": "AMRAP 10min",
+  "cap": "",
+  "items": [
+   [
+    "3, 6, 9, 12, 15, 18, 21 ... reps",
+    ""
+   ],
+   [
+    "Burpee box jump-over (24/20inch)",
+    ""
+   ],
+   [
+    "Deadlift (225/155lb)",
+    ""
+   ]
+  ],
+  "src": "board",
+  "post": "2018-01-19 13:20",
+  "note": "래더 아래 붉은 잔글씨 숫자(6·18·36·60·90·126·168)는 참고표라 제외.",
+  "board": "ig-boards/board-171214.jpg"
+ },
+ {
+  "id": "171213",
+  "label": "171213 (수)",
+  "format": "\"Jackie\" / For time of",
+  "cap": "",
+  "items": [
+   [
+    "1000m row",
+    ""
+   ],
+   [
+    "50 thrusters (45/35lb)",
+    ""
+   ],
+   [
+    "30 pull-ups",
+    ""
+   ]
+  ],
+  "src": "board",
+  "post": "2018-01-19 13:20",
+  "board": "ig-boards/board-171213.jpg"
+ },
+ {
+  "id": "171212",
+  "label": "171212 (화)",
+  "format": "For time of",
+  "cap": "",
+  "items": [
+   [
+    "21-15-9",
+    ""
+   ],
+   [
+    "Strict Handstand push-ups",
+    ""
+   ],
+   [
+    "Strict Ring dips",
+    ""
+   ],
+   [
+    "Strict push-ups",
+    ""
+   ],
+   [
+    "(every round 50 Double unders)",
+    ""
+   ]
+  ],
+  "src": "board",
+  "post": "2018-01-19 13:20",
+  "note": "괄호 안 더블언더 횟수는 50으로 보임(흐림).",
+  "board": "ig-boards/board-171212.jpg"
+ },
+ {
+  "id": "171211",
+  "label": "171211 (월)",
+  "format": "For time of",
+  "cap": "",
+  "items": [
+   [
+    "21-18-15-12-9-6-3",
+    ""
+   ],
+   [
+    "Overhead squats (95/65lb)",
+    ""
+   ],
+   [
+    "Toes-to-bar",
+    ""
+   ]
+  ],
+  "src": "board",
+  "post": "2018-01-19 13:19",
+  "board": "ig-boards/board-171211.jpg"
+ },
+ {
+  "id": "171208",
+  "label": "171208 (금)",
+  "format": "For Time Of",
+  "cap": "",
+  "items": [
+   [
+    "400m Run",
+    ""
+   ],
+   [
+    "33 Push Press (115/75lb)",
+    ""
+   ],
+   [
+    "400m Run",
+    ""
+   ],
+   [
+    "33 Back Squat (155/105lb)",
+    ""
+   ],
+   [
+    "400m Run",
+    ""
+   ],
+   [
+    "33 Deadlift (185/135lb)",
+    ""
+   ],
+   [
+    "400m Run",
+    ""
+   ]
+  ],
+  "src": "board",
+  "post": "2018-01-19 13:19",
+  "board": "ig-boards/board-171208.jpg"
+ },
+ {
+  "id": "171207",
+  "label": "171207 (목)",
+  "format": "For Time",
+  "cap": "",
+  "items": [
+   [
+    "10-9-8-7-6-5-4-3-2-1",
+    ""
+   ],
+   [
+    "Clean & Jerk (135/95lb)",
+    ""
+   ],
+   [
+    "Bar Facing Burpees",
+    ""
+   ]
+  ],
+  "src": "board",
+  "post": "2018-01-19 13:18",
+  "note": "래더 아래 붉은 잔글씨 숫자(20·38·54·68·120·140)는 참고표라 제외.",
+  "board": "ig-boards/board-171207.jpg"
+ },
+ {
+  "id": "171206",
+  "label": "171206 (수)",
+  "format": "4Rounds For Time",
+  "cap": "",
+  "items": [
+   [
+    "21 Cal Row",
+    ""
+   ],
+   [
+    "18 Wall Ball Shot",
+    ""
+   ],
+   [
+    "15 Toes to Bar",
+    ""
+   ]
+  ],
+  "src": "board",
+  "post": "2018-01-19 13:18",
+  "board": "ig-boards/board-171206.jpg"
+ },
+ {
+  "id": "171205",
+  "label": "171205 (화)",
+  "format": "Complete as many rounds as possible in 20 minute of",
+  "cap": "",
+  "items": [
+   [
+    "10 Power Snatches 50/35lb dumbbell",
+    ""
+   ],
+   [
+    "10 Hand Stand Push Up",
+    ""
+   ],
+   [
+    "10 Turkish get-ups 50/35lb dumbbell",
+    ""
+   ]
+  ],
+  "src": "board",
+  "post": "2018-01-19 13:17",
+  "board": "ig-boards/board-171205.jpg"
+ },
+ {
+  "id": "171204",
+  "label": "171204 (월)",
+  "format": "Complete as many rounds as possible in 15 minutes of",
+  "cap": "",
+  "items": [
+   [
+    "25 Pull-Up",
+    ""
+   ],
+   [
+    "50 Cal Row",
+    ""
+   ],
+   [
+    "100 Overhead Squat (45/35lb)",
+    ""
+   ],
+   [
+    "50 Box Jump (24\"/20inch)",
+    ""
+   ],
+   [
+    "25 Pull-Ups",
+    ""
+   ]
+  ],
+  "src": "board",
+  "post": "2018-01-19 13:16",
+  "note": "동작 옆 붉은 잔글씨(175-·225-)는 WOD 참고 수치로 보여 제외.",
+  "board": "ig-boards/board-171204.jpg"
  }
 ];
