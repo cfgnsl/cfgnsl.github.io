@@ -57,6 +57,12 @@
 - 주차와 샤워는 되나요? 갑신빌딩 내 주차가 가능하고 박스 안에 개별 샤워실이 있습니다.
 - 등록 상담은 어떻게 하나요? 전화 02-501-0660 또는 인스타그램 @cfgnsl DM, 운영시간 중 방문 상담이 가능합니다.
 
+## 주제별 안내 페이지
+
+- 드랍인 안내: https://cfgnsl.github.io/drop-in/
+- 초보자 안내: https://cfgnsl.github.io/beginner/
+- 시간표·요금 안내: https://cfgnsl.github.io/schedule/
+
 ## 홈페이지 주요 섹션
 
 - 정규 수업 소개: https://cfgnsl.github.io/#class

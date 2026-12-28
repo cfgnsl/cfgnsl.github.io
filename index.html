@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-  <title>CFGN TRAINING 선릉점</title>
+  <title>CFGN TRAINING 선릉점 | 선릉역 크로스핏·드랍인·WOD</title>
   <meta name="theme-color" content="#0b0c10" />
   <meta name="naver-site-verification" content="56105e0b1a0c856c86ac1cd92ed3b66b73aa271b" />
   <link rel="icon" type="image/png" sizes="64x64" href="/favicon.png" />
@@ -460,6 +460,23 @@
       font-size: 0.88rem;
       color: var(--text-muted);
       line-height: 1.55;
+    }
+
+    .card-link {
+      display: block;
+      transition: border-color 0.15s ease, background 0.15s ease;
+    }
+
+    .card-link:hover {
+      border-color: var(--border-lime);
+      background: var(--bg-card-hover);
+    }
+
+    .card-more {
+      margin-top: 10px;
+      font-size: 0.8rem;
+      font-weight: 700;
+      color: var(--lime);
     }
 
     /* Today's WOD */
@@ -1726,6 +1743,35 @@
           <a class="chip-link" href="https://place.map.kakao.com/23349139" target="_blank" rel="noopener">카카오맵</a>
         </div>
       </div>
+    </div>
+  </section>
+
+  <!-- Guide Pages (SEO Internal Links) -->
+  <section class="section" id="guide">
+    <div class="sec-head">
+      <div class="sec-eyebrow">MORE INFORMATION</div>
+      <h2 class="sec-title">선릉역 크로스핏 안내</h2>
+      <p class="sec-desc">드랍인·초보자·시간표·요금을 주제별로 정리한 안내 페이지입니다.</p>
+    </div>
+    <div class="grid-3">
+      <a href="/drop-in/" class="card card-link">
+        <div class="card-num">DROP-IN</div>
+        <h3>드랍인 안내</h3>
+        <p>타 박스 회원 1일 방문 30,000원, 예약 없이 상시 가능합니다.</p>
+        <div class="card-more">드랍인 안내 보기 →</div>
+      </a>
+      <a href="/beginner/" class="card card-link">
+        <div class="card-num">BEGINNER</div>
+        <h3>초보자 안내</h3>
+        <p>크로스핏이 처음이어도 괜찮습니다. 스케일링과 자주 묻는 질문을 확인하세요.</p>
+        <div class="card-more">초보자 안내 보기 →</div>
+      </a>
+      <a href="/schedule/" class="card card-link">
+        <div class="card-num">SCHEDULE</div>
+        <h3>시간표·요금 안내</h3>
+        <p>평일 9타임·토요일 수업 시간표와 이용 요금을 한눈에 확인하세요.</p>
+        <div class="card-more">시간표·요금 보기 →</div>
+      </a>
     </div>
   </section>
 
